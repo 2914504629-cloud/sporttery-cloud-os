@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-26T19:29:52.461765+00:00",
+  "updated_at": "2026-12-26T23:00:12.983227+00:00",
   "sources": {
     "news": 3,
     "scoreboards": 6,
     "basketball": "HTTP 567",
     "football": "HTTP 567"
   },
-  "beijing_time": "12-27 03:29",
-  "xpCount": 25,
-  "ftbXpCount": 20,
+  "beijing_time": "12-27 07:00",
+  "xpCount": 27,
+  "ftbXpCount": 21,
   "teamEloOffsets": {
     "BOS": 10.67,
     "OKC": 12.7,
@@ -21,7 +21,11 @@
     "MIA": -2.27,
     "LAL": -2.27,
     "MIN": -6.5,
-    "GS": -6.5
+    "GS": -6.5,
+    "WSH": 6.5,
+    "POR": -6.5,
+    "ATL": -6.5,
+    "CHA": 6.5
   },
   "ftbEloOffsets": {
     "LIV": 9.1,
@@ -31,6 +35,86 @@
     "IPS": -6.5
   },
   "latestIntel": [
+    {
+      "id": "cloud_news_50886862",
+      "time": "12-27 07:00",
+      "sport": "basketball",
+      "category": "injury",
+      "title": "[云端NBA快讯] Pistons' Cunningham (knee) to miss at least two more weeks",
+      "summary": "Pistons star Cade Cunningham will miss at least two more weeks while he recovers from right knee tendinopathy, the team announced Saturday.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50886223",
+      "time": "12-27 07:00",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Dybantsa and Riley lead the Wizards to a 123-113 win over Trail Blazers despite Davis' absence",
+      "summary": "— AJ Dybantsa scored 25 points, Will Riley and Alex Sarr added 24 apiece, and the Washington Wizards beat the Portland Trail Blazers 123-113 on Saturday.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50886215",
+      "time": "12-27 07:00",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Portland Trail Blazers vs. Washington Wizards: Game Highlights",
+      "summary": "Portland Trail Blazers vs. Washington Wizards: Game Highlights",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50885757",
+      "time": "12-27 07:00",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Travel-weary Trent held scoreless in debut with Blazers",
+      "summary": "Gary Trent Jr. was held scoreless in his first game for the Trail Blazers on Saturday after being released by the Bucks.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50886875",
+      "time": "12-27 07:00",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] No beef with Frank Lampard over '05 ankle break in Chelsea - Liverpool clash - Xabi Alonso",
+      "summary": "Xabi Alonso said he has buried the hatchet with Frank Lampard after a tackle from the former Chelsea midfielder in 2005 left him with a broken ankle.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50886962",
+      "time": "12-27 07:00",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Arsenal's Mikel Arteta wary of 'very dangerous' Crystal Palace clash",
+      "summary": "Mikel Arteta has sounded the alarm bell ahead of Arsenal's \"very dangerous\" clash with Crystal Palace as he demanded his Premier League champions keep their foot on the gas in their quest for back-to-back titles.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50886794",
+      "time": "12-27 07:00",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Gianluigi Donnarumma's Newcastle error sees Man City keeper take unwanted stat",
+      "summary": "Gianluigi Donnarumma leads the Premier League for errors leading to a goal after his fourth of the season during Manchester City's 2-1 win at Newcastle United.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50886704",
+      "time": "12-27 07:00",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Iraola: 'I was very disappointed' on Liverpool's draw against Hull",
+      "summary": "Andoni Iraola spoke to the press after Liverpool's 1-1 draw away to Hull City in the Premier League and how he found the result dissapointing.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
     {
       "id": "cloud_news_50884610",
       "time": "12-27 03:29",
@@ -198,26 +282,6 @@
       "category": "line",
       "title": "[云端西甲快讯] Soccer's hottest teams at end of 2026: Can anyone stop Real Madrid or Barcelona?",
       "summary": "Is there any team hotter in world soccer right now than Real Madrid? Bill Connelly crunches the numbers to tell us the most in-form European teams over Christmas.",
-      "source": "GitHub Cloud · 西甲",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50872274",
-      "time": "12-26 16:24",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端西甲快讯] Has Hansi Flick created the perfect winning culture at Barcelona?",
-      "summary": "ESPN's Steve Nicol and Shaka Hislop join Dan Thomas to discuss Hansi Flick's time as Barcelona head coach.",
-      "source": "GitHub Cloud · 西甲",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50622089",
-      "time": "12-26 16:24",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端西甲快讯] Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
-      "summary": "It's the most wonderful time of the year! We peruse the most stylish and garish sweaters that soccer clubs have made for fans to wear over the holidays.",
       "source": "GitHub Cloud · 西甲",
       "unread": true
     }
