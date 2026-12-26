@@ -1,22 +1,33 @@
 {
-  "updated_at": "2026-12-26T07:55:00Z",
-  "xpCount": 20,
+  "updated_at": "2026-12-26T08:24:53.674952+00:00",
+  "xpCount": 25,
   "ftbXpCount": 14,
   "learnedIds": {
     "NBA_DEC25_BOS_MIA": true,
     "NBA_DEC25_PHI_LAL": true,
     "NBA_DEC25_DEN_GSW": true,
     "NBA_DEC25_OKC_MIN": true,
-    "NBA_DEC25_SAS_NYK": true
+    "NBA_DEC25_SAS_NYK": true,
+    "NBA_401909097": true,
+    "NBA_401909098": true,
+    "NBA_401909099": true,
+    "NBA_401909100": true,
+    "NBA_401909101": true
   },
   "alertedPicks": {},
   "teamEloOffsets": {
-    "BOS": 8.4,
-    "OKC": 6.2,
-    "DEN": 4.8,
-    "PHI": 3.5,
+    "BOS": 10.67,
+    "OKC": 12.7,
+    "DEN": 11.3,
+    "PHI": 5.77,
     "SAS": 4.1,
-    "GSW": -3.8
+    "GSW": -3.8,
+    "NY": -6.5,
+    "SA": 6.5,
+    "MIA": -2.27,
+    "LAL": -2.27,
+    "MIN": -6.5,
+    "GS": -6.5
   },
   "ftbEloOffsets": {
     "LIV": 9.1,
@@ -25,5 +36,116 @@
     "TOT": -1.8,
     "IPS": -6.5
   },
-  "latestIntel": []
+  "latestIntel": [
+    {
+      "id": "cloud_news_50882823",
+      "time": "12-26 16:24",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Minnesota faces Golden State, looks for 4th straight road win",
+      "summary": "Minnesota Timberwolves (21-11, fourth in the Western Conference) vs. Golden State Warriors (15-16, 11th in the Western Conference)",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50882693",
+      "time": "12-26 16:24",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Oklahoma City takes road win streak into matchup with Houston",
+      "summary": "Oklahoma City Thunder (17-14, ninth in the Western Conference) vs. Houston Rockets (22-8, third in the Western Conference)",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50882499",
+      "time": "12-26 16:24",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Jokic has triple-double, leads Nuggets past Curry, Warriors 116-108 in Christmas finale",
+      "summary": "— Nikola Jokic notched his 205th career regular-season triple-double with 22 points, 14 rebounds and 14 assists, Jamal Murray added 27 points, and the Denver Nuggets beat the Golden State Warriors 116-108 in the Christmas Day nightcap Friday.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50850095",
+      "time": "12-26 16:24",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] NBA Christmas games: Reasons for hope, concern for 10 contenders",
+      "summary": "'Tis the season for hope. But these 10 contenders also have some coal in their stockings.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50880233",
+      "time": "12-26 16:24",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Tottenham boss De Zerbi on struggling Solanke: 'I hugged him many times'",
+      "summary": "Roberto De Zerbi has acknowledged Tottenham forward Dominic Solanke is struggling for confidence after a run of one goal in nine matches.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50877559",
+      "time": "12-26 16:24",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Transfer rumors, news: Arsenal eye loan move for Real Madrid's Vinícius Júnior",
+      "summary": "Real Madrid winger Vinícius Júnior could leave on loan in January, which has Arsenal interested again. Transfer Talk has the latest.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50838019",
+      "time": "12-26 16:24",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] ESPN FC's favorite home, away and third kits from Premier League clubs",
+      "summary": "We voted on our favorite home, away and third kits from the biggest Premier League clubs to come up with ESPN's favorite shirts.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50847007",
+      "time": "12-26 16:24",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Which Premier League players are banned for Boxing Day?",
+      "summary": "This Christmas, there are a few Premier League players that will be getting an extra chunk of time off -- although they would probably prefer to be on the pitch.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50872830",
+      "time": "12-26 16:24",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端西甲快讯] Soccer's hottest teams at end of 2026: Can anyone stop Real Madrid or Barcelona?",
+      "summary": "Is there any team hotter in world soccer right now than Real Madrid? Bill Connelly crunches the numbers to tell us the most in-form European teams over Christmas.",
+      "source": "GitHub Cloud · 西甲",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50872274",
+      "time": "12-26 16:24",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端西甲快讯] Has Hansi Flick created the perfect winning culture at Barcelona?",
+      "summary": "ESPN's Steve Nicol and Shaka Hislop join Dan Thomas to discuss Hansi Flick's time as Barcelona head coach.",
+      "source": "GitHub Cloud · 西甲",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50622089",
+      "time": "12-26 16:24",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端西甲快讯] Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
+      "summary": "It's the most wonderful time of the year! We peruse the most stylish and garish sweaters that soccer clubs have made for fans to wear over the holidays.",
+      "source": "GitHub Cloud · 西甲",
+      "unread": true
+    }
+  ]
 }
