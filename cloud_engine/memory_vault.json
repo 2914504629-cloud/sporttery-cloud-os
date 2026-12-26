@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-26T15:16:06.328386+00:00",
+  "updated_at": "2026-12-26T19:29:52.461765+00:00",
   "xpCount": 25,
-  "ftbXpCount": 15,
+  "ftbXpCount": 20,
   "learnedIds": {
     "NBA_DEC25_BOS_MIA": true,
     "NBA_DEC25_PHI_LAL": true,
@@ -13,7 +13,12 @@
     "NBA_401909099": true,
     "NBA_401909100": true,
     "NBA_401909101": true,
-    "EPL_401878737": true
+    "EPL_401878737": true,
+    "EPL_401879197": true,
+    "EPL_401878734": true,
+    "EPL_401879196": true,
+    "EPL_401878731": true,
+    "EPL_401878733": true
   },
   "alertedPicks": {},
   "teamEloOffsets": {
@@ -38,6 +43,46 @@
     "IPS": -6.5
   },
   "latestIntel": [
+    {
+      "id": "cloud_news_50884610",
+      "time": "12-27 03:29",
+      "sport": "basketball",
+      "category": "injury",
+      "title": "[云端NBA快讯] Fantasy basketball adds and NBA bets: Vucevic, Flemings stand out on Saturday",
+      "summary": "Jim McCormick breaks down Saturday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50885644",
+      "time": "12-27 03:29",
+      "sport": "football",
+      "category": "injury",
+      "title": "[云端英超快讯] Roberto De Zerbi on dropped Omar Marmoush: 'What he is doing so far is not enough'",
+      "summary": "Roberto De Zerbi fired a warning to his faltering Tottenham attackers after he dropped Omar Marmoush for Saturday's 1-0 home win over Bournemouth.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50885646",
+      "time": "12-27 03:29",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Álvaro Arbeloa says he feels Fulham owners' backing despite latest defeat",
+      "summary": "Alvaro Arbeloa believes he still has the backing of Fulham's owners despite their 4-0 Boxing Day defeat to Brighton adding to the increasingly serious threat of relegation.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50885552",
+      "time": "12-27 03:29",
+      "sport": "football",
+      "category": "injury",
+      "title": "[云端英超快讯] David Moyes brushes off sacking chants from Everton fans: 'Used to it'",
+      "summary": "Everton manager David Moyes brushed off \"sacked in the morning\" chants from some of his own fans after a 2-0 defeat at home to Sunderland made it seven matches without victory.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
     {
       "id": "cloud_news_50851055",
       "time": "12-26 23:16",
