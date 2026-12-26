@@ -1,0 +1,47 @@
+name: 24x7 Cloud Sporttery Realtime Sniper, Dual XP & Mobile Push
+
+on:
+  schedule:
+    # 每 20 分钟在 GitHub 云端服务器自动运行一次（本地电脑关机断网照常 24 小时抓取与推送！）
+    - cron: '*/20 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sporttery-cloud-autopilot
+  cancel-in-progress: false
+
+jobs:
+  cloud_snipe_and_publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout cloud repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install requests
+        run: pip install -q requests
+
+      - name: Scrape Official Sporttery + Live Injuries, Evolve XP & Push to Phone
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          PUSHPLUS_TOKEN: ${{ secrets.PUSHPLUS_TOKEN }}
+          BARK_KEY: ${{ secrets.BARK_KEY }}
+        run: python cloud_engine/cloud_realtime_sniper.py
+
+      - name: Publish live feed & evolved XP memory to GitHub Pages
+        run: |
+          git config user.name "Sporttery-Cloud-Bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add docs/daily_live_feed.json cloud_engine/memory_vault.json
+          if ! git diff --staged --quiet; then
+            git commit -m "chore(cloud): 24x7 live odds, injury intel & dual XP sync"
+            git pull --rebase origin main || true
+            git push origin main
+          fi

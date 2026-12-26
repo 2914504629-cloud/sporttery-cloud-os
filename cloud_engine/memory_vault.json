@@ -1,0 +1,29 @@
+{
+  "updated_at": "2026-12-26T07:55:00Z",
+  "xpCount": 20,
+  "ftbXpCount": 14,
+  "learnedIds": {
+    "NBA_DEC25_BOS_MIA": true,
+    "NBA_DEC25_PHI_LAL": true,
+    "NBA_DEC25_DEN_GSW": true,
+    "NBA_DEC25_OKC_MIN": true,
+    "NBA_DEC25_SAS_NYK": true
+  },
+  "alertedPicks": {},
+  "teamEloOffsets": {
+    "BOS": 8.4,
+    "OKC": 6.2,
+    "DEN": 4.8,
+    "PHI": 3.5,
+    "SAS": 4.1,
+    "GSW": -3.8
+  },
+  "ftbEloOffsets": {
+    "LIV": 9.1,
+    "ARS": 7.4,
+    "BRE": 3.6,
+    "TOT": -1.8,
+    "IPS": -6.5
+  },
+  "latestIntel": []
+}

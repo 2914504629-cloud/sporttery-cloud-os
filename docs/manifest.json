@@ -1,0 +1,8 @@
+{
+  "name": "体彩云端全域工作台 v8.0",
+  "short_name": "体彩云终端",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F4F1EA",
+  "theme_color": "#1B6B50"
+}
