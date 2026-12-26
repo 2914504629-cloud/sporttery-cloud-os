@@ -62,9 +62,9 @@ def send_cross_platform_push(title, body):
                 headers={"Title": "Sporttery 24h Cloud Radar", "Priority": "high"},
                 timeout=10,
             )
-            print("[Cloud Push] Sent to ntfy topic:", ntfy_topic)
+            print("[Cloud Push] Sent to ntfy")
         except Exception as e:
-            print("[Cloud Push] ntfy warning:", e)
+            print("[Cloud Push] ntfy warning:", type(e).__name__)
 
     if pushplus_tok:
         try:
@@ -75,7 +75,7 @@ def send_cross_platform_push(title, body):
             )
             print("[Cloud Push] Sent to WeChat PushPlus")
         except Exception as e:
-            print("[Cloud Push] PushPlus warning:", e)
+            print("[Cloud Push] PushPlus warning:", type(e).__name__)
 
     if bark_key:
         try:
@@ -85,7 +85,7 @@ def send_cross_platform_push(title, body):
             requests.get(f"https://api.day.app/{clean_key}/{tq}/{bq}?sound=calypso", timeout=10)
             print("[Cloud Push] Sent to iOS Bark")
         except Exception as e:
-            print("[Cloud Push] Bark warning:", e)
+            print("[Cloud Push] Bark warning:", type(e).__name__)
 
 
 def main():
@@ -108,6 +108,7 @@ def main():
     seen_intel = {x.get("id") for x in vault.get("latestIntel", [])}
     new_intel = []
     alerts_to_send = []
+    sources = {"news": 0, "scoreboards": 0, "basketball": "unavailable", "football": "unavailable"}
 
     # 1. Breaking Injury & Lineup News (NBA + Premier League + LaLiga)
     for sport, tag, url in [
@@ -119,11 +120,15 @@ def main():
             r = requests.get(url, timeout=10)
             if not r.ok:
                 continue
-            for art in (r.json().get("articles") or [])[:4]:
+            articles = r.json().get("articles")
+            if not isinstance(articles, list):
+                continue
+            sources["news"] += 1
+            for art in articles[:4]:
                 aid = f"cloud_news_{art.get('id') or art.get('headline', '')[:20]}"
                 if aid in seen_intel or not art.get("headline"):
                     continue
-                blob = (art.get("headline", "") + " " + art.get("description", "")).lower()
+                blob = (art["headline"] + " " + (art.get("description") or "")).lower()
                 is_inj = any(w in blob for w in ("injur", "out", "questionable", "doubtful", "suspend", "lineup", "miss"))
                 item = {
                     "id": aid,
@@ -151,7 +156,11 @@ def main():
                 r = requests.get(url, timeout=10)
                 if not r.ok:
                     continue
-                for ev in r.json().get("events", []):
+                events = r.json().get("events")
+                if not isinstance(events, list):
+                    continue
+                sources["scoreboards"] += 1
+                for ev in events:
                     eid = str(ev.get("id", ""))
                     comp = (ev.get("competitions") or [{}])[0]
                     comps = comp.get("competitors") or []
@@ -186,8 +195,12 @@ def main():
         try:
             r = requests.get(url, headers={"User-Agent": "Mozilla/5.0"}, timeout=10)
             if not r.ok:
+                sources[sport_tag] = f"HTTP {r.status_code}"
                 continue
-            for grp in (r.json().get("value", {}).get("matchInfoList") or []):
+            groups = (r.json().get("value") or {}).get("matchInfoList")
+            if not isinstance(groups, list):
+                continue
+            for grp in groups:
                 for sm in (grp.get("subMatchList") or []):
                     m_code = sm.get("matchNumStr", "")
                     a_cn = sm.get("awayTeamAbbName", "")
@@ -229,8 +242,16 @@ def main():
                             if ph * oh - 1.0 >= 0.045:
                                 msg = f"足彩 {m_code} {h_cn}(主)vs{a_cn}(客)：买【主胜 @{oh:.2f}】"
                                 alerts_to_send.append((pid, msg))
+            sources[sport_tag] = "ok"
         except Exception as e:
             print(f"[Sporttery {sport_tag}] info:", e)
+
+    print("[Sources]", sources, "basketball rows:", len(sp_bkt_pool), "football rows:", len(sp_ftb_pool))
+    for sport in ("basketball", "football"):
+        if sources[sport] != "ok":
+            print(f"::warning::Sporttery {sport}: {sources[sport]}")
+    if not (sources["news"] or sources["scoreboards"] or "ok" in sources.values()):
+        raise RuntimeError("All feeds unavailable. Keeping the previous feed and memory intact.")
 
     for pid, msg in alerts_to_send[:3]:
         send_cross_platform_push("发现体彩五星好球漏盘", msg)
@@ -244,6 +265,7 @@ def main():
 
     feed_data = {
         "updated_at": vault["updated_at"],
+        "sources": sources,
         "beijing_time": bj_time,
         "xpCount": vault["xpCount"],
         "ftbXpCount": vault.get("ftbXpCount", 14),

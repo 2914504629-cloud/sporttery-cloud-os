@@ -1,0 +1,8 @@
+{
+  "name": "体彩云端工作台 · 竞彩篮球",
+  "short_name": "竞彩篮球",
+  "start_url": "./basketball.html",
+  "display": "standalone",
+  "background_color": "#F4F1EA",
+  "theme_color": "#B85518"
+}

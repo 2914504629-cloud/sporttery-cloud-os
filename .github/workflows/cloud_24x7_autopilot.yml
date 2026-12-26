@@ -8,6 +8,7 @@ on:
 
 permissions:
   contents: write
+  pages: write
 
 concurrency:
   group: sporttery-cloud-autopilot
@@ -16,12 +17,15 @@ concurrency:
 jobs:
   cloud_snipe_and_publish:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: Checkout cloud repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
+        with:
+          ref: main
 
       - name: Set up Python 3.11
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: '3.11'
 
@@ -36,12 +40,15 @@ jobs:
         run: python cloud_engine/cloud_realtime_sniper.py
 
       - name: Publish live feed & evolved XP memory to GitHub Pages
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "Sporttery-Cloud-Bot"
           git config user.email "bot@users.noreply.github.com"
           git add docs/daily_live_feed.json cloud_engine/memory_vault.json
           if ! git diff --staged --quiet; then
             git commit -m "chore(cloud): 24x7 live odds, injury intel & dual XP sync"
-            git pull --rebase origin main || true
             git push origin main
+            # A GITHUB_TOKEN push alone won't rebuild main:/docs.
+            gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --jq .status
           fi

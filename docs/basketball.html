@@ -6,8 +6,8 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="足篮挑好球">
-<link rel="manifest" href='data:application/manifest+json,{"name":"足篮AI自动挑好球终端","short_name":"足篮好球","start_url":".","display":"standalone","background_color":"#F4F1EA","theme_color":"#1B6B50"}'>
+<meta name="apple-mobile-web-app-title" content="竞彩篮球">
+<link rel="manifest" href="./basketball.webmanifest">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>体彩云端全域工作台 v8.0 · 实时消息 · 足篮选球 · 复盘错因 · 自进化云终端</title>
 <style>
@@ -5477,8 +5477,13 @@ print("Colab v4.0 Full Basketball Quant Pipeline Ready!")`;
     ta.remove();
   }
 
+  function exportableState() {
+    const { gistId, gistToken, pushCfg, ...data } = state;
+    return data;
+  }
+
   function bakeAndDownloadHtml() {
-    const serialized = JSON.stringify(state).replace(/<\//g, "<\\/");
+    const serialized = JSON.stringify(exportableState()).replace(/<\//g, "<\\/");
     let docHtml = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
     docHtml = docHtml.replace(
       /<script id="bakedStateSeed" type="application\/json">[\s\S]*?<\/script>/,
@@ -6984,7 +6989,7 @@ print("Colab v4.0 Full Basketball Quant Pipeline Ready!")`;
       renderAll();
     };
     document.getElementById("btnExportFullJson").onclick = () => {
-      const blob = new Blob([JSON.stringify(state, null, 2)], { type: "application/json" });
+      const blob = new Blob([JSON.stringify(exportableState(), null, 2)], { type: "application/json" });
       const url = URL.createObjectURL(blob);
       const a = document.createElement("a");
       a.href = url;
@@ -7105,7 +7110,7 @@ print("Colab v4.0 Full Basketball Quant Pipeline Ready!")`;
         state.gistId = gid; state.gistToken = tok; saveState();
         setGistMsg("⏳ 正在加密推送账本与 46 队进化参数至 GitHub Gist...", true);
         try {
-          const payload = Object.assign({}, state, { gistToken: "" });
+          const payload = exportableState();
           const resp = await fetch("https://api.github.com/gists/" + encodeURIComponent(gid), {
             method: "PATCH",
             headers: { "Authorization": "token " + tok, "Accept": "application/vnd.github+json", "Content-Type": "application/json" },
@@ -7638,7 +7643,9 @@ print("Colab v4.0 Full Basketball Quant Pipeline Ready!")`;
   }
 
   // Boot
+  const entryMode = state.masterMode;
   loadInitialState();
+  state.masterMode = entryMode;
   ensureCloudIntelState();
   ensureBaselineSeedExperience();
   bindGlobalEvents();
