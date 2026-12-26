@@ -8,7 +8,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="竞彩篮球">
 <link rel="manifest" href="./basketball.webmanifest">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>体彩云端全域工作台 v8.0 · 实时消息 · 足篮选球 · 复盘错因 · 自进化云终端</title>
 <style>
   :root {
@@ -313,7 +313,7 @@
     font-size: 12px;
     font-weight: 600;
     cursor: pointer;
-    transition: all 0.16s ease;
+    transition: opacity .16s ease, transform .16s ease, color .16s ease, background-color 0.16s ease;
   }
   .mode-pill-btn:hover { color: var(--text-main); }
   .mode-pill-btn.active {
@@ -836,7 +836,7 @@
     background: transparent;
     color: var(--text-muted);
     cursor: pointer;
-    transition: all 0.15s ease;
+    transition: opacity .16s ease, transform .16s ease, color .16s ease, background-color 0.15s ease;
   }
   .filter-chip:hover { color: var(--text-main); background: rgba(24, 23, 21, 0.035); }
   .filter-chip.active {
@@ -1174,7 +1174,7 @@
     font-weight: 600;
     cursor: pointer;
     text-align: center;
-    transition: all 0.16s ease;
+    transition: opacity .16s ease, transform .16s ease, color .16s ease, background-color 0.16s ease;
     white-space: normal;
     line-height: 1.3;
   }
@@ -1471,7 +1471,7 @@
     box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.14);
     z-index: 9001;
     pointer-events: none;
-    transition: all 0.28s var(--spring-ease);
+    transition: opacity .16s ease, transform .16s ease, color .16s ease, background-color 0.28s var(--spring-ease);
   }
   .tour-card {
     position: fixed;
@@ -1504,7 +1504,7 @@
     z-index: 9500;
     opacity: 0;
     transform: translateY(10px);
-    transition: all 0.22s var(--spring-ease);
+    transition: opacity .16s ease, transform .16s ease, color .16s ease, background-color 0.22s var(--spring-ease);
     pointer-events: none;
   }
   .toast-box.show { opacity: 1; transform: translateY(0); }
@@ -1712,6 +1712,293 @@
     overflow: hidden;
   }
 </style>
+<style id="paper-workstation">
+/* The warm ledger and the detachable match slip share a 4px grid. */
+:root {
+  --text-dim: #6B655C;
+  --paper-shadow: 0 1px 2px rgba(24,23,21,.03), 0 4px 14px rgba(24,23,21,.02);
+  --field-line: #1B6B50;
+  --mark-ink: #FFFFFF;
+  --football-label:#185D46;
+  --basketball-label:#994312;
+}
+body[data-theme="dark"] {
+  --text-muted:#C7C1B7;
+  --text-dim:#AFA99F;
+  --football-label:#7ACBA9;
+  --basketball-label:#F8AA75;
+  --accent-green:#61C59C;
+  --accent-orange:#F29154;
+  --accent-red:#FF8073;
+  --paper-shadow:none;
+}
+html,body {overflow-x:clip}
+body {text-size-adjust:100%;-webkit-text-size-adjust:100%}
+.app-shell {max-width:1424px; padding-inline:clamp(12px,3.5vw,56px)}
+.btn,.btn-sm,.mode-pill-btn,.master-sport-btn,button:not(.nav-tab) {min-height:34px}
+.btn,.master-sport-btn,.mode-pill-btn,.btn-giant-oneclick {border-radius:var(--radius-sm)}
+button:focus-visible,summary:focus-visible,a:focus-visible,[tabindex]:focus-visible,
+select:focus-visible,textarea:focus-visible,input:focus-visible {
+  outline:2px solid var(--text-main);outline-offset:2px;
+}
+button {font-variant-numeric:tabular-nums;touch-action:manipulation}
+button:active {transform:scale(.985)}
+.topbar {
+  background:transparent;border:none;border-radius:0;box-shadow:none;
+  padding:8px 0 18px;gap:16px;flex-wrap:wrap;
+}
+.brand-wrap {gap:14px}
+.brand-logo {
+  width:50px;height:50px;border-radius:var(--radius-md);
+  background:var(--field-line);color:var(--mark-ink);border:0;
+}
+.brand-logo svg {width:40px;height:40px}
+.brand-title {font-size:clamp(20px,1.85vw,27px);margin:0;line-height:1.32}
+.brand-sub {margin-top:4px;gap:6px;font-size:12.5px;font-variant-numeric:tabular-nums}
+.brand-sub .ico {width:16px;height:16px}
+.top-actions {gap:6px;justify-content:end}
+.top-actions .btn {padding:6px 9px;background:transparent;border:1px solid transparent;font-size:12.5px}
+.top-actions #btnCloudPollStatus,.top-actions #btnToolboxToggle {background:var(--bg-panel);border-color:var(--border-strong)}
+.live-dot {box-shadow:none}
+.mode-pill-switch {background:var(--bg-elevated);padding:3px;border-radius:var(--radius-md);flex-wrap:nowrap}
+.mode-pill-btn {padding-inline:12px;font-size:13px}
+.mode-pill-btn.active {background:var(--bg-card);box-shadow:var(--paper-shadow)}
+.nav-tabs {
+  margin-top:0!important;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;
+  border-radius:0;border:0;border-top:2px solid var(--text-main);border-bottom:1px solid var(--border-strong);
+  background:transparent;padding:0;
+}
+.nav-tab,.nav-tab.active {
+  position:relative;display:flex;align-items:center;justify-content:center;gap:8px;
+  padding:12px 4px;border:0;min-height:48px;border-radius:0;
+  background:transparent;box-shadow:none;font-size:14px;transition:color .14s ease,background-color .14s ease;
+}
+.nav-tab .ico {width:18px;height:18px}
+.nav-tab.active {color:var(--text-main);font-weight:750}
+.nav-tab.active:after {
+  content:"";height:3px;background:currentColor;position:absolute;
+  bottom:-1px;left:12%;right:12%;
+}
+.nav-tab .short-name,.master-sport-btn .short-name {display:none}
+.unread-dot-badge {margin-left:0}
+.command-bar {background:transparent;border:0;box-shadow:none;border-radius:0;padding:0;margin:20px 0 0}
+.sport-segmented {padding:4px;gap:4px;background:var(--bg-elevated);border-radius:var(--radius-md)}
+.master-sport-btn {gap:7px;padding:8px 16px;font-size:14px;min-height:38px}
+.master-sport-btn .ico {width:17px;height:17px}
+.master-sport-btn.active-split,.master-sport-btn.active-mix,.master-sport-btn.active-ftb,.master-sport-btn.active-bkt {
+  background:var(--bg-card);box-shadow:var(--paper-shadow);border-color:var(--border-subtle);color:var(--text-main)
+}
+#btnMasterFtbOnly .ico {color:var(--football-label)}
+#btnMasterBktOnly .ico {color:var(--basketball-label)}
+.btn-giant-oneclick,.btn-giant-oneclick:hover {
+  background:var(--text-main);color:var(--bg-card);border-color:var(--text-main);
+  min-height:44px;box-shadow:none;padding:10px 22px;font-size:14px;
+}
+.btn-giant-oneclick .ico {width:18px;height:18px}
+.telemetry-strip {margin:10px 0 0;padding:0;font-size:12.5px;display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 12px;color:var(--text-muted)}
+#oddsHealth {font-weight:600;color:var(--text-main)}
+#oddsHealth:empty {display:none}
+.xp-bar-panel {margin-top:16px}
+.dual-xp-grid,.dual-split-columns {gap:24px}
+.xp-vault-pill {
+  display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 16px;
+  padding:14px 18px;border-radius:var(--radius-lg);background:var(--bg-panel);
+}
+.is-ftb {--sport-ink:var(--football-label);--sport-color:var(--accent-green);--sport-tint:var(--accent-green-bg)}
+.is-bkt {--sport-ink:var(--basketball-label);--sport-color:var(--accent-orange);--sport-tint:var(--accent-orange-bg)}
+.xp-line {display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--text-muted)}
+.xp-line strong {font-size:14px;color:var(--text-main)}
+.xp-line b {font-size:17px;color:var(--sport-ink)}
+.xp-level {font-size:12px;color:var(--sport-ink);font-weight:700}
+.xp-mini-track {background:var(--border-subtle);width:60px;height:4px}
+.xp-mini-fill {background:var(--sport-color)}
+.xp-log,.xp-fold {font-size:12px;color:var(--text-muted);overflow-wrap:anywhere}
+.xp-fold {display:none}
+.xp-fold summary {cursor:pointer;padding:4px 0;min-height:34px;line-height:26px}
+.xp-field {grid-column:2;grid-row:1/3;width:110px;color:var(--sport-color);opacity:.74;align-self:center}
+.dual-split-columns,.homework-grid {margin-top:22px}
+.sport-column {gap:14px;box-shadow:none}
+.sport-col-header {padding:0;gap:8px;border:0;flex-wrap:nowrap}
+.sport-col-title {font:700 21px/1.35 var(--font-serif);letter-spacing:-.02em;color:var(--text-main)}
+.sport-col-title .ico {color:var(--sport-ink);width:23px;height:23px}
+.sport-col-title small {font:550 12px/1.5 var(--font-sans);color:var(--sport-ink)}
+.sport-col-rule {font-size:12px;margin-top:3px}
+.sport-col-header .btn {color:var(--sport-ink);background:transparent;border-color:var(--border-strong);flex-shrink:0}
+.ticket-slip {border-radius:var(--radius-lg);box-shadow:var(--paper-shadow)}
+.ticket-slip::before {height:3px}
+.ticket-upper {padding:18px 20px 10px}
+.ticket-meta-row {margin-bottom:16px;gap:6px}
+.ticket-code-group {font-size:12.5px;gap:10px;flex-wrap:wrap}
+.code-mono-pill {color:var(--sport-ink);background:var(--sport-tint);border:0;border-radius:4px;padding:3px 7px;font-size:13px}
+.ticket-slip .edge-bars i.on,.ticket-slip.is-bkt .edge-bars i.on {background:var(--sport-color)}
+.ticket-slip .edge-meter,.ticket-slip.is-bkt .edge-meter {color:var(--sport-ink)}
+.ticket-matchup-row {display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);min-height:44px;gap:10px;
+  font:700 clamp(20px,1.65vw,25px)/1.32 var(--font-serif);letter-spacing:-.02em}
+.ticket-matchup-row>span:last-child {text-align:right}
+.ticket-matchup-row .role-tag {color:var(--sport-ink);background:var(--sport-tint);font:600 12px/1.4 var(--font-sans);vertical-align:middle}
+.ticket-projection {text-align:center;color:var(--text-muted);font:500 11.5px/1.45 var(--font-sans)}
+.ticket-projection b {display:block;color:var(--text-main);font:650 19px/1.35 var(--font-mono);letter-spacing:-.035em}
+.ticket-lower {padding:12px 20px 18px;gap:14px;background:var(--bg-card)}
+.ticket-callout-box {padding:0;border:none;background:transparent}
+.ticket-eyebrow {font-size:12px;color:var(--text-muted);font-weight:500;margin-bottom:4px}
+.ticket-shop-phrase {font-size:15px;line-height:1.6}
+.ticket-metrics-3col {grid-template-columns:.85fr 1.2fr 1.15fr;border:0;border-radius:var(--radius-md);background:var(--bg-panel)}
+.tm-cell {padding:10px 14px}
+.tm-lbl {font-size:12px}
+.tm-val {font-size:19px;line-height:1.4;margin-top:4px}
+.tm-val.highlight {color:var(--text-main)}
+.tm-val small {font-size:12px!important;white-space:nowrap}
+.ticket-rule-note {font-size:13px;line-height:1.6}
+.ticket-actions .btn {min-height:40px;font-size:13px}
+.ticket-actions .btn-ivory {background:var(--bg-card)!important;border-color:var(--border-strong)!important;color:var(--text-main)!important;box-shadow:none!important}
+.ticket-actions .btn[data-enter-detail] {background:var(--sport-tint);color:var(--sport-ink);border-color:transparent}
+.page-card,.slate-panel,.detail-panel {border-radius:var(--radius-lg)}
+.intel-card {overflow-wrap:anywhere}
+.cloud-odds {background:var(--bg-panel);border:1px solid var(--border-subtle);padding:12px 16px;border-radius:var(--radius-md);margin:12px 0}
+.cloud-odds summary {cursor:pointer;font-weight:600;line-height:1.7}
+.cloud-odds p {color:var(--text-muted);font-size:13px;margin:8px 0}
+.cloud-odds ul {padding:0;margin:0;list-style:none}
+.cloud-odds li {padding:8px 0;border-top:1px solid var(--border-subtle);font-variant-numeric:tabular-nums}
+.review-drawer,.drawer-card {overscroll-behavior:contain}
+@media (hover:hover) {
+  .nav-tab:hover,.top-actions .btn:hover {background:var(--bg-panel);color:var(--text-main)}
+  .ticket-actions .btn:hover,.ticket-slip:hover {border-color:var(--border-focus)!important}
+}
+@media (max-width:1180px) {
+  .topbar {align-items:stretch;flex-direction:column;gap:10px}
+  .top-actions {justify-content:start}
+  .nav-tab {font-size:13px}
+  .xp-field {width:84px}
+  .ticket-matchup-row {font-size:19px}
+}
+@media (max-width:960px) {
+  .nav-tab .long-name {display:none}
+  .nav-tab .short-name {display:inline}
+  .command-bar {gap:12px;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center}
+  .sport-segmented {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));width:100%;gap:2px}
+  .master-sport-btn {padding:6px 3px}
+  .master-sport-btn .long-name {display:none}
+  .master-sport-btn .short-name {display:inline}
+  .dual-xp-grid {gap:12px}
+  .xp-vault-pill {padding:12px;column-gap:6px}
+  .xp-line {gap:8px}
+  .xp-field {width:70px}
+}
+@media (max-width:700px) {
+  .app-shell {padding-top:calc(env(safe-area-inset-top,0px) + 12px);padding-inline:14px}
+  .topbar {padding:0 0 8px;gap:12px}
+  .brand-logo {height:42px;width:42px}
+  .brand-logo svg {height:34px;width:34px}
+  .brand-wrap {gap:10px}
+  .brand-sub {margin-top:2px;font-size:12px}
+  .top-actions {display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px 2px;align-items:center}
+  .top-actions .btn {padding:5px 0;gap:4px;font-size:12px;min-height:36px}
+  .top-actions .mode-pill-switch {grid-column:span 4;display:grid;grid-template-columns:1fr 1fr}
+  .mode-pill-btn {padding:4px;font-size:13px}
+  .top-actions #btnCloudPollStatus {grid-column:span 2;min-height:42px}
+  .top-actions #btnToolboxToggle {border:0;background:transparent}
+  .top-actions #btnMobilePushCenter .ico,.top-actions #btnToolboxToggle .ico,.top-actions #btnStartTour .ico {display:none}
+  .top-actions .btn .desktop-extra {display:none}
+  .nav-tab,.nav-tab.active {min-height:60px;flex-direction:column;padding:6px 0;gap:5px;font-size:12.5px}
+  .nav-tab .ico {width:19px;height:19px}
+  .unread-dot-badge {position:absolute;top:3px;left:57%;font-size:10px;height:16px;min-width:16px;padding:0 4px}
+  .command-bar {display:flex;align-items:stretch;margin-top:14px;gap:10px}
+  .master-sport-btn {font-size:13px;gap:5px}
+  .btn-giant-oneclick {width:100%;font-size:14px}
+  .telemetry-strip {gap:2px;font-size:12px;margin-top:8px}
+  .xp-bar-panel {margin-top:12px}
+  .dual-xp-grid {grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .xp-vault-pill {position:relative;display:flex;flex-direction:column;align-items:stretch;gap:6px;border-radius:var(--radius-md)}
+  .xp-line {display:grid;grid-template-columns:1fr auto;gap:4px 2px;line-height:1.5}
+  .xp-line strong {font-size:13px}
+  .xp-line b {font-size:16px}
+  .xp-mini-track {width:40px}
+  .xp-field {width:68px;position:absolute;right:14px;top:12px}
+  .dual-xp-grid .xp-field {display:none}
+  .xp-bar-panel>.xp-vault-pill .xp-line {padding-right:84px}
+  .xp-log {font-size:12px;line-height:1.5}
+  .dual-xp-grid .xp-log {display:none}
+  .dual-xp-grid .xp-fold {display:block}
+  .dual-xp-grid .xp-vault-pill {justify-content:flex-start;gap:0;padding-block:10px 4px}
+  .dual-split-columns,.homework-grid {margin-top:18px}
+  .sport-column {gap:12px}
+  .sport-col-title {font-size:18px;gap:6px}
+  .sport-col-title .ico {width:20px;height:20px}
+  .sport-col-header .btn {font-size:12px;padding-inline:8px}
+  .ticket-upper {padding:14px 14px 8px}
+  .ticket-meta-row {margin-bottom:12px}
+  .ticket-code-group {font-size:12px;gap:6px}
+  .ticket-matchup-row {font-size:18px;gap:6px}
+  .ticket-projection b {font-size:16px}
+  .ticket-lower {padding:8px 14px 14px;gap:12px}
+  .tm-cell {padding:8px}
+  .tm-val {font-size:16px}
+  .tm-lbl {font-size:11.5px}
+  .tm-val small {display:block;font-size:11.5px!important}
+  .ticket-shop-phrase {font-size:14px}
+  input.input-dark,select.input-dark,textarea.input-dark {font-size:16px}
+}
+@media (max-width:370px) {
+  .app-shell {padding-inline:10px}
+  .top-actions .btn {font-size:11.5px}
+  .mode-pill-btn {font-size:12px}
+  .master-sport-btn {font-size:12px;gap:4px}
+  .brand-title {font-size:18px}
+  .brand-sub {font-size:11.5px}
+  .xp-vault-pill {padding:10px 8px}
+  .xp-line {font-size:12px}
+  .xp-line strong {font-size:12px}
+  .ticket-meta-row {align-items:flex-start}
+  .ticket-matchup-row {font-size:15px;gap:4px}
+  .ticket-matchup-row .role-tag {font-size:11px;display:block;background:transparent;padding:0;margin:0!important}
+  .ticket-matchup-row>span:last-child {display:flex;flex-direction:column-reverse;align-items:end}
+  .tm-cell {padding:7px 5px}
+  .tm-val {font-size:15px}
+  .sport-col-header .btn {padding-inline:6px}
+  .sport-col-rule {font-size:11.5px}
+}
+@media (prefers-reduced-motion:reduce) {
+  *,*::before,*::after {animation-iteration-count:1!important;scroll-behavior:auto!important;transition:none!important}
+  button:active,.btn-giant-oneclick:hover,.btn:active {transform:none}
+}
+</style>
+<style id="responsive-ledger-charts">
+  .editorial-svg-frame.ledger-plot, .ledger-plot * {
+    box-shadow:none; text-shadow:none; filter:none;
+  }
+  svg.editorial-svg-frame.ledger-plot {
+    display:block; width:100%; max-width:100%; background:var(--bg-panel);
+    border:1px solid var(--border-subtle); font:12px var(--font-sans);
+    color:var(--text-muted); fill:currentColor; font-variant-numeric:tabular-nums;
+  }
+  .ledger-plot .amount {font:600 12px var(--font-mono); font-variant-numeric:tabular-nums}
+  .ledger-plot .guide {stroke:var(--border-strong);stroke-width:1}
+  .ledger-plot .trace {stroke-width:2;fill:none;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+  .ledger-plot .margin-graph {width:calc(100% - 32px)}
+  .ledger-plot .equity-graph {width:calc(100% - var(--axis-width) - 16px)}
+  .ledger-plot .cause-track {width:calc(100% - 32px)}
+  .process-plate {container-type:inline-size;width:100%;min-width:0}
+  .ledger-plot .arch-node {cursor:pointer;outline:none}
+  .ledger-plot .arch-node rect {
+    width:calc(100% - 24px);fill:var(--bg-card);stroke:var(--border-strong)
+  }
+  .ledger-plot .arch-node:is(:hover,:focus-visible,[aria-pressed="true"]) rect {
+    stroke:var(--text-main);stroke-width:2
+  }
+  .ledger-plot .arch-node[aria-pressed="true"] rect {fill:var(--bg-elevated)}
+  .ledger-plot .flow-link {fill:none;stroke:var(--text-muted);stroke-width:1.5}
+  .process-plate svg.ledger-plot {height:344px}
+  .ledger-plot .flow-right {display:none}
+  .ledger-plot .flow-down {transform:translateX(50%)}
+  .ledger-plot .arch-node {transform:translateY(var(--stack))}
+  @container (min-width:800px) {
+    .process-plate svg.ledger-plot {height:88px}
+    .ledger-plot .arch-node {transform:translateX(var(--across))}
+    .ledger-plot .arch-node rect {width:calc(25% - 24px)}
+    .ledger-plot .flow-down {display:none}
+    .ledger-plot .flow-right {display:block;transform:translateX(var(--jump))}
+  }
+</style>
 </head>
 <body class="human-simple-mode">
 <div class="app-shell">
@@ -1719,13 +2006,13 @@
   <header class="topbar" id="topbarRoot">
     <div class="brand-wrap">
       <div class="brand-logo" aria-hidden="true">
-        <svg class="ico ico-lg" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><line x1="12" y1="4" x2="12" y2="20"/><circle cx="12" cy="12" r="3.2"/></svg>
+        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h30v8a4 4 0 0 0 0 8v8H5v-8a4 4 0 0 0 0-8z"/><path d="M26 8v3m0 5v2m0 4v2m0 5v3M16 13v14"/><circle cx="16" cy="20" r="4.5"/></svg>
       </div>
       <div style="min-width:0;">
         <div class="brand-title" id="uiBrandTitle">体彩云端全域工作台 · 实时情报与复盘 OS</div>
         <div class="brand-sub">
-          <span class="live-dot" aria-hidden="true"></span>
-          <span id="clockStatusText">2026-12-26 在售赛程池已同步</span>
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18a4.5 4.5 0 1 1 .7-9A6.2 6.2 0 0 1 18.5 10 4 4 0 0 1 18 18H6Z"/></svg>
+          <span id="clockStatusText">正在读取云端快讯…</span>
           <span class="pill-tag expert-only-block">G-001 ~ G-011 风控受控</span>
         </div>
       </div>
@@ -1740,10 +2027,10 @@
         <span class="live-dot" id="cloudLiveDot" style="display:inline-block;"></span>
         <span id="cloudPollCountdown" class="mono-num">云端实时 60s</span>
       </button>
-      <button type="button" class="btn btn-sm" id="btnThemePaperDark" title="切换雅白纸张手账或夜间深墨模式">雅白/深墨</button>
-      <button type="button" class="btn btn-sm" id="btnMobilePushCenter">
+      <button type="button" class="btn btn-sm" id="btnThemePaperDark" aria-label="切换浅色和深色模式" title="切换雅白纸张手账或夜间深墨模式"><span class="desktop-extra">雅白 / </span>深墨</button>
+      <button type="button" class="btn btn-sm" id="btnMobilePushCenter" aria-label="桌面与推送">
         <svg class="ico ico-sm" viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
-        桌面与推送
+        <span><span class="desktop-extra">桌面与</span>推送</span>
       </button>
       <button type="button" class="btn btn-sm" id="btnToolboxToggle">
         <svg class="ico ico-sm" viewBox="0 0 24 24"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg>
@@ -1753,7 +2040,7 @@
         <svg class="ico ico-sm" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
         引导
       </button>
-      <button type="button" class="btn btn-sm btn-ghost" id="btnAudioMode">音效: 机械轴</button>
+      <button type="button" class="btn btn-sm btn-ghost" id="btnAudioMode" title="切换音效" aria-label="切换音效">机械轴</button>
       <button type="button" class="btn btn-sm btn-ghost" id="btnLangToggle">中 / EN</button>
     </div>
   </header>
@@ -1796,7 +2083,7 @@
           <div style="background:var(--bg-panel);padding:12px;border-radius:8px;border:1px solid var(--border-subtle);">
             <div style="font-weight:700;font-size:12.5px;margin-bottom:5px;"><span class="jargon" data-term="GIST_SYNC">GitHub Gist 云同步</span> 与实时比分拉取</div>
             <div style="font-size:11.5px;color:var(--text-muted);margin-bottom:8px;">
-              填写私人 Gist ID 与 Token（仅存本机）即可跨设备免下载同步账本与 Colab 每日树权重：
+              填写自己的 Gist ID 和令牌。拉取将覆盖本机账本，请先备份。持有链接的人能读取 Secret Gist。
             </div>
             <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-bottom:8px;">
               <input id="inpGistId" class="input-dark" placeholder="Gist ID (选填)">
@@ -1861,12 +2148,12 @@
 
   <!-- Unified 6-Module Always-Visible Navigation -->
   <nav class="nav-tabs" id="mainNavTabs" aria-label="全域六大模块导航" style="margin-top:14px;">
-    <button type="button" class="nav-tab active" data-tab="slate">赛程与盘口矩阵</button>
-    <button type="button" class="nav-tab" data-tab="intel">实时消息雷达 <span id="intelUnreadBadge" class="unread-dot-badge">3</span></button>
-    <button type="button" class="nav-tab" data-tab="ledger">实盘账本与自进化</button>
-    <button type="button" class="nav-tab" data-tab="parlay">10倍 2串1 寻优</button>
-    <button type="button" class="nav-tab" data-tab="hedge">首腿红锁利对冲</button>
-    <button type="button" class="nav-tab" data-tab="engine">残差树与风控铁律</button>
+    <button type="button" class="nav-tab active" data-tab="slate" aria-label="赛程与盘口矩阵" title="赛程与盘口矩阵" aria-pressed="true"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4m8-4v4m-9 7h3m4 0h3M7 17h3"/></svg><span class="long-name">赛程与盘口</span><span class="short-name">赛程</span></button>
+    <button type="button" class="nav-tab" data-tab="intel" aria-label="实时消息雷达" title="实时消息雷达" aria-pressed="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h5l3-8 4 16 3-8h5"/></svg><span class="long-name">实时消息</span><span class="short-name">快讯</span><span id="intelUnreadBadge" class="unread-dot-badge">3</span></button>
+    <button type="button" class="nav-tab" data-tab="ledger" aria-label="实盘账本与自进化" title="实盘账本与自进化" aria-pressed="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="15" height="18" rx="2"/><path d="M3 8h4m-4 8h4m4-8h5m-5 4h5m-5 4h3"/></svg><span class="long-name">账本与复盘</span><span class="short-name">账本</span></button>
+    <button type="button" class="nav-tab" data-tab="parlay" aria-label="10倍 2串1 寻优" title="10倍 2串1 寻优" aria-pressed="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="6" r="2.5"/><circle cx="5" cy="18" r="2.5"/><circle cx="19" cy="12" r="2.5"/><path d="M7.5 6h1q2 0 3 3t3 3h2M7.5 18h1q2 0 3-3t3-3"/></svg><span class="long-name">2 串 1 寻优</span><span class="short-name">串关</span></button>
+    <button type="button" class="nav-tab" data-tab="hedge" aria-label="首腿红锁利对冲" title="首腿红锁利对冲" aria-pressed="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M12 3v17m-5 1h10M6 6l-4 9h8L6 6m12 0-4 9h8l-4-9M2 15q4 5 8 0m4 0q4 5 8 0"/></svg><span class="long-name">对冲计算</span><span class="short-name">对冲</span></button>
+    <button type="button" class="nav-tab" data-tab="engine" aria-label="残差树与风控铁律" title="残差树与风控铁律" aria-pressed="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v7c0 5 5 9 8 10 3-1 8-5 8-10V5l-8-3ZM8 12l3 3 5-6"/></svg><span class="long-name">模型与风控</span><span class="short-name">风控</span></button>
   </nav>
 
   <!-- ==================== TAB 0: REAL-TIME CLOUD & LIVE NEWS RADAR ==================== -->
@@ -1876,10 +2163,10 @@
         <div>
           <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
             <strong class="editorial-serif" style="font-size:19px;">云端 24 小时实时伤病、轮休与变盘雷达</strong>
-            <span id="cloudFeedSourceTag" class="seal-pill seal-green">双通道实时监听中</span>
+            <span id="cloudFeedSourceTag" class="seal-pill seal-green">等待同步</span>
           </div>
           <div style="font-size:12.5px;color:var(--text-muted);margin-top:4px;">
-            自动汇总 GitHub 云端机器人每 20 分钟直连体彩官网抓取的数据流与浏览器每 60 秒轮询的 NBA / 五大联赛突发伤病与完场流。电脑关机后云端照常抓取并推送到你手机。
+            GitHub 每 20 分钟计划抓取一次。页面打开时每 60 秒检查快讯和比分。伤停分类依据新闻关键词，请核对原始报道。
           </div>
         </div>
         <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
@@ -1899,29 +2186,30 @@
         <input type="text" id="inpIntelSearch" class="input-dark" placeholder="搜球队、球星或官方编号..." style="max-width:240px;" />
       </div>
 
+      <details class="cloud-odds" id="officialOdds">
+        <summary id="officialSummary">体彩官方赔率 · 等待云端数据</summary>
+        <p id="officialInfo">请稍后刷新。</p>
+        <ul id="officialRows"></ul>
+      </details>
       <div id="intelTimelineList" style="display:grid;gap:10px;"></div>
     </div>
   </section>
 
   <section id="tab-slate" class="tab-view">
   <!-- Tier 2: Unified Sport Command Bar (Replaces redundant double mode bars & bloated hero wrapper) -->
-  <div class="command-bar" id="masterSportBar" role="tablist" aria-label="球种专区切换">
+  <div class="command-bar" id="masterSportBar" role="group" aria-label="球种专区切换">
     <div class="sport-segmented">
       <button type="button" class="master-sport-btn active-split" id="btnMasterSplit">
-        <span class="sport-dot"></span>
-        <span>足篮同屏分栏</span>
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M12 4v16"/></svg><span class="long-name">足篮同屏分栏</span><span class="short-name">足篮</span>
       </button>
       <button type="button" class="master-sport-btn" id="btnMasterFtbOnly">
-        <span class="sport-dot"></span>
-        <span>竞彩足球专区</span>
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M12 4v16M2 9h4v6H2m20 0h-4V9h4"/><circle cx="12" cy="12" r="3"/></svg><span class="long-name">竞彩足球专区</span><span class="short-name">足球</span>
       </button>
       <button type="button" class="master-sport-btn" id="btnMasterBktOnly">
-        <span class="sport-dot"></span>
-        <span>竞彩篮球专区</span>
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2v20M5 5q7 7 0 14M19 5q-7 7 0 14"/></svg><span class="long-name">竞彩篮球专区</span><span class="short-name">篮球</span>
       </button>
       <button type="button" class="master-sport-btn" id="btnOmniAll">
-        <span class="sport-dot"></span>
-        <span>跨项高优总榜</span>
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V9h5v11m0 0V4h6v16m0 0v-7h5v7M2 20h20"/></svg><span class="long-name">跨项高优总榜</span><span class="short-name">总榜</span>
       </button>
       <!-- Hidden quick-filter hooks preserved for full backwards compatibility -->
       <button type="button" class="filter-chip" id="btnOmniFtb" style="display:none;">只看足球</button>
@@ -1931,7 +2219,7 @@
     <div class="command-right">
       <button type="button" class="btn-giant-oneclick" id="btnOneClickMagic">
         <svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 9 9"/><circle cx="12" cy="12" r="2"/></svg>
-        <span>联网扫描今日好球</span>
+        <span>联网更新赛程</span>
       </button>
     </div>
   </div>
@@ -1939,7 +2227,8 @@
   <!-- Quiet Telemetry & Dual Independent AI Experience Vaults + Today's Perforated Sporttery Ticket Slips -->
   <section class="oneclick-section" id="oneClickHeroSection">
     <div class="telemetry-strip">
-      <div id="oneClickStatusLine">已加载今日英超节礼日与 NBA 圣诞赛程基准盘口；点击右上角「联网扫描今日好球」可拉取实时赛况并自动吸收完场经验。</div>
+      <span id="oddsHealth"></span>
+      <div id="oneClickStatusLine">票根按工作台现有数据计算，请核对官方赛程与赔率。</div>
     </div>
 
     <div class="xp-bar-panel" id="aiExperiencePanel"></div>
@@ -2341,47 +2630,41 @@
           </div>
           <span class="seal-pill seal-green">100% 纯云端 0 Token 运行</span>
         </div>
-        <svg viewBox="0 0 880 156" class="editorial-svg-frame" role="img" aria-label="24小时纯云端实时数据流架构图">
-          <line x1="196" y1="76" x2="236" y2="76" stroke="#8A8479" stroke-width="1.5"/>
-          <polygon points="236,76 229,72 229,80" fill="#8A8479"/>
-          <line x1="428" y1="76" x2="468" y2="76" stroke="#8A8479" stroke-width="1.5"/>
-          <polygon points="468,76 461,72 461,80" fill="#8A8479"/>
-          <line x1="660" y1="76" x2="700" y2="76" stroke="#8A8479" stroke-width="1.5"/>
-          <polygon points="700,76 693,72 693,80" fill="#8A8479"/>
-
-          <g class="arch-node" data-arch-info="GitHub Actions 云端定时巡航器：每 20~30 分钟在云端 Ubuntu 容器自动唤醒一次，完全不依赖你的本地电脑，永久 0 元免开机。" style="cursor:pointer;">
-            <rect x="16" y="28" width="180" height="96" rx="10" fill="#FFFFFF" stroke="#D5CFC2" stroke-width="1.2"/>
-            <rect x="16" y="28" width="180" height="6" rx="3" fill="#181715"/>
-            <text x="32" y="58" fill="#181715" font-size="13" font-weight="700">云端定时唤醒引擎</text>
-            <text x="32" y="78" fill="#5C574F" font-size="11">GitHub Actions Cron</text>
-            <text x="32" y="98" fill="#8A8479" font-size="10.5">电脑关机亦 24h 在线</text>
-          </g>
-
-          <g class="arch-node" data-arch-info="服务端零跨域直连采集：云端 Python 脚本直接请求中国体彩官方足篮计算器网关 + ESPN NBA/五大联赛实时比分与突发伤病新闻流。" style="cursor:pointer;">
-            <rect x="236" y="28" width="192" height="96" rx="10" fill="#FFFFFF" stroke="#C7E2D8" stroke-width="1.2"/>
-            <rect x="236" y="28" width="192" height="6" rx="3" fill="#1B6B50"/>
-            <text x="252" y="58" fill="#181715" font-size="13" font-weight="700">体彩官网 + 伤病直抓</text>
-            <text x="252" y="78" fill="#1B6B50" font-size="11">webapi.sporttery + ESPN</text>
-            <text x="252" y="98" fill="#5C574F" font-size="10.5">彻底绕过浏览器跨域限制</text>
-          </g>
-
-          <g class="arch-node" data-arch-info="双擎物理隔离进化库：足球仅认90分钟常规时间，篮球含加时且分差≥22分自动按0.35x降噪写入云端经验库，并同步发布最新实时数据包。" style="cursor:pointer;">
-            <rect x="468" y="28" width="192" height="96" rx="10" fill="#FFFFFF" stroke="#F0D5BC" stroke-width="1.2"/>
-            <rect x="468" y="28" width="192" height="6" rx="3" fill="#B85518"/>
-            <text x="484" y="58" fill="#181715" font-size="13" font-weight="700">去水精算与双擎进化</text>
-            <text x="484" y="78" fill="#B85518" font-size="11">足篮独立 XP + 0.35x 降噪</text>
-            <text x="484" y="98" fill="#5C574F" font-size="10.5">云端自动提交实时数据流</text>
-          </g>
-
-          <g class="arch-node" data-arch-info="双端手机闭环交付：发现≥+4.5%正期望五星漏盘立即推送到安卓/苹果锁屏（ntfy / 微信PushPlus / Bark），手机打开 GitHub Pages 专属网址即可抄作业并复盘！" style="cursor:pointer;">
-            <rect x="700" y="28" width="164" height="96" rx="10" fill="#FFFFFF" stroke="#F2CCC7" stroke-width="1.2"/>
-            <rect x="700" y="28" width="164" height="6" rx="3" fill="#C43227"/>
-            <text x="716" y="58" fill="#181715" font-size="13" font-weight="700">手机弹窗 &amp; 云网页</text>
-            <text x="716" y="78" fill="#C43227" font-size="11">ntfy / 微信 / Bark 锁屏</text>
-            <text x="716" y="98" fill="#5C574F" font-size="10.5">GitHub Pages + Gist复盘</text>
-          </g>
-        </svg>
-        <div id="archNodeExplain" style="margin-top:8px;font-size:12px;color:var(--text-muted);padding:8px 12px;background:var(--bg-panel);border-radius:var(--radius-sm);border:1px solid var(--border-subtle);">
+        <div class="process-plate">
+          <svg class="editorial-svg-frame ledger-plot" role="group" aria-label="24小时纯云端实时数据流架构图">
+            <g class="arch-node" tabindex="0" role="button" aria-label="定时启动，GitHub Actions" aria-pressed="false" aria-controls="archNodeExplain" data-arch-info="工作流按每 20 分钟一次的计划启动。GitHub 排队时可能延迟，本地电脑可以关机。" style="--stack:0px;--across:0%">
+              <rect x="12" y="12" height="60" rx="8"/>
+              <text x="24" y="36" class="amount">01</text>
+              <text x="48" y="36" fill="var(--text-main)" font-size="14" font-weight="700">定时启动</text>
+              <text x="48" y="56">GitHub Actions</text>
+            </g>
+            <path class="flow-down flow-link" style="transform:translate(50%,0px)" d="M0 76v16m-4-4 4 4 4-4"/>
+            <path class="flow-right flow-link" style="--jump:25%" d="M-8 42h16m-4-4 4 4-4 4"/>
+            <g class="arch-node" tabindex="0" role="button" aria-label="采集赛况，中国体彩 · ESPN" aria-pressed="false" aria-controls="archNodeExplain" data-arch-info="云端脚本请求体彩足篮赔率和 ESPN 赛况、新闻。数据以各来源实际返回为准。" style="--stack:84px;--across:25%">
+              <rect x="12" y="12" height="60" rx="8"/>
+              <text x="24" y="36" class="amount">02</text>
+              <text x="48" y="36" fill="var(--text-main)" font-size="14" font-weight="700">采集赛况</text>
+              <text x="48" y="56">中国体彩 · ESPN</text>
+            </g>
+            <path class="flow-down flow-link" style="transform:translate(50%,84px)" d="M0 76v16m-4-4 4 4 4-4"/>
+            <path class="flow-right flow-link" style="--jump:50%" d="M-8 42h16m-4-4 4 4-4 4"/>
+            <g class="arch-node" tabindex="0" role="button" aria-label="更新数据，足篮分开记录" aria-pressed="false" aria-controls="archNodeExplain" data-arch-info="足球按常规时间计，篮球含加时。篮球完场分差达到 22 分时按 0.35 倍权重更新。" style="--stack:168px;--across:50%">
+              <rect x="12" y="12" height="60" rx="8"/>
+              <text x="24" y="36" class="amount">03</text>
+              <text x="48" y="36" fill="var(--text-main)" font-size="14" font-weight="700">更新数据</text>
+              <text x="48" y="56">足篮分开记录</text>
+            </g>
+            <path class="flow-down flow-link" style="transform:translate(50%,168px)" d="M0 76v16m-4-4 4 4 4-4"/>
+            <path class="flow-right flow-link" style="--jump:75%" d="M-8 42h16m-4-4 4 4-4 4"/>
+            <g class="arch-node" tabindex="0" role="button" aria-label="手机查看，GitHub Pages · Gist" aria-pressed="false" aria-controls="archNodeExplain" data-arch-info="手机通过 Pages 读取最新数据，账本可手动同步到 Gist。锁屏提醒需另配通知渠道。" style="--stack:252px;--across:75%">
+              <rect x="12" y="12" height="60" rx="8"/>
+              <text x="24" y="36" class="amount">04</text>
+              <text x="48" y="36" fill="var(--text-main)" font-size="14" font-weight="700">手机查看</text>
+              <text x="48" y="56">GitHub Pages · Gist</text>
+            </g>
+          </svg>
+        </div>
+        <div id="archNodeExplain" aria-live="polite" style="margin-top:8px;font-size:12px;color:var(--text-muted);padding:8px 12px;background:var(--bg-panel);border-radius:var(--radius-sm);border:1px solid var(--border-subtle);">
           提示：点击上方架构图中的任意模块卡片，可查看该云端环节的实时工作细节。
         </div>
       </div>
@@ -2766,8 +3049,8 @@
       example: "100元例子：你赛前投 100 元买受让队 @2.10，第三节末受让队意外领先 9 分，布朗模型算出实时真率已飙到 74%，提示你立刻反买锁死纯利。"
     },
     GIST_SYNC: {
-      cat: "对冲与资金", title: "GitHub Gist 免费私人云同步（免服务器云存档）",
-      plain: "利用 GitHub 免费的私密 Gist 接口充当你的个人加密云数据库：既能一键备份实盘账本与进化后 46 队战力，又能一键拉取 Colab 每天跑完的全量真树结果。",
+      cat: "对冲与资金", title: "GitHub Gist 手动同步",
+      plain: "用自己的 Secret Gist 保存账本和球队数据。持有链接的人可以读取内容，请勿上传敏感信息。换设备后先拉取再修改，推送前请备份。",
       example: "100元例子：在手机记下 100 元红单点「推送上云」，回家打开电脑点「拉取云端包」，无需反复下载 HTML 即可 100% 同步。"
     }
   };
@@ -3787,23 +4070,23 @@
 
     const areaPts = `${mapX(minX).toFixed(1)},${H - 24} ` + pts.join(" ") + ` ${mapX(maxX).toFixed(1)},${H - 24}`;
     return `
-      <svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto;display:block;margin-top:8px;background:var(--bg-panel);border-radius:8px;border:1px solid var(--border-subtle);">
-        <defs>
-          <linearGradient id="bktAreaGrad" x1="0" y1="0" x2="1" y2="0">
-            <stop offset="0%" stop-color="var(--accent-cyan)" stop-opacity="0.28"/>
-            <stop offset="50%" stop-color="#9A6519" stop-opacity="0.16"/>
-            <stop offset="100%" stop-color="#f97316" stop-opacity="0.30"/>
-          </linearGradient>
-        </defs>
-        <polygon points="${areaPts}" fill="url(#bktAreaGrad)"/>
-        <polyline points="${pts.join(" ")}" fill="none" stroke="var(--accent-cyan)" stroke-width="2"/>
-        <line x1="${zeroX}" y1="12" x2="${zeroX}" y2="${H - 24}" stroke="rgba(148,163,184,0.4)" stroke-dasharray="3,3"/>
-        <line x1="${spreadX}" y1="10" x2="${spreadX}" y2="${H - 24}" stroke="#f59e0b" stroke-width="1.6" stroke-dasharray="4,3"/>
-        <line x1="${meanX}" y1="10" x2="${meanX}" y2="${H - 24}" stroke="#10b981" stroke-width="1.8"/>
-        <text x="24" y="18" fill="#7dd3fc" font-size="10.5">← 客队 ${q.tA.short} 净胜区间</text>
-        <text x="${W - 145}" y="18" fill="#fdba74" font-size="10.5">主队 ${q.tH.short} 净胜区间 →</text>
-        <text x="${ clamp(Number(spreadX) - 34, 22, W - 120) }" y="${H - 8}" fill="var(--accent-gold)" font-size="10">让分线(${spreadThresh > 0 ? "+" + spreadThresh : spreadThresh})</text>
-        <text x="${ clamp(Number(meanX) - 28, 22, W - 110) }" y="29" fill="var(--accent-green)" font-size="10" font-weight="bold">AI均值 ${q.fusedMarginMean > 0 ? "+" : ""}${q.fusedMarginMean.toFixed(1)}</text>
+      <svg class="editorial-svg-frame ledger-plot" style="height:176px;margin-top:8px" role="img" aria-label="主客队净胜分布，虚线代表让分线，实线代表预测均值">
+        <text x="16" y="24">客 · ${q.tA.short} 净胜</text>
+        <text x="100%" dx="-16" y="24" text-anchor="end">主 · ${q.tH.short} 净胜</text>
+        <svg class="margin-graph" width="calc(100% - 32px)" x="16" y="32" height="104" viewBox="0 0 ${W} ${H - 24}" preserveAspectRatio="none">
+          <line x1="20" x2="${W-20}" y1="${H-25}" y2="${H-25}" class="guide"/>
+          <polygon points="${areaPts}" fill="var(--accent-orange)" opacity=".08"/>
+          <polyline points="${pts.join(" ")}" class="trace" stroke="var(--accent-orange)"/>
+          <line x1="${zeroX}" y1="0" x2="${zeroX}" y2="${H-24}" class="guide" vector-effect="non-scaling-stroke"/>
+          <line x1="${spreadX}" y1="0" x2="${spreadX}" y2="${H-24}" stroke="var(--text-muted)" stroke-width="1.5" stroke-dasharray="4 4" vector-effect="non-scaling-stroke"/>
+          <line x1="${meanX}" y1="0" x2="${meanX}" y2="${H-24}" stroke="var(--accent-orange)" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+        </svg>
+        <path d="M16 156h16" stroke="currentColor" stroke-width="2" stroke-dasharray="4 2"/>
+        <text x="36" y="160" class="amount">让分线 ${spreadThresh > 0 ? "+" + spreadThresh : spreadThresh}</text>
+        <g style="transform:translateX(100%)">
+          <path d="M-112 156h16" stroke="var(--accent-orange)" stroke-width="2"/>
+          <text x="-16" y="160" text-anchor="end" class="amount" fill="var(--accent-orange)">均值 ${q.fusedMarginMean > 0 ? "+" : ""}${q.fusedMarginMean.toFixed(1)}</text>
+        </g>
       </svg>
     `;
   }
@@ -4754,19 +5037,34 @@
     const zeroY = mapY(0).toFixed(1);
     const poly = ptsVal.map((v, i) => `${mapX(i).toFixed(1)},${mapY(v).toFixed(1)}`).join(" ");
     const area = `${mapX(0).toFixed(1)},${zeroY} ${poly} ${mapX(ptsVal.length - 1).toFixed(1)},${zeroY}`;
-    const circles = ptsVal.map((v, i) => `<circle cx="${mapX(i).toFixed(1)}" cy="${mapY(v).toFixed(1)}" r="3.5" fill="var(--bg-card)" stroke="#C43227" stroke-width="2"/>`).join("");
-    const xTicks = lbls.map((l, i) => (i === 0 || i === lbls.length - 1 || i % Math.max(1, Math.ceil(lbls.length / 4)) === 0)
-      ? `<text x="${mapX(i).toFixed(1)}" y="${H - 8}" text-anchor="middle" fill="var(--text-dim)" font-size="10">${l}</text>` : "").join("");
+    const topLabel = "+¥" + Math.round(maxV);
+    const bottomLabel = "-¥" + Math.abs(Math.round(minV));
+    const axisWidth = Math.max(60, Math.ceil((Math.max(topLabel.length, bottomLabel.length) * 8 + 16) / 4) * 4);
+    const yTop = mapY(maxV), yLow = mapY(minV);
+    const yMarks = [[0,"¥0"],[maxV,topLabel],[minV,bottomLabel]].filter(([v],i) =>
+      i === 0 || Math.abs(mapY(v) - Number(zeroY)) >= 16
+    ).map(([v,l]) => `<text class="amount" x="${axisWidth-8}" y="${mapY(v)+4}" text-anchor="end">${l}</text>`).join("");
+    const last = ptsVal.length - 1;
+    const mid = Math.round(last / 2);
+    const pct = i => 100 * i / last;
+    const circles = ptsVal.map((v,i) => (last < 20 || i === last)
+      ? `<circle cx="${pct(i)}%" cy="${mapY(v)}" r="3" fill="var(--bg-card)" stroke="var(--accent-red)" stroke-width="2"/>` : "").join("");
+    const tickText = i => String(lbls[i]).slice(-5).replace(/[<>&]/g, "");
+    const xTicks = `<text x="0" y="184">起点</text>
+      ${last>=4 ? `<text x="${pct(mid)}%" y="184" text-anchor="middle">${tickText(mid)}</text>` : ""}
+      <text x="100%" y="184" text-anchor="end">${tickText(last)}</text>`;
     return `
-      <svg viewBox="0 0 ${W} ${H}" class="editorial-svg-frame" role="img" aria-label="资金净值走势曲线">
-        <line x1="${padL}" y1="${zeroY}" x2="${W - padR}" y2="${zeroY}" stroke="var(--border-strong)" stroke-dasharray="4,4"/>
-        <text x="${padL - 6}" y="${Number(zeroY) + 3}" text-anchor="end" fill="var(--text-dim)" font-size="10">¥0</text>
-        <text x="${padL - 6}" y="${padT + 6}" text-anchor="end" fill="var(--text-dim)" font-size="10">+¥${Math.round(maxV)}</text>
-        ${minV < 0 ? `<text x="${padL - 6}" y="${H - padB}" text-anchor="end" fill="var(--text-dim)" font-size="10">-¥${Math.abs(Math.round(minV))}</text>` : ""}
-        <polygon points="${area}" fill="rgba(196, 50, 39, 0.11)"/>
-        <polyline points="${poly}" fill="none" stroke="#C43227" stroke-width="2.2"/>
-        ${circles}
-        ${xTicks}
+      <svg class="editorial-svg-frame ledger-plot" style="height:200px;--axis-width:${axisWidth}px" role="img" aria-label="资金净值走势曲线">
+        ${yMarks}
+        <svg x="${axisWidth}" class="equity-graph" width="calc(100% - ${axisWidth+16}px)" height="196" overflow="visible">
+          ${[0,1,2,3,4].map(i => `<line x1="0" x2="100%" y1="${yTop+(yLow-yTop)*i/4}" y2="${yTop+(yLow-yTop)*i/4}" class="guide" opacity=".56"/>`).join("")}
+          <line x1="0" x2="100%" y1="${zeroY}" y2="${zeroY}" stroke="currentColor" stroke-dasharray="4 4"/>
+          <svg width="100%" height="196" viewBox="${padL} 0 ${W-padL-padR} 196" preserveAspectRatio="none" overflow="visible">
+            <polygon points="${area}" fill="var(--accent-red)" opacity=".08"/>
+            <polyline points="${poly}" class="trace" stroke="var(--accent-red)"/>
+          </svg>
+          ${circles}${xTicks}
+        </svg>
       </svg>`;
   }
 
@@ -4774,23 +5072,25 @@
     if (!tagStats.length) {
       return `<div style="padding:18px;text-align:center;font-size:11.5px;color:var(--text-dim);">给已结算注单贴上归因标签后，此处自动对比各类习惯盈亏</div>`;
     }
-    const rowH = 26, H = tagStats.length * rowH + 16, W = 380, midX = 195;
+    const rowH = 44, H = tagStats.length * rowH + 16;
     const maxAbs = Math.max(50, ...tagStats.map(t => Math.abs(t.pnl)));
     const bars = tagStats.map((t, idx) => {
-      const y = 10 + idx * rowH;
-      const bw = Math.max(4, (Math.abs(t.pnl) / maxAbs) * 110);
+      const y = 8 + idx * rowH;
+      const bw = 50 * Math.abs(t.pnl) / maxAbs;
       const isPos = t.pnl >= 0;
-      const bx = isPos ? midX : (midX - bw);
-      const fill = isPos ? "#C43227" : "#3E4856";
+      const bx = isPos ? 50 : (50 - bw);
+      const fill = t.pnl > 0 ? "var(--accent-red)" : "var(--text-muted)";
       const valTxt = (isPos ? "+¥" : "-¥") + Math.abs(Math.round(t.pnl));
       return `
-        <text x="8" y="${y + 14}" fill="var(--text-main)" font-size="11">${t.label} (${t.count})</text>
-        <line x1="${midX}" y1="${y}" x2="${midX}" y2="${y + 20}" stroke="var(--border-strong)"/>
-        <rect x="${bx.toFixed(1)}" y="${y + 3}" width="${bw.toFixed(1)}" height="13" rx="3" fill="${fill}"/>
-        <text x="${W - 8}" y="${y + 14}" text-anchor="end" fill="${fill}" font-size="11" font-weight="700">${valTxt}</text>
-      `;
+        <text x="16" y="${y+16}" fill="var(--text-main)">${t.label} · ${t.count} 笔</text>
+        <text x="100%" dx="-16" y="${y+16}" text-anchor="end" class="amount" fill="${fill}">${valTxt}</text>
+        <svg x="16" class="cause-track" width="calc(100% - 32px)" y="${y+20}" height="16">
+          <rect x="0" y="4" width="100%" height="8" rx="2" fill="var(--bg-elevated)"/>
+          <rect x="${bx}%" y="4" width="${bw}%" height="8" rx="2" fill="${fill}"/>
+          <line x1="50%" y1="0" x2="50%" y2="16" stroke="currentColor"/>
+        </svg>`;
     }).join("");
-    return `<svg viewBox="0 0 ${W} ${H}" class="editorial-svg-frame" role="img" aria-label="错因与习惯盈亏归因图">${bars}</svg>`;
+    return `<svg style="height:${H}px" class="editorial-svg-frame ledger-plot" role="img" aria-label="错因与习惯盈亏归因图，左侧亏损，右侧盈利">${bars}</svg>`;
   }
 
   function renderLedger() {
@@ -5535,6 +5835,7 @@ print("Colab v4.0 Full Basketball Quant Pipeline Ready!")`;
     state.activeTab = tabName;
     document.querySelectorAll("#mainNavTabs .nav-tab").forEach(btn => {
       btn.classList.toggle("active", btn.getAttribute("data-tab") === tabName);
+      btn.setAttribute("aria-pressed", String(btn.getAttribute("data-tab") === tabName));
     });
     ["intel", "slate", "parlay", "hedge", "ledger", "engine"].forEach(t => {
       const sec = document.getElementById("tab-" + t);
@@ -5608,22 +5909,21 @@ print("Colab v4.0 Full Basketball Quant Pipeline Ready!")`;
     if (added > 0) saveState();
   }
 
-  function buildSingleXpHtml(sportLabel, colorHex, xpCount, logsArr) {
+  function buildSingleXpHtml(sportLabel, kind, xpCount, logsArr) {
     const lv = Math.floor(xpCount / 10) + 1;
     const pct = clamp(((xpCount % 10) / 10) * 100 || (xpCount > 0 ? 60 : 12), 12, 100);
     const latestLog = (logsArr && logsArr[0]) ? logsArr[0] : "基准复盘库就绪";
+    const field = kind === "ftb" ? '<rect x="2" y="2" width="100" height="52" rx="2"/><path d="M52 2v52M2 13h16v30H2m0-22h6v14H2m100 8H86V13h16m0 8h-6v14h6M18 20q9 8 0 16M86 20q-9 8 0 16"/><circle cx="52" cy="28" r="9"/><circle cx="52" cy="28" r="1"/><circle cx="13" cy="28" r="1"/><circle cx="91" cy="28" r="1"/>' : '<rect x="2" y="2" width="100" height="52" rx="2"/><path d="M52 2v52M2 20h20v16H2m100 0H82V20h20M2 6h9a22 22 0 1 1 0 44H2m100 0h-9a22 22 0 1 1 0-44h9M6 24v8m92-8v8"/><circle cx="52" cy="28" r="8"/><circle cx="22" cy="28" r="8"/><circle cx="82" cy="28" r="8"/><circle cx="9" cy="28" r="2"/><circle cx="95" cy="28" r="2"/>';
     return `
-      <div class="xp-vault-pill">
-        <div style="display:flex;align-items:center;gap:10px;min-width:0;">
-          <span style="width:7px;height:7px;border-radius:50%;background:${colorHex};flex-shrink:0;"></span>
-          <strong style="color:var(--text-main);font-weight:600;">${sportLabel}</strong>
-          <span class="mono-num" style="color:${colorHex};font-weight:700;">Lv.${lv}</span>
-          <span style="color:var(--text-muted);">已复盘 <strong class="mono-num" style="color:var(--text-main);">${xpCount}</strong> 场</span>
-          <div class="xp-mini-track" aria-hidden="true"><div class="xp-mini-fill" style="width:${pct}%;background:${colorHex};"></div></div>
+      <div class="xp-vault-pill is-${kind}">
+        <div class="xp-line">
+          <strong>${sportLabel}</strong><span class="mono-num xp-level">Lv.${lv}</span>
+          <span>复盘 <b class="mono-num">${xpCount}</b> 场</span>
+          <div class="xp-mini-track" aria-hidden="true"><div class="xp-mini-fill" style="width:${pct}%;"></div></div>
         </div>
-        <div style="font-size:11.5px;color:var(--text-dim);min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:100%;">
-          最近吸收：${latestLog}
-        </div>
+        <div class="xp-log">最近记录 · ${escapeNewsText(latestLog)}</div>
+        <details class="xp-fold"><summary>最近记录</summary>${escapeNewsText(latestLog)}</details>
+        <svg class="xp-field" viewBox="0 0 104 56" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.2">${field}</svg>
       </div>
     `;
   }
@@ -5631,19 +5931,19 @@ print("Colab v4.0 Full Basketball Quant Pipeline Ready!")`;
   function renderAiExperiencePanel() {
     const el = document.getElementById("aiExperiencePanel");
     if (!el) return;
-    const bktXp = state.xpCount || Object.keys(state.learnedIds || {}).length;
+    const bktXp = Math.max(state.cloudBktXp || 0, state.xpCount || Object.keys(state.learnedIds || {}).length);
     const ftbXp = state.ftbXpCount || (state.ftbEvoLogs ? state.ftbEvoLogs.length : 7);
     const mm = state.masterMode || "SPLIT";
 
     if (mm === "FTB_ONLY") {
-      el.innerHTML = buildSingleXpHtml("竞彩足球独立经验库", "#10b981", ftbXp, state.ftbEvoLogs || []);
+      el.innerHTML = buildSingleXpHtml("足球经验库", "ftb", ftbXp, state.ftbEvoLogs || []);
     } else if (mm === "BKT_ONLY") {
-      el.innerHTML = buildSingleXpHtml("竞彩篮球独立经验库", "#f97316", bktXp, state.evoLogs || []);
+      el.innerHTML = buildSingleXpHtml("篮球经验库", "bkt", bktXp, state.evoLogs || []);
     } else {
       el.innerHTML = `
         <div class="dual-xp-grid">
-          ${buildSingleXpHtml("竞彩足球独立经验库", "#10b981", ftbXp, state.ftbEvoLogs || [])}
-          ${buildSingleXpHtml("竞彩篮球独立经验库", "#f97316", bktXp, state.evoLogs || [])}
+          ${buildSingleXpHtml("足球经验库", "ftb", ftbXp, state.ftbEvoLogs || [])}
+          ${buildSingleXpHtml("篮球经验库", "bkt", bktXp, state.evoLogs || [])}
         </div>
       `;
     }
@@ -5766,11 +6066,14 @@ print("Colab v4.0 Full Basketball Quant Pipeline Ready!")`;
     if (bAll) {
       bAll.className = "master-sport-btn" + (mm === "ALL_MIX" ? " active-mix" : "");
     }
+    [bSplit, bFtb, bBkt, bAll].forEach(b => {
+      if (b) b.setAttribute("aria-pressed", String(b.className.includes("active-")));
+    });
     const brandEl = document.getElementById("uiBrandTitle");
     if (brandEl && state.lang !== "en") {
-      if (mm === "FTB_ONLY") brandEl.textContent = "中国竞彩 · 竞彩足球独立研判工作台";
-      else if (mm === "BKT_ONLY") brandEl.textContent = "中国竞彩 · 竞彩篮球独立研判工作台";
-      else brandEl.textContent = "中国竞彩 · 足篮实盘研判与出票工作台";
+      if (mm === "FTB_ONLY") brandEl.textContent = "竞彩足球 · 独立研判工作台";
+      else if (mm === "BKT_ONLY") brandEl.textContent = "竞彩篮球 · 独立研判工作台";
+      else brandEl.textContent = "中国竞彩 · 足篮实盘工作台";
     }
   }
 
@@ -6060,7 +6363,7 @@ print("Colab v4.0 Full Basketball Quant Pipeline Ready!")`;
 
           <div class="ticket-matchup-row">
             <span><span class="role-tag ${isFtb ? "role-ftb-home" : "role-away"}">${item.leftRole}</span>${item.leftTeam}</span>
-            <span class="mono-num" style="font-size:11px;color:var(--text-muted);font-weight:600;background:rgba(24,23,21,0.035);border:1px solid var(--border-subtle);padding:1.5px 8px;border-radius:999px;">${item.projBadge}</span>
+            <span class="ticket-projection">预测比分<b>${item.projBadge.replace("预期 ", "")}</b></span>
             <span>${item.rightTeam} <span class="role-tag ${isFtb ? "role-away" : "role-home"}" style="margin-left:4px;margin-right:0;">${item.rightRole}</span></span>
           </div>
         </div>
@@ -6069,27 +6372,27 @@ print("Colab v4.0 Full Basketball Quant Pipeline Ready!")`;
 
         <div class="ticket-lower">
           <div class="ticket-callout-box">
-            <div class="ticket-eyebrow">店里直接这样报单</div>
+            <div class="ticket-eyebrow">票根明细</div>
             <div class="ticket-shop-phrase">${item.shopWords} · 买 ${item.stake} 元</div>
           </div>
 
           <div class="ticket-metrics-3col">
             <div class="tm-cell">
-              <span class="tm-lbl">体彩赔率 SP</span>
+              <span class="tm-lbl">参考 SP</span>
               <span class="tm-val">${item.sp.toFixed(2)}</span>
             </div>
             <div class="tm-cell">
-              <span class="tm-lbl">预计兑付 (净赚)</span>
+              <span class="tm-lbl">命中兑付 (净额)</span>
               <span class="tm-val highlight">¥${item.payout} <small style="font-size:10.5px;font-weight:500;color:var(--text-muted);">(+${item.netWin})</small></span>
             </div>
             <div class="tm-cell">
-              <span class="tm-lbl">模型真率 / 保本线</span>
+              <span class="tm-lbl">模型 / 保本线</span>
               <span class="tm-val">${(item.prob * 100).toFixed(0)}% <small style="font-size:10.5px;font-weight:500;color:var(--text-muted);">/ ${(item.breakeven * 100).toFixed(0)}%</small></span>
             </div>
           </div>
 
           <div class="ticket-rule-note">
-            <strong>赢钱条件：</strong>${item.winRule}
+            <strong>命中条件　</strong>${item.winRule}
           </div>
 
           <div class="ticket-actions">
@@ -6140,12 +6443,11 @@ print("Colab v4.0 Full Basketball Quant Pipeline Ready!")`;
               <div class="sport-col-header is-ftb">
                 <div>
                   <div class="sport-col-title">
-                    <span style="width:8px;height:8px;border-radius:50%;background:#10b981;display:inline-block;"></span>
-                    <span>竞彩足球今日报单票根 (${topFtb.length})</span>
+                    <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M12 4v16M2 9h4v6H2m20 0h-4V9h4"/><circle cx="12" cy="12" r="3"/></svg>竞彩足球 <small>票根 ${topFtb.length} 场</small>
                   </div>
-                  <div class="sport-col-rule">主队在前 · 仅计 90 分钟常规与伤停补时</div>
+                  <div class="sport-col-rule">主队在前 · 90 分钟含伤停补时</div>
                 </div>
-                <button type="button" class="btn btn-sm" id="btnEnterFullFtbZone">全部 8 场足球 ${SVG_ARROW}</button>
+                <button type="button" class="btn btn-sm" id="btnEnterFullFtbZone">全部 ${ftbScored.length} 场 ${SVG_ARROW}</button>
               </div>
               ${topFtb.map((it, i) => renderTicketSlipCard(it, i, true)).join("") || '<div style="color:var(--text-muted);padding:12px;">今日足球暂无显著正期望场次，建议空仓观望。</div>'}
               ${renderComboStrip(ftbScored, true)}
@@ -6155,12 +6457,11 @@ print("Colab v4.0 Full Basketball Quant Pipeline Ready!")`;
               <div class="sport-col-header is-bkt">
                 <div>
                   <div class="sport-col-title">
-                    <span style="width:8px;height:8px;border-radius:50%;background:#f97316;display:inline-block;"></span>
-                    <span>竞彩篮球今日报单票根 (${topBkt.length})</span>
+                    <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2v20M5 5q7 7 0 14M19 5q-7 7 0 14"/></svg>竞彩篮球 <small>票根 ${topBkt.length} 场</small>
                   </div>
-                  <div class="sport-col-rule">客队在前 · 含加时赛最终总比分结算</div>
+                  <div class="sport-col-rule">客队在前 · 赛果含加时</div>
                 </div>
-                <button type="button" class="btn btn-sm" id="btnEnterFullBktZone">全部 10 场篮球 ${SVG_ARROW}</button>
+                <button type="button" class="btn btn-sm" id="btnEnterFullBktZone">全部 ${bktScored.length} 场 ${SVG_ARROW}</button>
               </div>
               ${topBkt.map((it, i) => renderTicketSlipCard(it, i, false)).join("") || '<div style="color:var(--text-muted);padding:12px;">今日篮球暂无显著正期望场次，建议空仓观望。</div>'}
               ${renderComboStrip(bktScored, false)}
@@ -6533,12 +6834,12 @@ print("Colab v4.0 Full Basketball Quant Pipeline Ready!")`;
         saveState();
         renderAll();
         btn.classList.remove("loading");
-        btn.innerHTML = '<svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 9 9"/><circle cx="12" cy="12" r="2"/></svg><span>重新联网扫描好球</span>';
-        const srcDesc = sportteryDirectHit ? "中国体彩官网 + NBA官方实时源双通道" : "NBA官方实时赛程与盘口源";
+        btn.innerHTML = '<svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 9 9"/><circle cx="12" cy="12" r="2"/></svg><span>重新联网更新</span>';
+        const srcDesc = sportteryDirectHit ? "中国体彩官网 + NBA官方实时源双通道" : "ESPN 公开赛程，部分盘口为估算";
         const xpNote = newlyLearnedCount > 0
           ? `顺带把刚打完的 <strong>${newlyLearnedCount} 场新完场赛果自动吃进了 AI 经验库</strong>（累计 ${state.xpCount} 场），`
           : `完场经验库已是最新（累计吃透 <strong>${state.xpCount} 场</strong>，无重复记账），`;
-        statusEl.innerHTML = `🎉 <strong>抓取并进化完成（${new Date().toLocaleTimeString()}）：</strong>${xpNote}已从【${srcDesc}】更新 <strong>${state.matches.length} 场</strong>待开打比赛，并用进化后的新战力挑出下方作业单！`;
+        statusEl.innerHTML = `<strong>抓取并进化完成（${new Date().toLocaleTimeString()}）：</strong>${xpNote}已从【${srcDesc}】更新 <strong>${state.matches.length} 场</strong>待开打比赛，并用进化后的新战力挑出下方作业单！`;
         SoundEngine.play("fanfare");
         showToast(`一键联网成功！已自动更新 ${state.matches.length} 场比赛并挑出好球。`);
         return;
@@ -6549,8 +6850,8 @@ print("Colab v4.0 Full Basketball Quant Pipeline Ready!")`;
       saveState();
       renderAll();
       btn.classList.remove("loading");
-      btn.innerHTML = '<svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 9 9"/><circle cx="12" cy="12" r="2"/></svg><span>重新联网扫描好球</span>';
-      statusEl.innerHTML = `🎉 <strong>抓取成功：</strong>已直连更新中国体彩今日在售 <strong>${fetchedGames.length} 场</strong>赛事并生成下方大白话推荐单！`;
+      btn.innerHTML = '<svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 9 9"/><circle cx="12" cy="12" r="2"/></svg><span>重新联网更新</span>';
+      statusEl.innerHTML = `<strong>抓取成功：</strong>已直连更新中国体彩今日在售 <strong>${fetchedGames.length} 场</strong>赛事并生成下方大白话推荐单！`;
       SoundEngine.play("fanfare");
       return;
     }
@@ -6558,10 +6859,10 @@ print("Colab v4.0 Full Basketball Quant Pipeline Ready!")`;
     // Step 1C: Graceful sandbox / offline fallback — still auto-sorts and highlights today's best verified picks in plain Chinese!
     renderAll();
     btn.classList.remove("loading");
-    btn.textContent = "🚀 一键上网找今日好球";
-    statusEl.innerHTML = `已完成全盘期望扫描（当前预览环境限制跨域直连；在本地或手机浏览器打开可直连实时接口）。以下为基于今日在售真实盘口生成的实盘报单票根：`;
+    btn.textContent = "重新联网更新";
+    statusEl.innerHTML = `暂未获取新赛程。当前保留原有票根，请稍后重试或在工具箱导入赔率。`;
     SoundEngine.play("fanfare");
-    showToast("已完成全盘 AI 扫描并生成下方大白话推荐单！（下载到本机浏览器可开启实时联网拉取）");
+    showToast("未获得新赛程，当前数据未替换。");
   }
 
   function renderAll() {
@@ -6734,7 +7035,7 @@ print("Colab v4.0 Full Basketball Quant Pipeline Ready!")`;
 
     document.getElementById("btnAudioMode").onclick = (ev) => {
       const order = ["MECH", "CRYSTAL", "MUTE"];
-      const labels = { MECH: "音效: 机械轴", CRYSTAL: "音效: 水晶琴", MUTE: "音效: 静音" };
+      const labels = { MECH: "机械轴", CRYSTAL: "水晶琴", MUTE: "静音" };
       const next = order[(order.indexOf(SoundEngine.mode) + 1) % order.length];
       SoundEngine.mode = next;
       document.getElementById("btnAudioMode").textContent = labels[next];
@@ -6745,8 +7046,8 @@ print("Colab v4.0 Full Basketball Quant Pipeline Ready!")`;
     document.getElementById("btnLangToggle").onclick = (ev) => {
       state.lang = state.lang === "zh" ? "en" : "zh";
       document.getElementById("uiBrandTitle").textContent = state.lang === "en"
-        ? "China Sporttery Basketball Quant AI Lab · v3.4 Ultimate"
-        : "中国体彩竞彩篮球 AI 量化终端 · v3.4 Ultimate";
+        ? "Sporttery · Match Desk"
+        : "中国竞彩 · 足篮实盘工作台";
       SoundEngine.play("click");
       spawnRipple(ev, state.lang === "en" ? "EN Title Active" : "中文主界面");
     };
@@ -7108,7 +7409,7 @@ print("Colab v4.0 Full Basketball Quant Pipeline Ready!")`;
           return;
         }
         state.gistId = gid; state.gistToken = tok; saveState();
-        setGistMsg("⏳ 正在加密推送账本与 46 队进化参数至 GitHub Gist...", true);
+        setGistMsg("⏳ 正在同步账本与球队参数至 GitHub Gist...", true);
         try {
           const payload = exportableState();
           const resp = await fetch("https://api.github.com/gists/" + encodeURIComponent(gid), {
@@ -7275,6 +7576,12 @@ print("Colab v4.0 Full Basketball Quant Pipeline Ready!")`;
     }
   }
 
+  function escapeNewsText(value) {
+    const span = document.createElement("span");
+    span.textContent = String(value ?? "");
+    return span.innerHTML.replaceAll('"', "&quot;");
+  }
+
   function renderIntelTab() {
     ensureCloudIntelState();
     updateIntelUnreadBadge();
@@ -7302,17 +7609,17 @@ print("Colab v4.0 Full Basketball Quant Pipeline Ready!")`;
         ? `<span class="seal-pill seal-green">竞彩足球</span>`
         : `<span class="seal-pill seal-orange">竞彩篮球</span>`;
       return `
-        <article class="intel-card ${item.unread ? "is-unread" : ""}" data-ci-id="${item.id}">
+        <article class="intel-card ${item.unread ? "is-unread" : ""}" data-ci-id="${escapeNewsText(item.id)}">
           <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;">
             <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
               ${spBadge}
               <span class="seal-pill ${cm[1]}">${cm[0]}</span>
               ${item.unread ? `<span style="font-size:11px;font-weight:700;color:var(--accent-red);">● 未读新消息</span>` : ""}
             </div>
-            <span class="mono-num" style="font-size:11px;color:var(--text-dim);">${item.time} · ${item.source}</span>
+            <span class="mono-num" style="font-size:11px;color:var(--text-dim);">${escapeNewsText(item.time)} · ${/^ci_[1-3]$/.test(item.id) ? "内置示例" : escapeNewsText(item.source)}</span>
           </div>
-          <div class="editorial-serif" style="font-size:15.5px;font-weight:700;margin-top:7px;color:var(--text-main);">${item.title}</div>
-          <div style="font-size:12.5px;color:var(--text-muted);margin-top:4px;line-height:1.55;">${item.summary}</div>
+          <div class="editorial-serif" style="font-size:15.5px;font-weight:700;margin-top:7px;color:var(--text-main);">${escapeNewsText(item.title)}</div>
+          <div style="font-size:12.5px;color:var(--text-muted);margin-top:4px;line-height:1.55;">${escapeNewsText(item.summary)}</div>
         </article>
       `;
     }).join("");
@@ -7328,8 +7635,43 @@ print("Colab v4.0 Full Basketball Quant Pipeline Ready!")`;
     });
   }
 
+  function updateCloudSummary(cf) {
+    const ftb = Array.isArray(cf.sportteryFootball) ? cf.sportteryFootball : [];
+    const bkt = Array.isArray(cf.sportteryBasketball) ? cf.sportteryBasketball : [];
+    const news = Array.isArray(cf.latestIntel) ? cf.latestIntel.length : 0;
+    const health = document.getElementById("oddsHealth");
+    const stamp = document.getElementById("clockStatusText");
+    const status = (s, rows) => cf.sources && cf.sources[s] && cf.sources[s] !== "ok"
+      ? "暂不可用" : (rows.length ? rows.length + " 场" : "暂无数据");
+    const ft = status("football", ftb), bk = status("basketball", bkt);
+    stamp.textContent = "云端 " + (cf.beijing_time || "") + " · " + news + " 条快讯";
+    health.textContent = ft === bk && !ftb.length && !bkt.length
+      ? "体彩官方赔率" + ft + "。" : "云端赔率 · 足球" + ft + "，篮球" + bk + "。";
+    document.getElementById("officialSummary").textContent = "体彩官方赔率 · 足球" + ft + "，篮球" + bk;
+    const info = document.getElementById("officialInfo");
+    info.textContent = "北京时间 " + (cf.beijing_time || "未知") + "。足球为主胜 / 平 / 客胜，篮球为客胜 / 主胜。缺失项用横线标记。";
+    if (!ftb.length && !bkt.length) info.textContent = "本次没有取得官方赔率。可在工具箱中粘贴官方赔率，或等待下次云端更新。";
+    const rows = document.getElementById("officialRows");
+    const price = v => Number(v) > 1 ? Number(v).toFixed(2) : "—";
+    rows.replaceChildren();
+    function appendRow(match, football) {
+      const line = document.createElement("li");
+      const teams = football ? [match.home, match.away] : [match.away, match.home];
+      const odds = football ? [match.spH, match.spD, match.spA] : [match.spAway, match.spHome];
+      line.textContent = (match.code || "") + "  " + teams.join(" VS ") + "　" + odds.map(price).join(" / ");
+      rows.appendChild(line);
+    }
+    ftb.forEach(m => appendRow(m, true));
+    bkt.forEach(m => appendRow(m, false));
+    if (typeof cf.xpCount === "number") state.cloudBktXp = cf.xpCount;
+    const openLogs = [...document.querySelectorAll(".xp-fold")].map(el => el.open);
+    renderAiExperiencePanel();
+    document.querySelectorAll(".xp-fold").forEach((el, i) => { el.open = !!openLogs[i]; });
+  }
+
   async function pullCloudAndLiveFeeds(manual) {
     ensureCloudIntelState();
+    let cloudFetched = false;
     const seen = new Set(state.cloudIntel.map(x => x.id));
     let added = 0;
     const nowD = new Date();
@@ -7356,11 +7698,19 @@ print("Colab v4.0 Full Basketball Quant Pipeline Ready!")`;
           if (typeof cf.ftbXpCount === "number") state.ftbXpCount = Math.max(state.ftbXpCount || 7, cf.ftbXpCount);
           const tagEl = document.getElementById("cloudFeedSourceTag");
           if (tagEl && cf.beijing_time) tagEl.textContent = "GitHub云端同步于 " + cf.beijing_time;
+          updateCloudSummary(cf);
+          cloudFetched = true;
         }
       }
     } catch (e) {}
-
-
+    if (!cloudFetched) {
+      document.getElementById("clockStatusText").textContent = "未连接云端 · 使用已存数据";
+      document.getElementById("oddsHealth").textContent = "官方赔率未更新。";
+      document.getElementById("cloudFeedSourceTag").textContent = "云端未连接";
+      document.getElementById("officialSummary").textContent = "官方赔率未更新";
+      document.getElementById("officialInfo").textContent = "请检查网络后重试。";
+      document.getElementById("officialRows").replaceChildren();
+    }
     const liveUrls = [
       { sport: "basketball", kind: "news", url: "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?limit=4" },
       { sport: "football", kind: "news", url: "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/news?limit=4" },
@@ -7439,7 +7789,7 @@ print("Colab v4.0 Full Basketball Quant Pipeline Ready!")`;
     updateIntelUnreadBadge();
     if (state.activeTab === "intel") renderIntelTab();
     if (manual) {
-      showToast(added > 0 ? `已抓回 ${added} 条最新实时伤病与赛况消息！` : "已联网校准：当前全部伤病与比分已是最新状态");
+      showToast(!cloudFetched && !added ? "暂未取得新消息，请稍后重试。" : added > 0 ? `已抓回 ${added} 条最新实时伤病与赛况消息！` : "已联网校准：当前全部伤病与比分已是最新状态");
     }
   }
 
@@ -7516,8 +7866,14 @@ print("Colab v4.0 Full Basketball Quant Pipeline Ready!")`;
     }
     const btnTheme = document.getElementById("btnThemePaperDark");
     if (btnTheme) {
+      const syncThemeButton = () => {
+        btnTheme.innerHTML = state.paperTheme === "dark" ? '<span class="desktop-extra">深墨 / </span>雅白' : '<span class="desktop-extra">雅白 / </span>深墨';
+        btnTheme.setAttribute("aria-pressed", String(state.paperTheme === "dark"));
+      };
+      syncThemeButton();
       btnTheme.onclick = () => {
         state.paperTheme = state.paperTheme === "dark" ? "paper" : "dark";
+        syncThemeButton();
         document.body.setAttribute("data-theme", state.paperTheme === "dark" ? "dark" : "paper");
         saveState();
         showToast(state.paperTheme === "dark" ? "已切换至夜航深墨模式" : "已切换至瑞士编辑部雅白纸张模式");
@@ -7634,7 +7990,14 @@ print("Colab v4.0 Full Basketball Quant Pipeline Ready!")`;
     }
 
     document.querySelectorAll(".arch-node").forEach(g => {
+      g.onkeydown = event => {
+        if (event.key === "Enter" || event.key === " ") {
+          event.preventDefault();
+          g.dispatchEvent(new MouseEvent("click", { bubbles: true }));
+        }
+      };
       g.onclick = () => {
+        document.querySelectorAll(".arch-node").forEach(el => el.setAttribute("aria-pressed", String(el === g)));
         const info = g.getAttribute("data-arch-info");
         const box = document.getElementById("archNodeExplain");
         if (box && info) box.textContent = info;
