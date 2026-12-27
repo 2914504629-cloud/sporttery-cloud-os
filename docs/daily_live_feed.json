@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-27T09:26:32.630706+00:00",
+  "updated_at": "2026-12-27T16:37:54.242783+00:00",
   "sources": {
     "news": 3,
     "scoreboards": 6,
     "basketball": "HTTP 567",
     "football": "HTTP 567"
   },
-  "beijing_time": "12-27 17:26",
+  "beijing_time": "12-28 00:37",
   "xpCount": 33,
-  "ftbXpCount": 21,
+  "ftbXpCount": 22,
   "teamEloOffsets": {
     "BOS": 10.67,
     "OKC": 12.7,
@@ -47,6 +47,56 @@
     "IPS": -6.5
   },
   "latestIntel": [
+    {
+      "id": "cloud_news_50890572",
+      "time": "12-28 00:37",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Fantasy adds, NBA bets to make Sunday: Lights, Camara, action for Trail Blazers",
+      "summary": "Jim McCormick breaks down Sunday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50851408",
+      "time": "12-28 00:37",
+      "sport": "football",
+      "category": "injury",
+      "title": "[云端英超快讯] Premier League live updates: Struggling Man United host Forest after Chelsea win",
+      "summary": "Man United will try to get off the foot of the table vs. Nottingham Forest. Earlier, Chelsea's João Pedro scored a hat trick in a 3-1 win against Coventry, but went off injured. Join ESPN for updates.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50813183",
+      "time": "12-28 00:37",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Chelsea's João Pedro nets sublime hat-trick on return to sink Coventry",
+      "summary": "João Pedro marked his return to Chelsea's starting line-up with a hat-trick which helped the Blues to a much-needed 3-1 victory over Coventry.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50891753",
+      "time": "12-28 00:37",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Maresca: Donnarumma may need resting after his mistakes",
+      "summary": "Manchester City manager Enzo Maresca believes Gianluigi Donnarumma may need 'resting' after his mistake against Newcastle in the Premier League.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50890201",
+      "time": "12-28 00:37",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Transfer rumors, news: Man United's Marcus Rashford to join Harry Kane at Bayern?",
+      "summary": "Manchester United forward Marcus Rashford is being tracked by Bayern for a January move. Transfer Talk has the latest.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
     {
       "id": "cloud_news_50889913",
       "time": "12-27 17:26",
@@ -244,56 +294,6 @@
       "category": "line",
       "title": "[云端英超快讯] Gianluigi Donnarumma's Newcastle error sees Man City keeper take unwanted stat",
       "summary": "Gianluigi Donnarumma leads the Premier League for errors leading to a goal after his fourth of the season during Manchester City's 2-1 win at Newcastle United.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50886704",
-      "time": "12-27 07:00",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Iraola: 'I was very disappointed' on Liverpool's draw against Hull",
-      "summary": "Andoni Iraola spoke to the press after Liverpool's 1-1 draw away to Hull City in the Premier League and how he found the result dissapointing.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50884610",
-      "time": "12-27 03:29",
-      "sport": "basketball",
-      "category": "injury",
-      "title": "[云端NBA快讯] Fantasy basketball adds and NBA bets: Vucevic, Flemings stand out on Saturday",
-      "summary": "Jim McCormick breaks down Saturday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50885644",
-      "time": "12-27 03:29",
-      "sport": "football",
-      "category": "injury",
-      "title": "[云端英超快讯] Roberto De Zerbi on dropped Omar Marmoush: 'What he is doing so far is not enough'",
-      "summary": "Roberto De Zerbi fired a warning to his faltering Tottenham attackers after he dropped Omar Marmoush for Saturday's 1-0 home win over Bournemouth.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50885646",
-      "time": "12-27 03:29",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Álvaro Arbeloa says he feels Fulham owners' backing despite latest defeat",
-      "summary": "Alvaro Arbeloa believes he still has the backing of Fulham's owners despite their 4-0 Boxing Day defeat to Brighton adding to the increasingly serious threat of relegation.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50885552",
-      "time": "12-27 03:29",
-      "sport": "football",
-      "category": "injury",
-      "title": "[云端英超快讯] David Moyes brushes off sacking chants from Everton fans: 'Used to it'",
-      "summary": "Everton manager David Moyes brushed off \"sacked in the morning\" chants from some of his own fans after a 2-0 defeat at home to Sunderland made it seven matches without victory.",
       "source": "GitHub Cloud · 英超",
       "unread": true
     }
