@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T23:00:12.983227+00:00",
-  "xpCount": 27,
+  "updated_at": "2026-12-27T02:28:42.457735+00:00",
+  "xpCount": 30,
   "ftbXpCount": 21,
   "learnedIds": {
     "NBA_DEC25_BOS_MIA": true,
@@ -21,7 +21,10 @@
     "EPL_401878733": true,
     "NBA_401910187": true,
     "NBA_401910188": true,
-    "EPL_401878732": true
+    "EPL_401878732": true,
+    "NBA_401910189": true,
+    "NBA_401910190": true,
+    "NBA_401910191": true
   },
   "alertedPicks": {},
   "teamEloOffsets": {
@@ -40,7 +43,13 @@
     "WSH": 6.5,
     "POR": -6.5,
     "ATL": -6.5,
-    "CHA": 6.5
+    "CHA": 6.5,
+    "UTAH": -6.5,
+    "IND": 6.5,
+    "BKN": 6.5,
+    "NO": -6.5,
+    "ORL": 6.5,
+    "TOR": -6.5
   },
   "ftbEloOffsets": {
     "LIV": 9.1,
@@ -50,6 +59,96 @@
     "IPS": -6.5
   },
   "latestIntel": [
+    {
+      "id": "cloud_news_50888194",
+      "time": "12-27 10:28",
+      "sport": "basketball",
+      "category": "injury",
+      "title": "[云端NBA快讯] Julius Randle scores 33, leads Nets to 113-110 win over Pelicans",
+      "summary": "— Julius Randle scored 33 points, Trey Murphy finished with 27, and the Brooklyn Nets outlasted the New Orleans Pelicans 113-110 on Saturday night.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50888189",
+      "time": "12-27 10:28",
+      "sport": "basketball",
+      "category": "injury",
+      "title": "[云端NBA快讯] Pistons' John Collins exits with ankle injury, adding to team's injury woes",
+      "summary": "Already without Cade Cunningham and Jalen Duren, the Pistons lost forward John Collins to a left ankle injury in the opening minute against the Bulls on Saturday.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50888058",
+      "time": "12-27 10:28",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] New Orleans Pelicans vs. Brooklyn Nets: Game Highlights",
+      "summary": "New Orleans Pelicans vs. Brooklyn Nets: Game Highlights",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50887889",
+      "time": "12-27 10:28",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Pacers beat the Jazz 118-114 as Pascal Siakam scores 20",
+      "summary": "— Pascal Siakam scored 20 points, Aaron Nesmith and Kelly Oubre Jr. added 18 each, and the Indiana Pacers quelled Utah's comeback attempt to slip past the Jazz 118-114 on Saturday.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50887782",
+      "time": "12-27 10:28",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Doku saves Donnarumma with an excellent goal",
+      "summary": "Another Gianluigi Donnarumma mistake draws Newcastle level before Jérémy Doku give Manchester City the win with a spectacular strike.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50884687",
+      "time": "12-27 10:28",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Ellery Balcombe keeps clean sheet on Premier League debut, 19 years after joining Brentford",
+      "summary": "Brentford goalkeeper Ellery Balcombe was handed his Premier League debut 19 years after joining the club and kept an impressive clean sheet in a goalless draw with Ipswich on Saturday.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50887445",
+      "time": "12-27 10:28",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Hislop: The referee's whistle was blown too quickly in Liverpool fixture",
+      "summary": "Shaka Hislop voices his concern over the refereeing in Hull's recent fixture vs. Liverpool, calling it 'poor officiating'.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50887438",
+      "time": "12-27 10:28",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Fjørtoft: Donnarumma is making unbelievable mistakes for Man City",
+      "summary": "Jan Åge Fjørtoft expresses his concerns over Gianluigi Donnarumma's major error against Newcastle in the Premier League.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50887469",
+      "time": "12-27 10:28",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端西甲快讯] Fjørtoft: It would be a risk for Vinícius Júnior to go to Arsenal",
+      "summary": "Jan Åge Fjørtoft expresses his worries regarding Vinícius Júnior to Arsenal transfer rumours.",
+      "source": "GitHub Cloud · 西甲",
+      "unread": true
+    },
     {
       "id": "cloud_news_50886862",
       "time": "12-27 07:00",

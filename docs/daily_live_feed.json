@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-26T23:00:12.983227+00:00",
+  "updated_at": "2026-12-27T02:28:42.457735+00:00",
   "sources": {
     "news": 3,
     "scoreboards": 6,
-    "basketball": "HTTP 567",
-    "football": "HTTP 567"
+    "basketball": "unavailable",
+    "football": "unavailable"
   },
-  "beijing_time": "12-27 07:00",
-  "xpCount": 27,
+  "beijing_time": "12-27 10:28",
+  "xpCount": 30,
   "ftbXpCount": 21,
   "teamEloOffsets": {
     "BOS": 10.67,
@@ -25,7 +25,13 @@
     "WSH": 6.5,
     "POR": -6.5,
     "ATL": -6.5,
-    "CHA": 6.5
+    "CHA": 6.5,
+    "UTAH": -6.5,
+    "IND": 6.5,
+    "BKN": 6.5,
+    "NO": -6.5,
+    "ORL": 6.5,
+    "TOR": -6.5
   },
   "ftbEloOffsets": {
     "LIV": 9.1,
@@ -35,6 +41,96 @@
     "IPS": -6.5
   },
   "latestIntel": [
+    {
+      "id": "cloud_news_50888194",
+      "time": "12-27 10:28",
+      "sport": "basketball",
+      "category": "injury",
+      "title": "[云端NBA快讯] Julius Randle scores 33, leads Nets to 113-110 win over Pelicans",
+      "summary": "— Julius Randle scored 33 points, Trey Murphy finished with 27, and the Brooklyn Nets outlasted the New Orleans Pelicans 113-110 on Saturday night.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50888189",
+      "time": "12-27 10:28",
+      "sport": "basketball",
+      "category": "injury",
+      "title": "[云端NBA快讯] Pistons' John Collins exits with ankle injury, adding to team's injury woes",
+      "summary": "Already without Cade Cunningham and Jalen Duren, the Pistons lost forward John Collins to a left ankle injury in the opening minute against the Bulls on Saturday.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50888058",
+      "time": "12-27 10:28",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] New Orleans Pelicans vs. Brooklyn Nets: Game Highlights",
+      "summary": "New Orleans Pelicans vs. Brooklyn Nets: Game Highlights",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50887889",
+      "time": "12-27 10:28",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Pacers beat the Jazz 118-114 as Pascal Siakam scores 20",
+      "summary": "— Pascal Siakam scored 20 points, Aaron Nesmith and Kelly Oubre Jr. added 18 each, and the Indiana Pacers quelled Utah's comeback attempt to slip past the Jazz 118-114 on Saturday.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50887782",
+      "time": "12-27 10:28",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Doku saves Donnarumma with an excellent goal",
+      "summary": "Another Gianluigi Donnarumma mistake draws Newcastle level before Jérémy Doku give Manchester City the win with a spectacular strike.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50884687",
+      "time": "12-27 10:28",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Ellery Balcombe keeps clean sheet on Premier League debut, 19 years after joining Brentford",
+      "summary": "Brentford goalkeeper Ellery Balcombe was handed his Premier League debut 19 years after joining the club and kept an impressive clean sheet in a goalless draw with Ipswich on Saturday.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50887445",
+      "time": "12-27 10:28",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Hislop: The referee's whistle was blown too quickly in Liverpool fixture",
+      "summary": "Shaka Hislop voices his concern over the refereeing in Hull's recent fixture vs. Liverpool, calling it 'poor officiating'.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50887438",
+      "time": "12-27 10:28",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Fjørtoft: Donnarumma is making unbelievable mistakes for Man City",
+      "summary": "Jan Åge Fjørtoft expresses his concerns over Gianluigi Donnarumma's major error against Newcastle in the Premier League.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50887469",
+      "time": "12-27 10:28",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端西甲快讯] Fjørtoft: It would be a risk for Vinícius Júnior to go to Arsenal",
+      "summary": "Jan Åge Fjørtoft expresses his worries regarding Vinícius Júnior to Arsenal transfer rumours.",
+      "source": "GitHub Cloud · 西甲",
+      "unread": true
+    },
     {
       "id": "cloud_news_50886862",
       "time": "12-27 07:00",
@@ -193,96 +289,6 @@
       "title": "[云端英超快讯] Transfer rumors, news: Liverpool make move for Barcelona's Alejandro Balde",
       "summary": "Liverpool are looking to Barcelona again in an effort to boost their back line, with left back Alejandro Balde the next target. Transfer Talk has the latest.",
       "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50882823",
-      "time": "12-26 16:24",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] Minnesota faces Golden State, looks for 4th straight road win",
-      "summary": "Minnesota Timberwolves (21-11, fourth in the Western Conference) vs. Golden State Warriors (15-16, 11th in the Western Conference)",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50882693",
-      "time": "12-26 16:24",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] Oklahoma City takes road win streak into matchup with Houston",
-      "summary": "Oklahoma City Thunder (17-14, ninth in the Western Conference) vs. Houston Rockets (22-8, third in the Western Conference)",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50882499",
-      "time": "12-26 16:24",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] Jokic has triple-double, leads Nuggets past Curry, Warriors 116-108 in Christmas finale",
-      "summary": "— Nikola Jokic notched his 205th career regular-season triple-double with 22 points, 14 rebounds and 14 assists, Jamal Murray added 27 points, and the Denver Nuggets beat the Golden State Warriors 116-108 in the Christmas Day nightcap Friday.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50850095",
-      "time": "12-26 16:24",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] NBA Christmas games: Reasons for hope, concern for 10 contenders",
-      "summary": "'Tis the season for hope. But these 10 contenders also have some coal in their stockings.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50880233",
-      "time": "12-26 16:24",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Tottenham boss De Zerbi on struggling Solanke: 'I hugged him many times'",
-      "summary": "Roberto De Zerbi has acknowledged Tottenham forward Dominic Solanke is struggling for confidence after a run of one goal in nine matches.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50877559",
-      "time": "12-26 16:24",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Transfer rumors, news: Arsenal eye loan move for Real Madrid's Vinícius Júnior",
-      "summary": "Real Madrid winger Vinícius Júnior could leave on loan in January, which has Arsenal interested again. Transfer Talk has the latest.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50838019",
-      "time": "12-26 16:24",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] ESPN FC's favorite home, away and third kits from Premier League clubs",
-      "summary": "We voted on our favorite home, away and third kits from the biggest Premier League clubs to come up with ESPN's favorite shirts.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50847007",
-      "time": "12-26 16:24",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Which Premier League players are banned for Boxing Day?",
-      "summary": "This Christmas, there are a few Premier League players that will be getting an extra chunk of time off -- although they would probably prefer to be on the pitch.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50872830",
-      "time": "12-26 16:24",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端西甲快讯] Soccer's hottest teams at end of 2026: Can anyone stop Real Madrid or Barcelona?",
-      "summary": "Is there any team hotter in world soccer right now than Real Madrid? Bill Connelly crunches the numbers to tell us the most in-form European teams over Christmas.",
-      "source": "GitHub Cloud · 西甲",
       "unread": true
     }
   ],
