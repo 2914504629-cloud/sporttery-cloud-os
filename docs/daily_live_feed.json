@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-27T16:37:54.242783+00:00",
+  "updated_at": "2026-12-27T21:01:53.226706+00:00",
   "sources": {
     "news": 3,
     "scoreboards": 6,
     "basketball": "HTTP 567",
     "football": "HTTP 567"
   },
-  "beijing_time": "12-28 00:37",
+  "beijing_time": "12-28 05:01",
   "xpCount": 33,
-  "ftbXpCount": 22,
+  "ftbXpCount": 24,
   "teamEloOffsets": {
     "BOS": 10.67,
     "OKC": 12.7,
@@ -47,6 +47,56 @@
     "IPS": -6.5
   },
   "latestIntel": [
+    {
+      "id": "cloud_news_50892707",
+      "time": "12-28 05:01",
+      "sport": "basketball",
+      "category": "injury",
+      "title": "[云端NBA快讯] Victor Wembanyama to sit out Hawks matchup after Christmas Day ankle sprain",
+      "summary": "The Spurs have ruled out Victor Wembanyama against the Hawks due to a sprained left ankle suffered Christmas Day against the Knicks.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50894003",
+      "time": "12-28 05:01",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Pochettino: I want Rashford to stay at Manchester United",
+      "summary": "Manchester United manager Mauricio Pochettino has revealed that he wants Marcus Rashford to stay at the club.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50893298",
+      "time": "12-28 05:01",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Everton captain James Tarkowski: Fans have 'every right' to boo us",
+      "summary": "Everton captain James Tarkowski sided with fans who booed the team's 2-0 defeat at home to Sunderland but stressed manager David Moyes should not be the only one to shoulder the blame.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50892651",
+      "time": "12-28 05:01",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Alonso: Fofana should apologise to Chelsea fans for his mistakes",
+      "summary": "Chelsea manager Xabi Alonso believes Wesley Fofana needs to apologise to the Chelsea fans after getting booed in Chelsea's 3-1 victory over Coventry City in the Premier League.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50813188",
+      "time": "12-28 05:01",
+      "sport": "football",
+      "category": "injury",
+      "title": "[云端英超快讯] Man United move out of relegation zone with 2-0 win over Nottingham Forest",
+      "summary": "Marcus Rashford's first Manchester United goal in more than two years helped Mauricio Pochettino's side beat Nottingham Forest to move off the bottom and out of the Premier League relegation zone.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
     {
       "id": "cloud_news_50890572",
       "time": "12-28 00:37",
@@ -245,56 +295,6 @@
       "title": "[云端NBA快讯] Dybantsa and Riley lead the Wizards to a 123-113 win over Trail Blazers despite Davis' absence",
       "summary": "— AJ Dybantsa scored 25 points, Will Riley and Alex Sarr added 24 apiece, and the Washington Wizards beat the Portland Trail Blazers 123-113 on Saturday.",
       "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50886215",
-      "time": "12-27 07:00",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] Portland Trail Blazers vs. Washington Wizards: Game Highlights",
-      "summary": "Portland Trail Blazers vs. Washington Wizards: Game Highlights",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50885757",
-      "time": "12-27 07:00",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] Travel-weary Trent held scoreless in debut with Blazers",
-      "summary": "Gary Trent Jr. was held scoreless in his first game for the Trail Blazers on Saturday after being released by the Bucks.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50886875",
-      "time": "12-27 07:00",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] No beef with Frank Lampard over '05 ankle break in Chelsea - Liverpool clash - Xabi Alonso",
-      "summary": "Xabi Alonso said he has buried the hatchet with Frank Lampard after a tackle from the former Chelsea midfielder in 2005 left him with a broken ankle.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50886962",
-      "time": "12-27 07:00",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Arsenal's Mikel Arteta wary of 'very dangerous' Crystal Palace clash",
-      "summary": "Mikel Arteta has sounded the alarm bell ahead of Arsenal's \"very dangerous\" clash with Crystal Palace as he demanded his Premier League champions keep their foot on the gas in their quest for back-to-back titles.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50886794",
-      "time": "12-27 07:00",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Gianluigi Donnarumma's Newcastle error sees Man City keeper take unwanted stat",
-      "summary": "Gianluigi Donnarumma leads the Premier League for errors leading to a goal after his fourth of the season during Manchester City's 2-1 win at Newcastle United.",
-      "source": "GitHub Cloud · 英超",
       "unread": true
     }
   ],

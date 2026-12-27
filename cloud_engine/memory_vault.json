@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-27T16:37:54.242783+00:00",
+  "updated_at": "2026-12-27T21:01:53.226706+00:00",
   "xpCount": 33,
-  "ftbXpCount": 22,
+  "ftbXpCount": 24,
   "learnedIds": {
     "NBA_DEC25_BOS_MIA": true,
     "NBA_DEC25_PHI_LAL": true,
@@ -28,7 +28,9 @@
     "NBA_401910192": true,
     "NBA_401910193": true,
     "NBA_401910194": true,
-    "EPL_401878736": true
+    "EPL_401878736": true,
+    "EPL_401879195": true,
+    "EPL_401878735": true
   },
   "alertedPicks": {},
   "teamEloOffsets": {
@@ -69,6 +71,56 @@
     "IPS": -6.5
   },
   "latestIntel": [
+    {
+      "id": "cloud_news_50892707",
+      "time": "12-28 05:01",
+      "sport": "basketball",
+      "category": "injury",
+      "title": "[云端NBA快讯] Victor Wembanyama to sit out Hawks matchup after Christmas Day ankle sprain",
+      "summary": "The Spurs have ruled out Victor Wembanyama against the Hawks due to a sprained left ankle suffered Christmas Day against the Knicks.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50894003",
+      "time": "12-28 05:01",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Pochettino: I want Rashford to stay at Manchester United",
+      "summary": "Manchester United manager Mauricio Pochettino has revealed that he wants Marcus Rashford to stay at the club.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50893298",
+      "time": "12-28 05:01",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Everton captain James Tarkowski: Fans have 'every right' to boo us",
+      "summary": "Everton captain James Tarkowski sided with fans who booed the team's 2-0 defeat at home to Sunderland but stressed manager David Moyes should not be the only one to shoulder the blame.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50892651",
+      "time": "12-28 05:01",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Alonso: Fofana should apologise to Chelsea fans for his mistakes",
+      "summary": "Chelsea manager Xabi Alonso believes Wesley Fofana needs to apologise to the Chelsea fans after getting booed in Chelsea's 3-1 victory over Coventry City in the Premier League.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50813188",
+      "time": "12-28 05:01",
+      "sport": "football",
+      "category": "injury",
+      "title": "[云端英超快讯] Man United move out of relegation zone with 2-0 win over Nottingham Forest",
+      "summary": "Marcus Rashford's first Manchester United goal in more than two years helped Mauricio Pochettino's side beat Nottingham Forest to move off the bottom and out of the Premier League relegation zone.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
     {
       "id": "cloud_news_50890572",
       "time": "12-28 00:37",
@@ -467,56 +519,6 @@
       "title": "[云端英超快讯] Transfer rumors, news: Arsenal eye loan move for Real Madrid's Vinícius Júnior",
       "summary": "Real Madrid winger Vinícius Júnior could leave on loan in January, which has Arsenal interested again. Transfer Talk has the latest.",
       "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50838019",
-      "time": "12-26 16:24",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] ESPN FC's favorite home, away and third kits from Premier League clubs",
-      "summary": "We voted on our favorite home, away and third kits from the biggest Premier League clubs to come up with ESPN's favorite shirts.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50847007",
-      "time": "12-26 16:24",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Which Premier League players are banned for Boxing Day?",
-      "summary": "This Christmas, there are a few Premier League players that will be getting an extra chunk of time off -- although they would probably prefer to be on the pitch.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50872830",
-      "time": "12-26 16:24",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端西甲快讯] Soccer's hottest teams at end of 2026: Can anyone stop Real Madrid or Barcelona?",
-      "summary": "Is there any team hotter in world soccer right now than Real Madrid? Bill Connelly crunches the numbers to tell us the most in-form European teams over Christmas.",
-      "source": "GitHub Cloud · 西甲",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50872274",
-      "time": "12-26 16:24",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端西甲快讯] Has Hansi Flick created the perfect winning culture at Barcelona?",
-      "summary": "ESPN's Steve Nicol and Shaka Hislop join Dan Thomas to discuss Hansi Flick's time as Barcelona head coach.",
-      "source": "GitHub Cloud · 西甲",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50622089",
-      "time": "12-26 16:24",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端西甲快讯] Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
-      "summary": "It's the most wonderful time of the year! We peruse the most stylish and garish sweaters that soccer clubs have made for fans to wear over the holidays.",
-      "source": "GitHub Cloud · 西甲",
       "unread": true
     }
   ]
