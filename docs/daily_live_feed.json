@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-27T02:28:42.457735+00:00",
+  "updated_at": "2026-12-27T09:26:32.630706+00:00",
   "sources": {
     "news": 3,
     "scoreboards": 6,
-    "basketball": "unavailable",
-    "football": "unavailable"
+    "basketball": "HTTP 567",
+    "football": "HTTP 567"
   },
-  "beijing_time": "12-27 10:28",
-  "xpCount": 30,
+  "beijing_time": "12-27 17:26",
+  "xpCount": 33,
   "ftbXpCount": 21,
   "teamEloOffsets": {
     "BOS": 10.67,
@@ -31,7 +31,13 @@
     "BKN": 6.5,
     "NO": -6.5,
     "ORL": 6.5,
-    "TOR": -6.5
+    "TOR": -6.5,
+    "CHI": -6.5,
+    "DET": 6.5,
+    "DAL": 6.5,
+    "PHX": -6.5,
+    "LAC": -2.27,
+    "MEM": 2.27
   },
   "ftbEloOffsets": {
     "LIV": 9.1,
@@ -41,6 +47,46 @@
     "IPS": -6.5
   },
   "latestIntel": [
+    {
+      "id": "cloud_news_50889913",
+      "time": "12-27 17:26",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Lopez and Los Angeles take on the 76ers in non-conference play",
+      "summary": "Philadelphia 76ers (20-11, second in the Eastern Conference) vs. Los Angeles Clippers (6-24, 14th in the Western Conference)",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50889841",
+      "time": "12-27 17:26",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Brooklyn takes road win streak into matchup with New York",
+      "summary": "Brooklyn Nets (12-19, 13th in the Eastern Conference) vs. New York Knicks (15-16, seventh in the Eastern Conference)",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50889840",
+      "time": "12-27 17:26",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Kings face the Jazz on 3-game skid",
+      "summary": "Utah Jazz (8-24, 12th in the Western Conference) vs. Sacramento Kings (4-25, 15th in the Western Conference)",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50889839",
+      "time": "12-27 17:26",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Wembanyama leads San Antonio against Atlanta after 41-point showing",
+      "summary": "Atlanta Hawks (18-12, fourth in the Eastern Conference) vs. San Antonio Spurs (27-6, first in the Western Conference)",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
     {
       "id": "cloud_news_50888194",
       "time": "12-27 10:28",
@@ -248,46 +294,6 @@
       "category": "injury",
       "title": "[云端英超快讯] David Moyes brushes off sacking chants from Everton fans: 'Used to it'",
       "summary": "Everton manager David Moyes brushed off \"sacked in the morning\" chants from some of his own fans after a 2-0 defeat at home to Sunderland made it seven matches without victory.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50851055",
-      "time": "12-26 23:16",
-      "sport": "football",
-      "category": "injury",
-      "title": "[云端英超快讯] Premier League live updates: Maddison strikes as Spurs host Bournemouth",
-      "summary": "It's Boxing Day, so settle in for some post-Christmas soccer action by joining ESPN for live updates and analysis from Saturday's Premier League games.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50884162",
-      "time": "12-26 23:16",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Mauricio Pochettino: Any Man United arrivals in January must 'perform' right away",
-      "summary": "Mauricio Pochettino has said any Manchester United signings in January need to be ready to make an immediate impact.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50813150",
-      "time": "12-26 23:16",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Aston Villa beat Leeds as Ilia Gruev own goal extends unbeaten run to 13 games",
-      "summary": "Ilia Gruev's calamitous own goal helped Aston Villa beat Leeds 2-0 to extend their unbeaten Premier League run to 13 games.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50882927",
-      "time": "12-26 23:16",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Transfer rumors, news: Liverpool make move for Barcelona's Alejandro Balde",
-      "summary": "Liverpool are looking to Barcelona again in an effort to boost their back line, with left back Alejandro Balde the next target. Transfer Talk has the latest.",
       "source": "GitHub Cloud · 英超",
       "unread": true
     }

@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T02:28:42.457735+00:00",
-  "xpCount": 30,
+  "updated_at": "2026-12-27T09:26:32.630706+00:00",
+  "xpCount": 33,
   "ftbXpCount": 21,
   "learnedIds": {
     "NBA_DEC25_BOS_MIA": true,
@@ -24,7 +24,10 @@
     "EPL_401878732": true,
     "NBA_401910189": true,
     "NBA_401910190": true,
-    "NBA_401910191": true
+    "NBA_401910191": true,
+    "NBA_401910192": true,
+    "NBA_401910193": true,
+    "NBA_401910194": true
   },
   "alertedPicks": {},
   "teamEloOffsets": {
@@ -49,7 +52,13 @@
     "BKN": 6.5,
     "NO": -6.5,
     "ORL": 6.5,
-    "TOR": -6.5
+    "TOR": -6.5,
+    "CHI": -6.5,
+    "DET": 6.5,
+    "DAL": 6.5,
+    "PHX": -6.5,
+    "LAC": -2.27,
+    "MEM": 2.27
   },
   "ftbEloOffsets": {
     "LIV": 9.1,
@@ -59,6 +68,46 @@
     "IPS": -6.5
   },
   "latestIntel": [
+    {
+      "id": "cloud_news_50889913",
+      "time": "12-27 17:26",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Lopez and Los Angeles take on the 76ers in non-conference play",
+      "summary": "Philadelphia 76ers (20-11, second in the Eastern Conference) vs. Los Angeles Clippers (6-24, 14th in the Western Conference)",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50889841",
+      "time": "12-27 17:26",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Brooklyn takes road win streak into matchup with New York",
+      "summary": "Brooklyn Nets (12-19, 13th in the Eastern Conference) vs. New York Knicks (15-16, seventh in the Eastern Conference)",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50889840",
+      "time": "12-27 17:26",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Kings face the Jazz on 3-game skid",
+      "summary": "Utah Jazz (8-24, 12th in the Western Conference) vs. Sacramento Kings (4-25, 15th in the Western Conference)",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50889839",
+      "time": "12-27 17:26",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Wembanyama leads San Antonio against Atlanta after 41-point showing",
+      "summary": "Atlanta Hawks (18-12, fourth in the Eastern Conference) vs. San Antonio Spurs (27-6, first in the Western Conference)",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
     {
       "id": "cloud_news_50888194",
       "time": "12-27 10:28",
