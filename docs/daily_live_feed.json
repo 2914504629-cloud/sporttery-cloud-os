@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-28T08:51:10.726164+00:00",
+  "updated_at": "2026-12-28T19:54:12.671225+00:00",
   "sources": {
     "news": 3,
     "scoreboards": 6,
     "basketball": "HTTP 567",
     "football": "HTTP 567"
   },
-  "beijing_time": "12-28 16:51",
+  "beijing_time": "12-29 03:54",
   "xpCount": 45,
   "ftbXpCount": 24,
   "teamEloOffsets": {
@@ -51,6 +51,106 @@
     "IPS": -6.5
   },
   "latestIntel": [
+    {
+      "id": "cloud_news_50902680",
+      "time": "12-29 03:54",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Sources: Nuggets granting veteran DeMar DeRozan his release",
+      "summary": "The Nuggets are granting veteran wing DeMar DeRozan his release, league sources told ESPN's Shams Charania, ending the partnership less than halfway through DeRozan's lone season in Denver.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50028196",
+      "time": "12-29 03:54",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
+      "summary": "We have the latest NBA trade news, rumblings and analysis from ESPN's insiders, with daily updates until the Feb. 11 deadline.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50902209",
+      "time": "12-29 03:54",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Risers and fallers: Nikola Vucevic back on radar, Amen Thompson taking step back",
+      "summary": "Steve Alexander looks at three players on the rise and three who are slumping and how fantasy managers should react.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50901680",
+      "time": "12-29 03:54",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Fantasy adds, NBA bets to make for Monday: Big night ahead for Yaxel Lendeborg?",
+      "summary": "Andre Snellings breaks down Monday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50901393",
+      "time": "12-29 03:54",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Bobby Kerr, Sunderland's 1973 FA Cup-winning captain, dies aged 79",
+      "summary": "Sunderland's 1973 FA Cup-winning captain Bobby Kerr has died at the age of 79.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_49703019",
+      "time": "12-29 03:54",
+      "sport": "football",
+      "category": "injury",
+      "title": "[云端英超快讯] VAR review: Why Havertz goal vs. Palace was hard to rule out",
+      "summary": "Kai Havertz' opening goal in Arsenal's 1-1 draw with Crystal Palace was controversial, but it was hard for VAR to intervene.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50899934",
+      "time": "12-29 03:54",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Marcus Rashford has 'massive' Man United role - Youri Tielemans",
+      "summary": "Youri Tielemans believes Marcus Rashford has a \"massive\" role to play as Mauricio Pochettino looks to lift Manchester United.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50899698",
+      "time": "12-29 03:54",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Pochettino wants Rashford to stay at Man United",
+      "summary": "Mauricio Pochettino discusses the January transfer window and Marcus Rashford's future, with the striker having been linked with a move away from Old Trafford.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50900895",
+      "time": "12-29 03:54",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端西甲快讯] Real Madrid's Vinícius Júnior to join Barcelona? Why story isn't all it seems",
+      "summary": "One sensational transfer story in the Catalan press appears to claim that Vinícius Júnior has been offered to Real Madrid's bitter rivals, Barcelona. Surely it's too good to be true?",
+      "source": "GitHub Cloud · 西甲",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50898888",
+      "time": "12-29 03:54",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端西甲快讯] Transfer rumors, news: Real Madrid believe Barcelona more likely to sign Haaland",
+      "summary": "Real Madrid believe rivals Barcelona are a better fit for Manchester City striker Erling Haaland. Transfer Talk has the latest.",
+      "source": "GitHub Cloud · 西甲",
+      "unread": true
+    },
     {
       "id": "cloud_news_50898632",
       "time": "12-28 16:51",
@@ -199,106 +299,6 @@
       "title": "[云端西甲快讯] Soccer's hottest teams at end of 2026: Can anyone stop Real Madrid or Barcelona?",
       "summary": "Is there any team hotter in world soccer right now than Real Madrid? Bill Connelly crunches the numbers to tell us the most in-form European teams over Christmas.",
       "source": "GitHub Cloud · 西甲",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50892707",
-      "time": "12-28 05:01",
-      "sport": "basketball",
-      "category": "injury",
-      "title": "[云端NBA快讯] Victor Wembanyama to sit out Hawks matchup after Christmas Day ankle sprain",
-      "summary": "The Spurs have ruled out Victor Wembanyama against the Hawks due to a sprained left ankle suffered Christmas Day against the Knicks.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50894003",
-      "time": "12-28 05:01",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Pochettino: I want Rashford to stay at Manchester United",
-      "summary": "Manchester United manager Mauricio Pochettino has revealed that he wants Marcus Rashford to stay at the club.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50893298",
-      "time": "12-28 05:01",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Everton captain James Tarkowski: Fans have 'every right' to boo us",
-      "summary": "Everton captain James Tarkowski sided with fans who booed the team's 2-0 defeat at home to Sunderland but stressed manager David Moyes should not be the only one to shoulder the blame.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50892651",
-      "time": "12-28 05:01",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Alonso: Fofana should apologise to Chelsea fans for his mistakes",
-      "summary": "Chelsea manager Xabi Alonso believes Wesley Fofana needs to apologise to the Chelsea fans after getting booed in Chelsea's 3-1 victory over Coventry City in the Premier League.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50813188",
-      "time": "12-28 05:01",
-      "sport": "football",
-      "category": "injury",
-      "title": "[云端英超快讯] Man United move out of relegation zone with 2-0 win over Nottingham Forest",
-      "summary": "Marcus Rashford's first Manchester United goal in more than two years helped Mauricio Pochettino's side beat Nottingham Forest to move off the bottom and out of the Premier League relegation zone.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50890572",
-      "time": "12-28 00:37",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] Fantasy adds, NBA bets to make Sunday: Lights, Camara, action for Trail Blazers",
-      "summary": "Jim McCormick breaks down Sunday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50851408",
-      "time": "12-28 00:37",
-      "sport": "football",
-      "category": "injury",
-      "title": "[云端英超快讯] Premier League live updates: Struggling Man United host Forest after Chelsea win",
-      "summary": "Man United will try to get off the foot of the table vs. Nottingham Forest. Earlier, Chelsea's João Pedro scored a hat trick in a 3-1 win against Coventry, but went off injured. Join ESPN for updates.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50813183",
-      "time": "12-28 00:37",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Chelsea's João Pedro nets sublime hat-trick on return to sink Coventry",
-      "summary": "João Pedro marked his return to Chelsea's starting line-up with a hat-trick which helped the Blues to a much-needed 3-1 victory over Coventry.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50891753",
-      "time": "12-28 00:37",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Maresca: Donnarumma may need resting after his mistakes",
-      "summary": "Manchester City manager Enzo Maresca believes Gianluigi Donnarumma may need 'resting' after his mistake against Newcastle in the Premier League.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50890201",
-      "time": "12-28 00:37",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Transfer rumors, news: Man United's Marcus Rashford to join Harry Kane at Bayern?",
-      "summary": "Manchester United forward Marcus Rashford is being tracked by Bayern for a January move. Transfer Talk has the latest.",
-      "source": "GitHub Cloud · 英超",
       "unread": true
     }
   ],
