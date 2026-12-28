@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-27T21:01:53.226706+00:00",
+  "updated_at": "2026-12-28T01:22:35.418748+00:00",
   "sources": {
     "news": 3,
     "scoreboards": 6,
     "basketball": "HTTP 567",
     "football": "HTTP 567"
   },
-  "beijing_time": "12-28 05:01",
-  "xpCount": 33,
+  "beijing_time": "12-28 09:22",
+  "xpCount": 34,
   "ftbXpCount": 24,
   "teamEloOffsets": {
     "BOS": 10.67,
-    "OKC": 12.7,
+    "OKC": 19.2,
     "DEN": 11.3,
     "PHI": 5.77,
     "SAS": 4.1,
@@ -37,7 +37,8 @@
     "DAL": 6.5,
     "PHX": -6.5,
     "LAC": -2.27,
-    "MEM": 2.27
+    "MEM": 2.27,
+    "HOU": -6.5
   },
   "ftbEloOffsets": {
     "LIV": 9.1,
@@ -47,6 +48,96 @@
     "IPS": -6.5
   },
   "latestIntel": [
+    {
+      "id": "cloud_news_50896265",
+      "time": "12-28 09:22",
+      "sport": "basketball",
+      "category": "injury",
+      "title": "[云端NBA快讯] Thunder crush Rockets as 17.5-point dogs in season's largest upset",
+      "summary": "- Jared McCain had 29 points, Nikola Topic scored a career-high 20, and the injury-depleted Oklahoma City Thunder beat the Houston Rockets 119-102 on Sunday.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50895707",
+      "time": "12-28 09:22",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Knicks' Josh Hart reflects on his own contract hopes after KAT extension",
+      "summary": "After the Knicks signed Karl-Anthony Towns to an extension last week, Josh Hart reflected Sunday, \"I could get extended tomorrow, I could get traded tomorrow. The NBA is an interesting place, so you go with it.\"",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50895606",
+      "time": "12-28 09:22",
+      "sport": "basketball",
+      "category": "injury",
+      "title": "[云端NBA快讯] Tyler Herro (back) returns to Bucks' starting lineup vs. Magic",
+      "summary": "Tyler Herro was back in the starting lineup for the Bucks against the Magic in Orlando on Sunday after missing four games because of a back injury.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50895495",
+      "time": "12-28 09:22",
+      "sport": "basketball",
+      "category": "injury",
+      "title": "[云端NBA快讯] Jared McCain scores 29 as the injury-depleted Thunder beat the Rockets 119-102",
+      "summary": "— Jared McCain had 29 points, Nikola Topic scored a career-high 20, and the injury-depleted Oklahoma City Thunder beat the Houston Rockets 119-102 on Sunday.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50895524",
+      "time": "12-28 09:22",
+      "sport": "football",
+      "category": "injury",
+      "title": "[云端英超快讯] Man United move out of relegation zone with win over Forest",
+      "summary": "Marcus Rashford's first goal for Manchester United in two years lifts the Red Devils to a much-needed 2-0 win over Nottingham Forest.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50895000",
+      "time": "12-28 09:22",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Arsenal's draw with Palace another sign that their defense is starting to falter",
+      "summary": "Arsenal's Premier League title was built on an almost impregnable defense. This season, however, there are signs that the champions can be got at.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50895361",
+      "time": "12-28 09:22",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Hislop: Arsenal are currently playing predictable football",
+      "summary": "Shaka Hislop reacts to Arsenal's 1-1 draw against Crystal Palace, questioning whether the squad are playing 'like the best team in English football' should.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50895035",
+      "time": "12-28 09:22",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Frank miffed after VAR allows Arsenal goal: 'No doubt' Havertz got advantage",
+      "summary": "Crystal Palace boss Thomas Frank said the Premier League needs to have more cameras for VAR use after Arsenal striker Kai Havertz's controversial goal was allowed to stand in Sunday's 1-1 draw at Selhurst Park.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50872830",
+      "time": "12-28 09:22",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端西甲快讯] Soccer's hottest teams at end of 2026: Can anyone stop Real Madrid or Barcelona?",
+      "summary": "Is there any team hotter in world soccer right now than Real Madrid? Bill Connelly crunches the numbers to tell us the most in-form European teams over Christmas.",
+      "source": "GitHub Cloud · 西甲",
+      "unread": true
+    },
     {
       "id": "cloud_news_50892707",
       "time": "12-28 05:01",
@@ -204,96 +295,6 @@
       "category": "injury",
       "title": "[云端NBA快讯] Pistons' John Collins exits with ankle injury, adding to team's injury woes",
       "summary": "Already without Cade Cunningham and Jalen Duren, the Pistons lost forward John Collins to a left ankle injury in the opening minute against the Bulls on Saturday.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50888058",
-      "time": "12-27 10:28",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] New Orleans Pelicans vs. Brooklyn Nets: Game Highlights",
-      "summary": "New Orleans Pelicans vs. Brooklyn Nets: Game Highlights",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50887889",
-      "time": "12-27 10:28",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] Pacers beat the Jazz 118-114 as Pascal Siakam scores 20",
-      "summary": "— Pascal Siakam scored 20 points, Aaron Nesmith and Kelly Oubre Jr. added 18 each, and the Indiana Pacers quelled Utah's comeback attempt to slip past the Jazz 118-114 on Saturday.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50887782",
-      "time": "12-27 10:28",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Doku saves Donnarumma with an excellent goal",
-      "summary": "Another Gianluigi Donnarumma mistake draws Newcastle level before Jérémy Doku give Manchester City the win with a spectacular strike.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50884687",
-      "time": "12-27 10:28",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Ellery Balcombe keeps clean sheet on Premier League debut, 19 years after joining Brentford",
-      "summary": "Brentford goalkeeper Ellery Balcombe was handed his Premier League debut 19 years after joining the club and kept an impressive clean sheet in a goalless draw with Ipswich on Saturday.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50887445",
-      "time": "12-27 10:28",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Hislop: The referee's whistle was blown too quickly in Liverpool fixture",
-      "summary": "Shaka Hislop voices his concern over the refereeing in Hull's recent fixture vs. Liverpool, calling it 'poor officiating'.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50887438",
-      "time": "12-27 10:28",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Fjørtoft: Donnarumma is making unbelievable mistakes for Man City",
-      "summary": "Jan Åge Fjørtoft expresses his concerns over Gianluigi Donnarumma's major error against Newcastle in the Premier League.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50887469",
-      "time": "12-27 10:28",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端西甲快讯] Fjørtoft: It would be a risk for Vinícius Júnior to go to Arsenal",
-      "summary": "Jan Åge Fjørtoft expresses his worries regarding Vinícius Júnior to Arsenal transfer rumours.",
-      "source": "GitHub Cloud · 西甲",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50886862",
-      "time": "12-27 07:00",
-      "sport": "basketball",
-      "category": "injury",
-      "title": "[云端NBA快讯] Pistons' Cunningham (knee) to miss at least two more weeks",
-      "summary": "Pistons star Cade Cunningham will miss at least two more weeks while he recovers from right knee tendinopathy, the team announced Saturday.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50886223",
-      "time": "12-27 07:00",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] Dybantsa and Riley lead the Wizards to a 123-113 win over Trail Blazers despite Davis' absence",
-      "summary": "— AJ Dybantsa scored 25 points, Will Riley and Alex Sarr added 24 apiece, and the Washington Wizards beat the Portland Trail Blazers 123-113 on Saturday.",
       "source": "GitHub Cloud · NBA",
       "unread": true
     }
