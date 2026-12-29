@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-28T19:54:12.671225+00:00",
+  "updated_at": "2026-12-29T02:51:27.286502+00:00",
   "sources": {
     "news": 3,
     "scoreboards": 6,
     "basketball": "HTTP 567",
     "football": "HTTP 567"
   },
-  "beijing_time": "12-29 03:54",
+  "beijing_time": "12-29 10:51",
   "xpCount": 45,
   "ftbXpCount": 24,
   "teamEloOffsets": {
@@ -51,6 +51,66 @@
     "IPS": -6.5
   },
   "latestIntel": [
+    {
+      "id": "cloud_news_50905088",
+      "time": "12-29 10:51",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Warriors' Stephen Curry day-to-day with right knee bone bruise",
+      "summary": "The Warriors say Stephen Curry will be listed as day-to-day because of a right knee bone bruise after an MRI on Monday revealed no structural damage.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50903491",
+      "time": "12-29 10:51",
+      "sport": "basketball",
+      "category": "injury",
+      "title": "[云端NBA快讯] Sources: Wolves expect Kuminga to miss 3 to 4 weeks with shoulder sprain",
+      "summary": "Minnesota Timberwolves forward Jonathan Kuminga is expected to miss three to four weeks with an AC joint sprain in his right shoulder, league sources told ESPN's Shams Charania.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50904294",
+      "time": "12-29 10:51",
+      "sport": "football",
+      "category": "injury",
+      "title": "[云端英超快讯] Olley: Don't rule out Rashford leaving Man United in January",
+      "summary": "James Olley debates Marcus Rashford's future at Manchester United ahead of the January transfer window.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50904180",
+      "time": "12-29 10:51",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Could Arsenal return to sign Vinícius Júnior in January?",
+      "summary": "James Olley assesses Arsenal's hopes in the January transfer window.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50904134",
+      "time": "12-29 10:51",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Tottenham's Roberto De Zerbi backs former club Brighton as genuine title contenders",
+      "summary": "Tottenham boss and former Brighton manager Roberto De Zerbi believes his old side are genuine title contenders this season.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50887469",
+      "time": "12-29 10:51",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端西甲快讯] Fjørtoft: It would be a risk for Vinícius Júnior to go to Arsenal",
+      "summary": "Jan Åge Fjørtoft expresses his worries regarding Vinícius Júnior to Arsenal transfer rumours.",
+      "source": "GitHub Cloud · 西甲",
+      "unread": true
+    },
     {
       "id": "cloud_news_50902680",
       "time": "12-29 03:54",
@@ -239,66 +299,6 @@
       "title": "[云端NBA快讯] Tyler Herro (back) returns to Bucks' starting lineup vs. Magic",
       "summary": "Tyler Herro was back in the starting lineup for the Bucks against the Magic in Orlando on Sunday after missing four games because of a back injury.",
       "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50895495",
-      "time": "12-28 09:22",
-      "sport": "basketball",
-      "category": "injury",
-      "title": "[云端NBA快讯] Jared McCain scores 29 as the injury-depleted Thunder beat the Rockets 119-102",
-      "summary": "— Jared McCain had 29 points, Nikola Topic scored a career-high 20, and the injury-depleted Oklahoma City Thunder beat the Houston Rockets 119-102 on Sunday.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50895524",
-      "time": "12-28 09:22",
-      "sport": "football",
-      "category": "injury",
-      "title": "[云端英超快讯] Man United move out of relegation zone with win over Forest",
-      "summary": "Marcus Rashford's first goal for Manchester United in two years lifts the Red Devils to a much-needed 2-0 win over Nottingham Forest.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50895000",
-      "time": "12-28 09:22",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Arsenal's draw with Palace another sign that their defense is starting to falter",
-      "summary": "Arsenal's Premier League title was built on an almost impregnable defense. This season, however, there are signs that the champions can be got at.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50895361",
-      "time": "12-28 09:22",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Hislop: Arsenal are currently playing predictable football",
-      "summary": "Shaka Hislop reacts to Arsenal's 1-1 draw against Crystal Palace, questioning whether the squad are playing 'like the best team in English football' should.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50895035",
-      "time": "12-28 09:22",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Frank miffed after VAR allows Arsenal goal: 'No doubt' Havertz got advantage",
-      "summary": "Crystal Palace boss Thomas Frank said the Premier League needs to have more cameras for VAR use after Arsenal striker Kai Havertz's controversial goal was allowed to stand in Sunday's 1-1 draw at Selhurst Park.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50872830",
-      "time": "12-28 09:22",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端西甲快讯] Soccer's hottest teams at end of 2026: Can anyone stop Real Madrid or Barcelona?",
-      "summary": "Is there any team hotter in world soccer right now than Real Madrid? Bill Connelly crunches the numbers to tell us the most in-form European teams over Christmas.",
-      "source": "GitHub Cloud · 西甲",
       "unread": true
     }
   ],

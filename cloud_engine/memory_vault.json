@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T19:54:12.671225+00:00",
+  "updated_at": "2026-12-29T02:51:27.286502+00:00",
   "xpCount": 45,
   "ftbXpCount": 24,
   "learnedIds": {
@@ -87,6 +87,66 @@
     "IPS": -6.5
   },
   "latestIntel": [
+    {
+      "id": "cloud_news_50905088",
+      "time": "12-29 10:51",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Warriors' Stephen Curry day-to-day with right knee bone bruise",
+      "summary": "The Warriors say Stephen Curry will be listed as day-to-day because of a right knee bone bruise after an MRI on Monday revealed no structural damage.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50903491",
+      "time": "12-29 10:51",
+      "sport": "basketball",
+      "category": "injury",
+      "title": "[云端NBA快讯] Sources: Wolves expect Kuminga to miss 3 to 4 weeks with shoulder sprain",
+      "summary": "Minnesota Timberwolves forward Jonathan Kuminga is expected to miss three to four weeks with an AC joint sprain in his right shoulder, league sources told ESPN's Shams Charania.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50904294",
+      "time": "12-29 10:51",
+      "sport": "football",
+      "category": "injury",
+      "title": "[云端英超快讯] Olley: Don't rule out Rashford leaving Man United in January",
+      "summary": "James Olley debates Marcus Rashford's future at Manchester United ahead of the January transfer window.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50904180",
+      "time": "12-29 10:51",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Could Arsenal return to sign Vinícius Júnior in January?",
+      "summary": "James Olley assesses Arsenal's hopes in the January transfer window.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50904134",
+      "time": "12-29 10:51",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Tottenham's Roberto De Zerbi backs former club Brighton as genuine title contenders",
+      "summary": "Tottenham boss and former Brighton manager Roberto De Zerbi believes his old side are genuine title contenders this season.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50887469",
+      "time": "12-29 10:51",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端西甲快讯] Fjørtoft: It would be a risk for Vinícius Júnior to go to Arsenal",
+      "summary": "Jan Åge Fjørtoft expresses his worries regarding Vinícius Júnior to Arsenal transfer rumours.",
+      "source": "GitHub Cloud · 西甲",
+      "unread": true
+    },
     {
       "id": "cloud_news_50902680",
       "time": "12-29 03:54",
@@ -475,66 +535,6 @@
       "title": "[云端NBA快讯] Wembanyama leads San Antonio against Atlanta after 41-point showing",
       "summary": "Atlanta Hawks (18-12, fourth in the Eastern Conference) vs. San Antonio Spurs (27-6, first in the Western Conference)",
       "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50888194",
-      "time": "12-27 10:28",
-      "sport": "basketball",
-      "category": "injury",
-      "title": "[云端NBA快讯] Julius Randle scores 33, leads Nets to 113-110 win over Pelicans",
-      "summary": "— Julius Randle scored 33 points, Trey Murphy finished with 27, and the Brooklyn Nets outlasted the New Orleans Pelicans 113-110 on Saturday night.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50888189",
-      "time": "12-27 10:28",
-      "sport": "basketball",
-      "category": "injury",
-      "title": "[云端NBA快讯] Pistons' John Collins exits with ankle injury, adding to team's injury woes",
-      "summary": "Already without Cade Cunningham and Jalen Duren, the Pistons lost forward John Collins to a left ankle injury in the opening minute against the Bulls on Saturday.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50888058",
-      "time": "12-27 10:28",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] New Orleans Pelicans vs. Brooklyn Nets: Game Highlights",
-      "summary": "New Orleans Pelicans vs. Brooklyn Nets: Game Highlights",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50887889",
-      "time": "12-27 10:28",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] Pacers beat the Jazz 118-114 as Pascal Siakam scores 20",
-      "summary": "— Pascal Siakam scored 20 points, Aaron Nesmith and Kelly Oubre Jr. added 18 each, and the Indiana Pacers quelled Utah's comeback attempt to slip past the Jazz 118-114 on Saturday.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50887782",
-      "time": "12-27 10:28",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Doku saves Donnarumma with an excellent goal",
-      "summary": "Another Gianluigi Donnarumma mistake draws Newcastle level before Jérémy Doku give Manchester City the win with a spectacular strike.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50884687",
-      "time": "12-27 10:28",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Ellery Balcombe keeps clean sheet on Premier League debut, 19 years after joining Brentford",
-      "summary": "Brentford goalkeeper Ellery Balcombe was handed his Premier League debut 19 years after joining the club and kept an impressive clean sheet in a goalless draw with Ipswich on Saturday.",
-      "source": "GitHub Cloud · 英超",
       "unread": true
     }
   ]
