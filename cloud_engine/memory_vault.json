@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-29T18:18:57.309014+00:00",
+  "updated_at": "2026-12-29T23:48:57.410261+00:00",
   "xpCount": 49,
-  "ftbXpCount": 24,
+  "ftbXpCount": 27,
   "learnedIds": {
     "NBA_DEC25_BOS_MIA": true,
     "NBA_DEC25_PHI_LAL": true,
@@ -46,7 +46,10 @@
     "NBA_401910207": true,
     "NBA_401910208": true,
     "NBA_401910209": true,
-    "NBA_401910210": true
+    "NBA_401910210": true,
+    "EPL_401879190": true,
+    "EPL_401879186": true,
+    "EPL_401879192": true
   },
   "alertedPicks": {},
   "teamEloOffsets": {
@@ -91,6 +94,76 @@
     "IPS": -6.5
   },
   "latestIntel": [
+    {
+      "id": "cloud_news_50913274",
+      "time": "12-30 07:48",
+      "sport": "basketball",
+      "category": "injury",
+      "title": "[云端NBA快讯] Sixers rule out Jaylen Brown (hamstring management) vs. Kings",
+      "summary": "Jaylen Brown is out for the 76ers' Tuesday night game in Sacramento for left hamstring management. Philadelphia plays again Wednesday in Phoenix.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50913113",
+      "time": "12-30 07:48",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Victor Wembanyama, Giannis Antetokounmpo lead All-Star vote",
+      "summary": "The Spurs' Victor Wembanyama is the early vote leader for the NBA All-Star Game in the Western Conference, while Miami's Giannis Antetokounmpo tops the East.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50912385",
+      "time": "12-30 07:48",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Fantasy basketball: Who is impacted most by the Anthony Davis trade to Warriors?",
+      "summary": "Andre Snellings breaks down the many ways Anthony Davis' trade to Golden State will impact fantasy hoops.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50913390",
+      "time": "12-30 07:48",
+      "sport": "football",
+      "category": "injury",
+      "title": "[云端英超快讯] Man City's financial uncertainty puts pressure on Enzo Maresca to deliver",
+      "summary": "With Manchester City's future uncertain, Enzo Maresca may have to get more from his squad to sustain a title challenge without January signings.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50914201",
+      "time": "12-30 07:48",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Arteta: Max Dowman has a 'special talent' worth using",
+      "summary": "Mikel Arteta praised Max Dowman ahead of Arsenal's Premier League fixture vs. Fulham, saying the player has a special talent worth using.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50914002",
+      "time": "12-30 07:48",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Hislop: Spurs should have been prepared for quick Brighton free-kick",
+      "summary": "Shaka Hislop believes that Tottenham should have prepared for Brighton's free-kick, arguing that the team should have dealt with the situation better.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50911824",
+      "time": "12-30 07:48",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Donnarumma benched as replacement Rulli shines in Man City draw at Everton",
+      "summary": "Manchester City boss Enzo Maresca said Gerónimo Rulli has given him a selection dilemma after impressing in place of Gianluigi Donnarumma during Tuesday's draw with Everton.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
     {
       "id": "cloud_news_50911182",
       "time": "12-30 02:18",
@@ -469,76 +542,6 @@
       "title": "[云端NBA快讯] Knicks' Josh Hart reflects on his own contract hopes after KAT extension",
       "summary": "After the Knicks signed Karl-Anthony Towns to an extension last week, Josh Hart reflected Sunday, \"I could get extended tomorrow, I could get traded tomorrow. The NBA is an interesting place, so you go with it.\"",
       "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50895606",
-      "time": "12-28 09:22",
-      "sport": "basketball",
-      "category": "injury",
-      "title": "[云端NBA快讯] Tyler Herro (back) returns to Bucks' starting lineup vs. Magic",
-      "summary": "Tyler Herro was back in the starting lineup for the Bucks against the Magic in Orlando on Sunday after missing four games because of a back injury.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50895495",
-      "time": "12-28 09:22",
-      "sport": "basketball",
-      "category": "injury",
-      "title": "[云端NBA快讯] Jared McCain scores 29 as the injury-depleted Thunder beat the Rockets 119-102",
-      "summary": "— Jared McCain had 29 points, Nikola Topic scored a career-high 20, and the injury-depleted Oklahoma City Thunder beat the Houston Rockets 119-102 on Sunday.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50895524",
-      "time": "12-28 09:22",
-      "sport": "football",
-      "category": "injury",
-      "title": "[云端英超快讯] Man United move out of relegation zone with win over Forest",
-      "summary": "Marcus Rashford's first goal for Manchester United in two years lifts the Red Devils to a much-needed 2-0 win over Nottingham Forest.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50895000",
-      "time": "12-28 09:22",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Arsenal's draw with Palace another sign that their defense is starting to falter",
-      "summary": "Arsenal's Premier League title was built on an almost impregnable defense. This season, however, there are signs that the champions can be got at.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50895361",
-      "time": "12-28 09:22",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Hislop: Arsenal are currently playing predictable football",
-      "summary": "Shaka Hislop reacts to Arsenal's 1-1 draw against Crystal Palace, questioning whether the squad are playing 'like the best team in English football' should.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50895035",
-      "time": "12-28 09:22",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Frank miffed after VAR allows Arsenal goal: 'No doubt' Havertz got advantage",
-      "summary": "Crystal Palace boss Thomas Frank said the Premier League needs to have more cameras for VAR use after Arsenal striker Kai Havertz's controversial goal was allowed to stand in Sunday's 1-1 draw at Selhurst Park.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50872830",
-      "time": "12-28 09:22",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端西甲快讯] Soccer's hottest teams at end of 2026: Can anyone stop Real Madrid or Barcelona?",
-      "summary": "Is there any team hotter in world soccer right now than Real Madrid? Bill Connelly crunches the numbers to tell us the most in-form European teams over Christmas.",
-      "source": "GitHub Cloud · 西甲",
       "unread": true
     }
   ]
