@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T10:39:37.644660+00:00",
+  "updated_at": "2026-12-29T18:18:57.309014+00:00",
   "xpCount": 49,
   "ftbXpCount": 24,
   "learnedIds": {
@@ -91,6 +91,86 @@
     "IPS": -6.5
   },
   "latestIntel": [
+    {
+      "id": "cloud_news_50911182",
+      "time": "12-30 02:18",
+      "sport": "basketball",
+      "category": "injury",
+      "title": "[云端NBA快讯] Blazers' Damian Lillard to return after missing time due to blood clot concern",
+      "summary": "Blazers guard Damian Lillard is expected to return Tuesday vs. the Nets after missing 14 games for an issue with his right calf that caused blood clot concerns.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50910736",
+      "time": "12-30 02:18",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Fantasy adds, NBA bets to make for Tuesday: Flagg looks to add to historic run",
+      "summary": "Eric Moody breaks down Tuesday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50910604",
+      "time": "12-30 02:18",
+      "sport": "basketball",
+      "category": "injury",
+      "title": "[云端NBA快讯] Fantasy basketball notebook: Karabell on Towns, Gobert, Lendeborg and more",
+      "summary": "Eric Karabell empties out the notebook with all that he's noticing around the NBA and what it means for fantasy.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50685952",
+      "time": "12-30 02:18",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] 2027 NBA draft lottery: Projections, odds for top picks, plus relegation chances",
+      "summary": "The NBA's new 3-2-1 lottery will take place in May, with 16 teams in the running for the No. 1 pick. Here are the details.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50910487",
+      "time": "12-30 02:18",
+      "sport": "football",
+      "category": "injury",
+      "title": "[云端英超快讯] Andoni Iraola still unsure of availability of key players for Aston Villa clash",
+      "summary": "Liverpool boss Andoni Iraola could continue to be without a number of first-team regulars as the busy festive period continues with a tricky trip to Aston Villa on Wednesday.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50909060",
+      "time": "12-30 02:18",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Mauricio Pochettino vows to be 'demanding' with Man United players amid relegation fight",
+      "summary": "Mauricio Pochettino has said he will continue to be \"tough\" on his players as he looks to move Manchester United away from the relegation zone.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50909494",
+      "time": "12-30 02:18",
+      "sport": "football",
+      "category": "injury",
+      "title": "[云端英超快讯] Wesley Fofana apologies to Chelsea fans: 'I never tried to disrespect the club'",
+      "summary": "Wesley Fofana has apologised to Chelsea supporters after facing an angry backlash to an unauthorised interview in which he appeared to joke about the club's Carabao Cup exit.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50908728",
+      "time": "12-30 02:18",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端西甲快讯] Lamine Yamal will spend entire career at Barcelona - agent Jorge Mendes",
+      "summary": "Lamine Yamal will spend his whole career at Barcelona because the Spanish champions will never let him leave, the player's agent has said.",
+      "source": "GitHub Cloud · 西甲",
+      "unread": true
+    },
     {
       "id": "cloud_news_50907446",
       "time": "12-29 18:39",
@@ -459,86 +539,6 @@
       "title": "[云端西甲快讯] Soccer's hottest teams at end of 2026: Can anyone stop Real Madrid or Barcelona?",
       "summary": "Is there any team hotter in world soccer right now than Real Madrid? Bill Connelly crunches the numbers to tell us the most in-form European teams over Christmas.",
       "source": "GitHub Cloud · 西甲",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50892707",
-      "time": "12-28 05:01",
-      "sport": "basketball",
-      "category": "injury",
-      "title": "[云端NBA快讯] Victor Wembanyama to sit out Hawks matchup after Christmas Day ankle sprain",
-      "summary": "The Spurs have ruled out Victor Wembanyama against the Hawks due to a sprained left ankle suffered Christmas Day against the Knicks.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50894003",
-      "time": "12-28 05:01",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Pochettino: I want Rashford to stay at Manchester United",
-      "summary": "Manchester United manager Mauricio Pochettino has revealed that he wants Marcus Rashford to stay at the club.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50893298",
-      "time": "12-28 05:01",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Everton captain James Tarkowski: Fans have 'every right' to boo us",
-      "summary": "Everton captain James Tarkowski sided with fans who booed the team's 2-0 defeat at home to Sunderland but stressed manager David Moyes should not be the only one to shoulder the blame.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50892651",
-      "time": "12-28 05:01",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Alonso: Fofana should apologise to Chelsea fans for his mistakes",
-      "summary": "Chelsea manager Xabi Alonso believes Wesley Fofana needs to apologise to the Chelsea fans after getting booed in Chelsea's 3-1 victory over Coventry City in the Premier League.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50813188",
-      "time": "12-28 05:01",
-      "sport": "football",
-      "category": "injury",
-      "title": "[云端英超快讯] Man United move out of relegation zone with 2-0 win over Nottingham Forest",
-      "summary": "Marcus Rashford's first Manchester United goal in more than two years helped Mauricio Pochettino's side beat Nottingham Forest to move off the bottom and out of the Premier League relegation zone.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50890572",
-      "time": "12-28 00:37",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] Fantasy adds, NBA bets to make Sunday: Lights, Camara, action for Trail Blazers",
-      "summary": "Jim McCormick breaks down Sunday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50851408",
-      "time": "12-28 00:37",
-      "sport": "football",
-      "category": "injury",
-      "title": "[云端英超快讯] Premier League live updates: Struggling Man United host Forest after Chelsea win",
-      "summary": "Man United will try to get off the foot of the table vs. Nottingham Forest. Earlier, Chelsea's João Pedro scored a hat trick in a 3-1 win against Coventry, but went off injured. Join ESPN for updates.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50813183",
-      "time": "12-28 00:37",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Chelsea's João Pedro nets sublime hat-trick on return to sink Coventry",
-      "summary": "João Pedro marked his return to Chelsea's starting line-up with a hat-trick which helped the Blues to a much-needed 3-1 victory over Coventry.",
-      "source": "GitHub Cloud · 英超",
       "unread": true
     }
   ]

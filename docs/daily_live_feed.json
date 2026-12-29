@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-29T10:39:37.644660+00:00",
+  "updated_at": "2026-12-29T18:18:57.309014+00:00",
   "sources": {
     "news": 3,
     "scoreboards": 6,
     "basketball": "HTTP 567",
     "football": "HTTP 567"
   },
-  "beijing_time": "12-29 18:39",
+  "beijing_time": "12-30 02:18",
   "xpCount": 49,
   "ftbXpCount": 24,
   "teamEloOffsets": {
@@ -51,6 +51,86 @@
     "IPS": -6.5
   },
   "latestIntel": [
+    {
+      "id": "cloud_news_50911182",
+      "time": "12-30 02:18",
+      "sport": "basketball",
+      "category": "injury",
+      "title": "[云端NBA快讯] Blazers' Damian Lillard to return after missing time due to blood clot concern",
+      "summary": "Blazers guard Damian Lillard is expected to return Tuesday vs. the Nets after missing 14 games for an issue with his right calf that caused blood clot concerns.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50910736",
+      "time": "12-30 02:18",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Fantasy adds, NBA bets to make for Tuesday: Flagg looks to add to historic run",
+      "summary": "Eric Moody breaks down Tuesday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50910604",
+      "time": "12-30 02:18",
+      "sport": "basketball",
+      "category": "injury",
+      "title": "[云端NBA快讯] Fantasy basketball notebook: Karabell on Towns, Gobert, Lendeborg and more",
+      "summary": "Eric Karabell empties out the notebook with all that he's noticing around the NBA and what it means for fantasy.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50685952",
+      "time": "12-30 02:18",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] 2027 NBA draft lottery: Projections, odds for top picks, plus relegation chances",
+      "summary": "The NBA's new 3-2-1 lottery will take place in May, with 16 teams in the running for the No. 1 pick. Here are the details.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50910487",
+      "time": "12-30 02:18",
+      "sport": "football",
+      "category": "injury",
+      "title": "[云端英超快讯] Andoni Iraola still unsure of availability of key players for Aston Villa clash",
+      "summary": "Liverpool boss Andoni Iraola could continue to be without a number of first-team regulars as the busy festive period continues with a tricky trip to Aston Villa on Wednesday.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50909060",
+      "time": "12-30 02:18",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Mauricio Pochettino vows to be 'demanding' with Man United players amid relegation fight",
+      "summary": "Mauricio Pochettino has said he will continue to be \"tough\" on his players as he looks to move Manchester United away from the relegation zone.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50909494",
+      "time": "12-30 02:18",
+      "sport": "football",
+      "category": "injury",
+      "title": "[云端英超快讯] Wesley Fofana apologies to Chelsea fans: 'I never tried to disrespect the club'",
+      "summary": "Wesley Fofana has apologised to Chelsea supporters after facing an angry backlash to an unauthorised interview in which he appeared to joke about the club's Carabao Cup exit.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50908728",
+      "time": "12-30 02:18",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端西甲快讯] Lamine Yamal will spend entire career at Barcelona - agent Jorge Mendes",
+      "summary": "Lamine Yamal will spend his whole career at Barcelona because the Spanish champions will never let him leave, the player's agent has said.",
+      "source": "GitHub Cloud · 西甲",
+      "unread": true
+    },
     {
       "id": "cloud_news_50907446",
       "time": "12-29 18:39",
@@ -219,86 +299,6 @@
       "title": "[云端英超快讯] Bobby Kerr, Sunderland's 1973 FA Cup-winning captain, dies aged 79",
       "summary": "Sunderland's 1973 FA Cup-winning captain Bobby Kerr has died at the age of 79.",
       "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_49703019",
-      "time": "12-29 03:54",
-      "sport": "football",
-      "category": "injury",
-      "title": "[云端英超快讯] VAR review: Why Havertz goal vs. Palace was hard to rule out",
-      "summary": "Kai Havertz' opening goal in Arsenal's 1-1 draw with Crystal Palace was controversial, but it was hard for VAR to intervene.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50899934",
-      "time": "12-29 03:54",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Marcus Rashford has 'massive' Man United role - Youri Tielemans",
-      "summary": "Youri Tielemans believes Marcus Rashford has a \"massive\" role to play as Mauricio Pochettino looks to lift Manchester United.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50899698",
-      "time": "12-29 03:54",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Pochettino wants Rashford to stay at Man United",
-      "summary": "Mauricio Pochettino discusses the January transfer window and Marcus Rashford's future, with the striker having been linked with a move away from Old Trafford.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50900895",
-      "time": "12-29 03:54",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端西甲快讯] Real Madrid's Vinícius Júnior to join Barcelona? Why story isn't all it seems",
-      "summary": "One sensational transfer story in the Catalan press appears to claim that Vinícius Júnior has been offered to Real Madrid's bitter rivals, Barcelona. Surely it's too good to be true?",
-      "source": "GitHub Cloud · 西甲",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50898888",
-      "time": "12-29 03:54",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端西甲快讯] Transfer rumors, news: Real Madrid believe Barcelona more likely to sign Haaland",
-      "summary": "Real Madrid believe rivals Barcelona are a better fit for Manchester City striker Erling Haaland. Transfer Talk has the latest.",
-      "source": "GitHub Cloud · 西甲",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50898632",
-      "time": "12-28 16:51",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] Tyrese Maxey nets season-high 39 with 7 3s in 76ers' win: 'He's back to himself'",
-      "summary": "Tyrese Maxey, in a slump for most of December, scored a season-high 39 points and was 7-of-14 from 3-point range Sunday night against the Clippers, prompting Joel Embiid to say, \"He's back to himself.\"",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50898565",
-      "time": "12-28 16:51",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] Sacramento plays Philadelphia on home skid",
-      "summary": "Philadelphia 76ers (21-11, second in the Eastern Conference) vs. Sacramento Kings (4-26, 15th in the Western Conference)",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50898564",
-      "time": "12-28 16:51",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] Milwaukee takes on Oklahoma City, looks to break 10-game slide",
-      "summary": "Milwaukee Bucks (5-28, 15th in the Eastern Conference) vs. Oklahoma City Thunder (18-14, eighth in the Western Conference)",
-      "source": "GitHub Cloud · NBA",
       "unread": true
     }
   ],
