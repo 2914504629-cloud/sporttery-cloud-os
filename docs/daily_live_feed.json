@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-30T05:42:47.298233+00:00",
+  "updated_at": "2026-12-30T13:55:01.179375+00:00",
   "sources": {
     "news": 3,
     "scoreboards": 6,
-    "basketball": "unavailable",
-    "football": "unavailable"
+    "basketball": "HTTP 567",
+    "football": "HTTP 567"
   },
-  "beijing_time": "12-30 13:42",
-  "xpCount": 57,
+  "beijing_time": "12-30 21:55",
+  "xpCount": 58,
   "ftbXpCount": 27,
   "teamEloOffsets": {
     "BOS": 17.17,
@@ -19,7 +19,7 @@
     "NY": 0.0,
     "SA": 15.27,
     "MIA": -15.27,
-    "LAL": 4.23,
+    "LAL": 10.73,
     "MIN": -6.5,
     "GS": -6.5,
     "WSH": 0.0,
@@ -38,7 +38,7 @@
     "PHX": 0.0,
     "LAC": -15.27,
     "MEM": -10.73,
-    "HOU": -6.5,
+    "HOU": -13.0,
     "CLE": 0.0,
     "MIL": -13.0,
     "SAC": -8.77
@@ -51,6 +51,106 @@
     "IPS": -6.5
   },
   "latestIntel": [
+    {
+      "id": "cloud_news_50919710",
+      "time": "12-30 21:55",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Perk adamant Draymond didn't deserve better from Warriors",
+      "summary": "Perk adamant Draymond didn't deserve better from Warriors",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50913007",
+      "time": "12-30 21:55",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] NBA Power Rankings: Where all 30 teams stand entering 2027, with Spurs at No. 1",
+      "summary": "As the dust settles on the AD-Draymond Green blockbuster trade, here's where all 30 team stack up this week.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50910184",
+      "time": "12-30 21:55",
+      "sport": "basketball",
+      "category": "injury",
+      "title": "[云端NBA快讯] 2026-27 NBA season: Biggest storylines, award predictions, projected standings",
+      "summary": "Our NBA experts catch you up on everything you missed in the first two months of the season, as well as All-Star projections, award races and the final projected standings.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50903752",
+      "time": "12-30 21:55",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Wildest bets of 2026: Big bets on big games, small bets on long shots made for some big winners (and losers)",
+      "summary": "Let's take a look at some of the wildest bets of 2026, from small bets that paid off big and even a few big bets that went awry.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50919438",
+      "time": "12-30 21:55",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Chelsea ban players and staff from Fantasy Premier League - sources",
+      "summary": "Chelsea have banned players and staff from playing Fantasy Premier League (FPL) amid concerns over team news leaks, sources have told ESPN.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50859056",
+      "time": "12-30 21:55",
+      "sport": "football",
+      "category": "injury",
+      "title": "[云端英超快讯] ESPN ScoutCenter: Chelsea midfield targets for January transfer window",
+      "summary": "After Enzo Fernández's summer departure, Chelsea are looking for a new midfielder in January. What options are available, and who should the club target?",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50918388",
+      "time": "12-30 21:55",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Transfer rumors, news: PSG step up interest in Man United winger Amad Diallo",
+      "summary": "Manchester United winger Amad Diallo will be allowed to leave in January and could move to Paris Saint-Germain. Transfer Talk has the latest.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50919207",
+      "time": "12-30 21:55",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Dougie Freedman leaves role in Saudi Arabia amid links to Man United job",
+      "summary": "Dougie Freedman, who has been linked with taking on the vacant director of football job at Manchester United, has left his role at a club in Saudi Arabia.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50909074",
+      "time": "12-30 21:55",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端西甲快讯] Disney+ to show every LaLiga match in UK and Ireland",
+      "summary": "Disney+ will be the home of every LaLiga match in the UK and Ireland from January, with all games available to watch live on ESPN on Disney+ at no extra cost to subscribers.",
+      "source": "GitHub Cloud · 西甲",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50643074",
+      "time": "12-30 21:55",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端西甲快讯] January transfer window preview: What do Europe's big clubs need?",
+      "summary": "The winter transfer window is set to open across Europe in January, so what are the top clubs planning? Who comes in? Who will go?",
+      "source": "GitHub Cloud · 西甲",
+      "unread": true
+    },
     {
       "id": "cloud_news_50917434",
       "time": "12-30 13:42",
@@ -199,106 +299,6 @@
       "title": "[云端NBA快讯] 2027 NBA draft lottery: Projections, odds for top picks, plus relegation chances",
       "summary": "The NBA's new 3-2-1 lottery will take place in May, with 16 teams in the running for the No. 1 pick. Here are the details.",
       "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50910487",
-      "time": "12-30 02:18",
-      "sport": "football",
-      "category": "injury",
-      "title": "[云端英超快讯] Andoni Iraola still unsure of availability of key players for Aston Villa clash",
-      "summary": "Liverpool boss Andoni Iraola could continue to be without a number of first-team regulars as the busy festive period continues with a tricky trip to Aston Villa on Wednesday.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50909060",
-      "time": "12-30 02:18",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Mauricio Pochettino vows to be 'demanding' with Man United players amid relegation fight",
-      "summary": "Mauricio Pochettino has said he will continue to be \"tough\" on his players as he looks to move Manchester United away from the relegation zone.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50909494",
-      "time": "12-30 02:18",
-      "sport": "football",
-      "category": "injury",
-      "title": "[云端英超快讯] Wesley Fofana apologies to Chelsea fans: 'I never tried to disrespect the club'",
-      "summary": "Wesley Fofana has apologised to Chelsea supporters after facing an angry backlash to an unauthorised interview in which he appeared to joke about the club's Carabao Cup exit.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50908728",
-      "time": "12-30 02:18",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端西甲快讯] Lamine Yamal will spend entire career at Barcelona - agent Jorge Mendes",
-      "summary": "Lamine Yamal will spend his whole career at Barcelona because the Spanish champions will never let him leave, the player's agent has said.",
-      "source": "GitHub Cloud · 西甲",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50907446",
-      "time": "12-29 18:39",
-      "sport": "basketball",
-      "category": "injury",
-      "title": "[云端NBA快讯] Nigeria's breakout stars of 2026 - Usor, Bassey, Ajayi bright lights in the gloom",
-      "summary": "云端巡航器刚刚捕获的最新官方动态。",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50907430",
-      "time": "12-29 18:39",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] Toronto takes home win streak into matchup with Washington",
-      "summary": "Washington Wizards (12-21, 14th in the Eastern Conference) vs. Toronto Raptors (13-19, 12th in the Eastern Conference)",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50907429",
-      "time": "12-29 18:39",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] Utah faces New York on 3-game home slide",
-      "summary": "New York Knicks (16-16, seventh in the Eastern Conference) vs. Utah Jazz (9-24, 12th in the Western Conference)",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50907426",
-      "time": "12-29 18:39",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] New Orleans takes on Detroit, seeks to stop 8-game skid",
-      "summary": "New Orleans Pelicans (8-26, 13th in the Western Conference) vs. Detroit Pistons (19-13, fourth in the Eastern Conference)",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50908013",
-      "time": "12-29 18:39",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Transfer rumors, news: Man United unlikely to sign striker Mateta",
-      "summary": "Jean-Philippe Mateta is not expected to be on Manchester United's shortlist of strikers in January. Transfer Talk has the latest.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50899944",
-      "time": "12-29 18:39",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Arsenal's Mikel Arteta: Premier League 'more difficult now for creative players'",
-      "summary": "Arsenal boss Mikel Arteta has said the Premier League is more unforgiving for attacking players than in the past.",
-      "source": "GitHub Cloud · 英超",
       "unread": true
     }
   ],

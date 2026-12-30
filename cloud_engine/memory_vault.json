@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T05:42:47.298233+00:00",
-  "xpCount": 57,
+  "updated_at": "2026-12-30T13:55:01.179375+00:00",
+  "xpCount": 58,
   "ftbXpCount": 27,
   "learnedIds": {
     "NBA_DEC25_BOS_MIA": true,
@@ -57,7 +57,8 @@
     "NBA_401910215": true,
     "NBA_401910216": true,
     "NBA_401910217": true,
-    "NBA_401910218": true
+    "NBA_401910218": true,
+    "NBA_401910219": true
   },
   "alertedPicks": {},
   "teamEloOffsets": {
@@ -70,7 +71,7 @@
     "NY": 0.0,
     "SA": 15.27,
     "MIA": -15.27,
-    "LAL": 4.23,
+    "LAL": 10.73,
     "MIN": -6.5,
     "GS": -6.5,
     "WSH": 0.0,
@@ -89,7 +90,7 @@
     "PHX": 0.0,
     "LAC": -15.27,
     "MEM": -10.73,
-    "HOU": -6.5,
+    "HOU": -13.0,
     "CLE": 0.0,
     "MIL": -13.0,
     "SAC": -8.77
@@ -102,6 +103,106 @@
     "IPS": -6.5
   },
   "latestIntel": [
+    {
+      "id": "cloud_news_50919710",
+      "time": "12-30 21:55",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Perk adamant Draymond didn't deserve better from Warriors",
+      "summary": "Perk adamant Draymond didn't deserve better from Warriors",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50913007",
+      "time": "12-30 21:55",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] NBA Power Rankings: Where all 30 teams stand entering 2027, with Spurs at No. 1",
+      "summary": "As the dust settles on the AD-Draymond Green blockbuster trade, here's where all 30 team stack up this week.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50910184",
+      "time": "12-30 21:55",
+      "sport": "basketball",
+      "category": "injury",
+      "title": "[云端NBA快讯] 2026-27 NBA season: Biggest storylines, award predictions, projected standings",
+      "summary": "Our NBA experts catch you up on everything you missed in the first two months of the season, as well as All-Star projections, award races and the final projected standings.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50903752",
+      "time": "12-30 21:55",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Wildest bets of 2026: Big bets on big games, small bets on long shots made for some big winners (and losers)",
+      "summary": "Let's take a look at some of the wildest bets of 2026, from small bets that paid off big and even a few big bets that went awry.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50919438",
+      "time": "12-30 21:55",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Chelsea ban players and staff from Fantasy Premier League - sources",
+      "summary": "Chelsea have banned players and staff from playing Fantasy Premier League (FPL) amid concerns over team news leaks, sources have told ESPN.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50859056",
+      "time": "12-30 21:55",
+      "sport": "football",
+      "category": "injury",
+      "title": "[云端英超快讯] ESPN ScoutCenter: Chelsea midfield targets for January transfer window",
+      "summary": "After Enzo Fernández's summer departure, Chelsea are looking for a new midfielder in January. What options are available, and who should the club target?",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50918388",
+      "time": "12-30 21:55",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Transfer rumors, news: PSG step up interest in Man United winger Amad Diallo",
+      "summary": "Manchester United winger Amad Diallo will be allowed to leave in January and could move to Paris Saint-Germain. Transfer Talk has the latest.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50919207",
+      "time": "12-30 21:55",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Dougie Freedman leaves role in Saudi Arabia amid links to Man United job",
+      "summary": "Dougie Freedman, who has been linked with taking on the vacant director of football job at Manchester United, has left his role at a club in Saudi Arabia.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50909074",
+      "time": "12-30 21:55",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端西甲快讯] Disney+ to show every LaLiga match in UK and Ireland",
+      "summary": "Disney+ will be the home of every LaLiga match in the UK and Ireland from January, with all games available to watch live on ESPN on Disney+ at no extra cost to subscribers.",
+      "source": "GitHub Cloud · 西甲",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50643074",
+      "time": "12-30 21:55",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端西甲快讯] January transfer window preview: What do Europe's big clubs need?",
+      "summary": "The winter transfer window is set to open across Europe in January, so what are the top clubs planning? Who comes in? Who will go?",
+      "source": "GitHub Cloud · 西甲",
+      "unread": true
+    },
     {
       "id": "cloud_news_50917434",
       "time": "12-30 13:42",
@@ -449,106 +550,6 @@
       "category": "line",
       "title": "[云端NBA快讯] Fantasy adds, NBA bets to make for Monday: Big night ahead for Yaxel Lendeborg?",
       "summary": "Andre Snellings breaks down Monday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50901393",
-      "time": "12-29 03:54",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Bobby Kerr, Sunderland's 1973 FA Cup-winning captain, dies aged 79",
-      "summary": "Sunderland's 1973 FA Cup-winning captain Bobby Kerr has died at the age of 79.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_49703019",
-      "time": "12-29 03:54",
-      "sport": "football",
-      "category": "injury",
-      "title": "[云端英超快讯] VAR review: Why Havertz goal vs. Palace was hard to rule out",
-      "summary": "Kai Havertz' opening goal in Arsenal's 1-1 draw with Crystal Palace was controversial, but it was hard for VAR to intervene.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50899934",
-      "time": "12-29 03:54",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Marcus Rashford has 'massive' Man United role - Youri Tielemans",
-      "summary": "Youri Tielemans believes Marcus Rashford has a \"massive\" role to play as Mauricio Pochettino looks to lift Manchester United.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50899698",
-      "time": "12-29 03:54",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Pochettino wants Rashford to stay at Man United",
-      "summary": "Mauricio Pochettino discusses the January transfer window and Marcus Rashford's future, with the striker having been linked with a move away from Old Trafford.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50900895",
-      "time": "12-29 03:54",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端西甲快讯] Real Madrid's Vinícius Júnior to join Barcelona? Why story isn't all it seems",
-      "summary": "One sensational transfer story in the Catalan press appears to claim that Vinícius Júnior has been offered to Real Madrid's bitter rivals, Barcelona. Surely it's too good to be true?",
-      "source": "GitHub Cloud · 西甲",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50898888",
-      "time": "12-29 03:54",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端西甲快讯] Transfer rumors, news: Real Madrid believe Barcelona more likely to sign Haaland",
-      "summary": "Real Madrid believe rivals Barcelona are a better fit for Manchester City striker Erling Haaland. Transfer Talk has the latest.",
-      "source": "GitHub Cloud · 西甲",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50898632",
-      "time": "12-28 16:51",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] Tyrese Maxey nets season-high 39 with 7 3s in 76ers' win: 'He's back to himself'",
-      "summary": "Tyrese Maxey, in a slump for most of December, scored a season-high 39 points and was 7-of-14 from 3-point range Sunday night against the Clippers, prompting Joel Embiid to say, \"He's back to himself.\"",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50898565",
-      "time": "12-28 16:51",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] Sacramento plays Philadelphia on home skid",
-      "summary": "Philadelphia 76ers (21-11, second in the Eastern Conference) vs. Sacramento Kings (4-26, 15th in the Western Conference)",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50898564",
-      "time": "12-28 16:51",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] Milwaukee takes on Oklahoma City, looks to break 10-game slide",
-      "summary": "Milwaukee Bucks (5-28, 15th in the Eastern Conference) vs. Oklahoma City Thunder (18-14, eighth in the Western Conference)",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50898563",
-      "time": "12-28 16:51",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] Portland plays Brooklyn, looks to end home skid",
-      "summary": "Brooklyn Nets (12-20, 13th in the Eastern Conference) vs. Portland Trail Blazers (17-15, ninth in the Western Conference)",
       "source": "GitHub Cloud · NBA",
       "unread": true
     }
