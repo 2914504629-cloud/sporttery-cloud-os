@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T13:55:01.179375+00:00",
+  "updated_at": "2026-12-30T20:37:16.200922+00:00",
   "xpCount": 58,
   "ftbXpCount": 27,
   "learnedIds": {
@@ -103,6 +103,56 @@
     "IPS": -6.5
   },
   "latestIntel": [
+    {
+      "id": "cloud_news_49959975",
+      "time": "12-31 04:37",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Fantasy basketball Category and Roto rankings update: Where Davis, Sarr, Dybantsa land",
+      "summary": "Updated fantasy basketball rankings for H2H category and roto leagues following the latest NBA moves.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_49960162",
+      "time": "12-31 04:37",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Fantasy hoops points league rankings: Where Anthony Davis lands after the trade",
+      "summary": "Updated fantasy basketball rankings for points leagues following Tuesday's Anthony Davis trade to Golden State.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50920834",
+      "time": "12-31 04:37",
+      "sport": "basketball",
+      "category": "injury",
+      "title": "[云端NBA快讯] Sacramento Kings offer apology for misspelled 'SpongeBob SquarePants' merch",
+      "summary": "The Kings will issue correctly spelled merch of the giveaway to fans.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50920615",
+      "time": "12-31 04:37",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Fantasy adds, NBA bets to make for Wednesday: Sarr, Williams set up for success on Wednesday",
+      "summary": "Andre Snellings breaks down Wednesday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50902353",
+      "time": "12-31 04:37",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Premier League live updates: Manchester United, Arsenal both lead",
+      "summary": "Manchester United host Sunderland, Arsenal visit Fulham, and Liverpool travel to Aston Villa on the final day of Premier League action in 2026.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
     {
       "id": "cloud_news_50919710",
       "time": "12-30 21:55",
@@ -501,56 +551,6 @@
       "title": "[云端英超快讯] Tottenham's Roberto De Zerbi backs former club Brighton as genuine title contenders",
       "summary": "Tottenham boss and former Brighton manager Roberto De Zerbi believes his old side are genuine title contenders this season.",
       "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50887469",
-      "time": "12-29 10:51",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端西甲快讯] Fjørtoft: It would be a risk for Vinícius Júnior to go to Arsenal",
-      "summary": "Jan Åge Fjørtoft expresses his worries regarding Vinícius Júnior to Arsenal transfer rumours.",
-      "source": "GitHub Cloud · 西甲",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50902680",
-      "time": "12-29 03:54",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] Sources: Nuggets granting veteran DeMar DeRozan his release",
-      "summary": "The Nuggets are granting veteran wing DeMar DeRozan his release, league sources told ESPN's Shams Charania, ending the partnership less than halfway through DeRozan's lone season in Denver.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50028196",
-      "time": "12-29 03:54",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
-      "summary": "We have the latest NBA trade news, rumblings and analysis from ESPN's insiders, with daily updates until the Feb. 11 deadline.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50902209",
-      "time": "12-29 03:54",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] Risers and fallers: Nikola Vucevic back on radar, Amen Thompson taking step back",
-      "summary": "Steve Alexander looks at three players on the rise and three who are slumping and how fantasy managers should react.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50901680",
-      "time": "12-29 03:54",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] Fantasy adds, NBA bets to make for Monday: Big night ahead for Yaxel Lendeborg?",
-      "summary": "Andre Snellings breaks down Monday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
-      "source": "GitHub Cloud · NBA",
       "unread": true
     }
   ]

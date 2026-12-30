@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-30T13:55:01.179375+00:00",
+  "updated_at": "2026-12-30T20:37:16.200922+00:00",
   "sources": {
     "news": 3,
     "scoreboards": 6,
     "basketball": "HTTP 567",
     "football": "HTTP 567"
   },
-  "beijing_time": "12-30 21:55",
+  "beijing_time": "12-31 04:37",
   "xpCount": 58,
   "ftbXpCount": 27,
   "teamEloOffsets": {
@@ -51,6 +51,56 @@
     "IPS": -6.5
   },
   "latestIntel": [
+    {
+      "id": "cloud_news_49959975",
+      "time": "12-31 04:37",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Fantasy basketball Category and Roto rankings update: Where Davis, Sarr, Dybantsa land",
+      "summary": "Updated fantasy basketball rankings for H2H category and roto leagues following the latest NBA moves.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_49960162",
+      "time": "12-31 04:37",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Fantasy hoops points league rankings: Where Anthony Davis lands after the trade",
+      "summary": "Updated fantasy basketball rankings for points leagues following Tuesday's Anthony Davis trade to Golden State.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50920834",
+      "time": "12-31 04:37",
+      "sport": "basketball",
+      "category": "injury",
+      "title": "[云端NBA快讯] Sacramento Kings offer apology for misspelled 'SpongeBob SquarePants' merch",
+      "summary": "The Kings will issue correctly spelled merch of the giveaway to fans.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50920615",
+      "time": "12-31 04:37",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Fantasy adds, NBA bets to make for Wednesday: Sarr, Williams set up for success on Wednesday",
+      "summary": "Andre Snellings breaks down Wednesday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50902353",
+      "time": "12-31 04:37",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Premier League live updates: Manchester United, Arsenal both lead",
+      "summary": "Manchester United host Sunderland, Arsenal visit Fulham, and Liverpool travel to Aston Villa on the final day of Premier League action in 2026.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
     {
       "id": "cloud_news_50919710",
       "time": "12-30 21:55",
@@ -249,56 +299,6 @@
       "title": "[云端英超快讯] Hislop: Spurs should have been prepared for quick Brighton free-kick",
       "summary": "Shaka Hislop believes that Tottenham should have prepared for Brighton's free-kick, arguing that the team should have dealt with the situation better.",
       "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50911824",
-      "time": "12-30 07:48",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Donnarumma benched as replacement Rulli shines in Man City draw at Everton",
-      "summary": "Manchester City boss Enzo Maresca said Gerónimo Rulli has given him a selection dilemma after impressing in place of Gianluigi Donnarumma during Tuesday's draw with Everton.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50911182",
-      "time": "12-30 02:18",
-      "sport": "basketball",
-      "category": "injury",
-      "title": "[云端NBA快讯] Blazers' Damian Lillard to return after missing time due to blood clot concern",
-      "summary": "Blazers guard Damian Lillard is expected to return Tuesday vs. the Nets after missing 14 games for an issue with his right calf that caused blood clot concerns.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50910736",
-      "time": "12-30 02:18",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] Fantasy adds, NBA bets to make for Tuesday: Flagg looks to add to historic run",
-      "summary": "Eric Moody breaks down Tuesday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50910604",
-      "time": "12-30 02:18",
-      "sport": "basketball",
-      "category": "injury",
-      "title": "[云端NBA快讯] Fantasy basketball notebook: Karabell on Towns, Gobert, Lendeborg and more",
-      "summary": "Eric Karabell empties out the notebook with all that he's noticing around the NBA and what it means for fantasy.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50685952",
-      "time": "12-30 02:18",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] 2027 NBA draft lottery: Projections, odds for top picks, plus relegation chances",
-      "summary": "The NBA's new 3-2-1 lottery will take place in May, with 16 teams in the running for the No. 1 pick. Here are the details.",
-      "source": "GitHub Cloud · NBA",
       "unread": true
     }
   ],
