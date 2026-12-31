@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-31T16:45:45.315868+00:00",
+  "updated_at": "2026-12-31T22:32:51.075120+00:00",
   "sources": {
     "news": 3,
     "scoreboards": 6,
     "basketball": "HTTP 567",
     "football": "HTTP 567"
   },
-  "beijing_time": "01-01 00:45",
-  "xpCount": 64,
+  "beijing_time": "01-01 06:32",
+  "xpCount": 68,
   "ftbXpCount": 34,
   "teamEloOffsets": {
     "BOS": 23.67,
@@ -17,30 +17,30 @@
     "SAS": 4.1,
     "GSW": -3.8,
     "NY": 6.5,
-    "SA": 15.27,
+    "SA": 17.54,
     "MIA": -15.27,
     "LAL": 10.73,
     "MIN": -6.5,
     "GS": 0.0,
     "WSH": -6.5,
     "POR": -6.5,
-    "ATL": -2.27,
-    "CHA": 15.27,
+    "ATL": 4.23,
+    "CHA": 13.0,
     "UTAH": -6.5,
-    "IND": 10.73,
+    "IND": 8.46,
     "BKN": -6.5,
     "NO": -19.5,
-    "ORL": 10.73,
+    "ORL": 13.0,
     "TOR": 6.5,
     "CHI": -19.5,
     "DET": 19.5,
     "DAL": 13.0,
     "PHX": 6.5,
-    "LAC": -15.27,
+    "LAC": -21.77,
     "MEM": -10.73,
     "HOU": -19.5,
-    "CLE": 0.0,
-    "MIL": -13.0,
+    "CLE": 6.5,
+    "MIL": -19.5,
     "SAC": -8.77
   },
   "ftbEloOffsets": {
@@ -51,6 +51,66 @@
     "IPS": -6.5
   },
   "latestIntel": [
+    {
+      "id": "cloud_news_50932724",
+      "time": "01-01 06:32",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Hawks get double-digit scoring from 8 players, send the Bucks to their 12th straight loss",
+      "summary": "— Nickeil Alexander-Walker shot 6 for 7 from 3-point distance and led eight Hawks in double figures with 32 points as Atlanta beat the Milwaukee Bucks 128-111 on Thursday.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50932637",
+      "time": "01-01 06:32",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Milwaukee Bucks vs. Atlanta Hawks: Game Highlights",
+      "summary": "Milwaukee Bucks vs. Atlanta Hawks: Game Highlights",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50932377",
+      "time": "01-01 06:32",
+      "sport": "basketball",
+      "category": "injury",
+      "title": "[云端NBA快讯] Sources: Warriors lose Podziemski for at least 2 weeks due to oblique strain",
+      "summary": "The Golden State Warriors will be without starting guard Brandin Podziemski for at least two weeks because of an oblique strain, league sources told ESPN.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50931906",
+      "time": "01-01 06:32",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Victor Wembanyama scores 31 as Spurs beat Hornets 115-93 for 7th straight win",
+      "summary": "— Victor Wembanyama had 31 points, 13 rebounds and four blocks, Stephon Castle added 28 points and tied a career high with 14 assists, and the San Antonio Spurs beat the Charlotte Hornets 115-93 on Thursday for their seventh straight win.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50931535",
+      "time": "01-01 06:32",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Everton hope to have new owners in place before 2027/28 season - reports",
+      "summary": "Everton hope to have new owners before next season as current incumbent The Friedkin Group has been encouraged by the quality and interest of prospective candidates.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50930577",
+      "time": "01-01 06:32",
+      "sport": "football",
+      "category": "injury",
+      "title": "[云端英超快讯] Why Ogden can't rule out Rashford leaving Man Utd in January",
+      "summary": "Mark Ogden explains why Marcus Rashford's return to form doesn't guarantee the forward will stay at Manchester United beyond the January transfer window.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
     {
       "id": "cloud_news_50929463",
       "time": "01-01 00:45",
@@ -238,66 +298,6 @@
       "category": "injury",
       "title": "[云端NBA快讯] 76ers rule out LeBron, Embiid vs. Suns; Brown no longer on injury report",
       "summary": "The 76ers will rest LeBron James and Joel Embiid on Wednesday night against the Suns, while Jaylen Brown is no longer on the injury report and is likely to play.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50924347",
-      "time": "12-31 09:20",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Liverpool's forgotten man Federico Chiesa delivers when it matters most",
-      "summary": "Federico Chiesa has had precious few opportunities to shine at Liverpool, but he made the most of his chance in a stunning comeback win at Aston Villa.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50924166",
-      "time": "12-31 09:20",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Federico Chiesa provides 'energy' for Liverpool's historic comeback win at Villa",
-      "summary": "Head coach Andoni Iraola has heaped praise on forward Federico Chiesa after his goal helped Liverpool come from 2-0 down at Aston Villa to win 5-2.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50924155",
-      "time": "12-31 09:20",
-      "sport": "football",
-      "category": "injury",
-      "title": "[云端英超快讯] Frank Lampard fumes about 'human side of VAR' after Coventry succumb to Brentford defeat",
-      "summary": "Coventry boss Frank Lampard fumed about the \"human side of VAR\" after a penalty decision went against his side in a 3-1 defeat to Brentford.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50923843",
-      "time": "12-31 09:20",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Xabi Alonso praises 'massive impact' of Morgan Rogers since arrival at Chelsea",
-      "summary": "Xabi Alonso has hailed the \"massive impact\" Morgan Rogers has made since his £117 million summer move from Aston Villa.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_49959975",
-      "time": "12-31 04:37",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] Fantasy basketball Category and Roto rankings update: Where Davis, Sarr, Dybantsa land",
-      "summary": "Updated fantasy basketball rankings for H2H category and roto leagues following the latest NBA moves.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_49960162",
-      "time": "12-31 04:37",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] Fantasy hoops points league rankings: Where Anthony Davis lands after the trade",
-      "summary": "Updated fantasy basketball rankings for points leagues following Tuesday's Anthony Davis trade to Golden State.",
       "source": "GitHub Cloud · NBA",
       "unread": true
     }
