@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T08:36:01.777260+00:00",
+  "updated_at": "2026-12-31T16:45:45.315868+00:00",
   "xpCount": 64,
   "ftbXpCount": 34,
   "learnedIds": {
@@ -116,6 +116,96 @@
     "IPS": -6.5
   },
   "latestIntel": [
+    {
+      "id": "cloud_news_50929463",
+      "time": "01-01 00:45",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Fantasy adds, NBA bets to make for Thursday: Magic supporting cast steps up",
+      "summary": "Eric Moody breaks down Thursday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50921183",
+      "time": "01-01 00:45",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Mike Tomlin's Minecraft city, LeBron's hole-in-one and the top moments of 2026",
+      "summary": "We're revisiting the moments, milestones and trends that generated buzz across the sports world in 2026.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50849986",
+      "time": "01-01 00:45",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] The biggest on-court NBA trends to watch in 2027, including Kevin Durant's usage",
+      "summary": "As the calendar turns to 2027, let's examine seven trends that could impact the trade deadline and NBA title race.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50907446",
+      "time": "01-01 00:45",
+      "sport": "basketball",
+      "category": "injury",
+      "title": "[云端NBA快讯] Nigeria's breakout stars of 2026 - Usor, Bassey, Ajayi bright lights in the gloom",
+      "summary": "There have been some bright spots to celebrate over the course of the year, and the most significant would be the breakout year enjoyed by athletes in the outgoing year across multiple sports, including football.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50929049",
+      "time": "01-01 00:45",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Daniel Farke signs new contract at high-flying Leeds United",
+      "summary": "Leeds United manager Daniel Farke has signed a new contract until the summer of 2029.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50929013",
+      "time": "01-01 00:45",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Kobbie Mainoo 'one of the best midfielders' in the world - Mauricio Pochettino",
+      "summary": "Kobbie Mainoo has been praised as \"one of the best\" midfielders in the world by Manchester United head coach Mauricio Pochettino.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50926349",
+      "time": "01-01 00:45",
+      "sport": "football",
+      "category": "injury",
+      "title": "[云端英超快讯] ESPN's Premier League midseason awards: Best players, worst signings, more",
+      "summary": "With Man United in a relegation scrap, it really has been a Premier League season like no other. So who's thriving, who's flopping and who's rewriting expectations? Bill Connelly hands out ESPN's midseason awards.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50919001",
+      "time": "01-01 00:45",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Innovations that could alter soccer's future: A movement equation, turning stats, set piece focus",
+      "summary": "More set piece goal research? An equation to measure movement? The end of physical data? Here's what the future could hold, according to the latest Hudl conference.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50908728",
+      "time": "01-01 00:45",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端西甲快讯] Lamine Yamal will spend entire career at Barcelona - agent Jorge Mendes",
+      "summary": "Lamine Yamal will spend his whole career at Barcelona because the Spanish champions will never let him leave, the player's agent has said.",
+      "source": "GitHub Cloud · 西甲",
+      "unread": true
+    },
     {
       "id": "cloud_news_50927691",
       "time": "12-31 16:36",
@@ -474,96 +564,6 @@
       "title": "[云端NBA快讯] Fantasy basketball: Who is impacted most by the Anthony Davis trade to Warriors?",
       "summary": "Andre Snellings breaks down the many ways Anthony Davis' trade to Golden State will impact fantasy hoops.",
       "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50913390",
-      "time": "12-30 07:48",
-      "sport": "football",
-      "category": "injury",
-      "title": "[云端英超快讯] Man City's financial uncertainty puts pressure on Enzo Maresca to deliver",
-      "summary": "With Manchester City's future uncertain, Enzo Maresca may have to get more from his squad to sustain a title challenge without January signings.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50914201",
-      "time": "12-30 07:48",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Arteta: Max Dowman has a 'special talent' worth using",
-      "summary": "Mikel Arteta praised Max Dowman ahead of Arsenal's Premier League fixture vs. Fulham, saying the player has a special talent worth using.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50914002",
-      "time": "12-30 07:48",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Hislop: Spurs should have been prepared for quick Brighton free-kick",
-      "summary": "Shaka Hislop believes that Tottenham should have prepared for Brighton's free-kick, arguing that the team should have dealt with the situation better.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50911824",
-      "time": "12-30 07:48",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Donnarumma benched as replacement Rulli shines in Man City draw at Everton",
-      "summary": "Manchester City boss Enzo Maresca said Gerónimo Rulli has given him a selection dilemma after impressing in place of Gianluigi Donnarumma during Tuesday's draw with Everton.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50911182",
-      "time": "12-30 02:18",
-      "sport": "basketball",
-      "category": "injury",
-      "title": "[云端NBA快讯] Blazers' Damian Lillard to return after missing time due to blood clot concern",
-      "summary": "Blazers guard Damian Lillard is expected to return Tuesday vs. the Nets after missing 14 games for an issue with his right calf that caused blood clot concerns.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50910736",
-      "time": "12-30 02:18",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] Fantasy adds, NBA bets to make for Tuesday: Flagg looks to add to historic run",
-      "summary": "Eric Moody breaks down Tuesday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50910604",
-      "time": "12-30 02:18",
-      "sport": "basketball",
-      "category": "injury",
-      "title": "[云端NBA快讯] Fantasy basketball notebook: Karabell on Towns, Gobert, Lendeborg and more",
-      "summary": "Eric Karabell empties out the notebook with all that he's noticing around the NBA and what it means for fantasy.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50685952",
-      "time": "12-30 02:18",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] 2027 NBA draft lottery: Projections, odds for top picks, plus relegation chances",
-      "summary": "The NBA's new 3-2-1 lottery will take place in May, with 16 teams in the running for the No. 1 pick. Here are the details.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50910487",
-      "time": "12-30 02:18",
-      "sport": "football",
-      "category": "injury",
-      "title": "[云端英超快讯] Andoni Iraola still unsure of availability of key players for Aston Villa clash",
-      "summary": "Liverpool boss Andoni Iraola could continue to be without a number of first-team regulars as the busy festive period continues with a tricky trip to Aston Villa on Wednesday.",
-      "source": "GitHub Cloud · 英超",
       "unread": true
     }
   ]

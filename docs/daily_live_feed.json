@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-31T08:36:01.777260+00:00",
+  "updated_at": "2026-12-31T16:45:45.315868+00:00",
   "sources": {
     "news": 3,
     "scoreboards": 6,
     "basketball": "HTTP 567",
     "football": "HTTP 567"
   },
-  "beijing_time": "12-31 16:36",
+  "beijing_time": "01-01 00:45",
   "xpCount": 64,
   "ftbXpCount": 34,
   "teamEloOffsets": {
@@ -51,6 +51,96 @@
     "IPS": -6.5
   },
   "latestIntel": [
+    {
+      "id": "cloud_news_50929463",
+      "time": "01-01 00:45",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Fantasy adds, NBA bets to make for Thursday: Magic supporting cast steps up",
+      "summary": "Eric Moody breaks down Thursday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50921183",
+      "time": "01-01 00:45",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Mike Tomlin's Minecraft city, LeBron's hole-in-one and the top moments of 2026",
+      "summary": "We're revisiting the moments, milestones and trends that generated buzz across the sports world in 2026.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50849986",
+      "time": "01-01 00:45",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] The biggest on-court NBA trends to watch in 2027, including Kevin Durant's usage",
+      "summary": "As the calendar turns to 2027, let's examine seven trends that could impact the trade deadline and NBA title race.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50907446",
+      "time": "01-01 00:45",
+      "sport": "basketball",
+      "category": "injury",
+      "title": "[云端NBA快讯] Nigeria's breakout stars of 2026 - Usor, Bassey, Ajayi bright lights in the gloom",
+      "summary": "There have been some bright spots to celebrate over the course of the year, and the most significant would be the breakout year enjoyed by athletes in the outgoing year across multiple sports, including football.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50929049",
+      "time": "01-01 00:45",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Daniel Farke signs new contract at high-flying Leeds United",
+      "summary": "Leeds United manager Daniel Farke has signed a new contract until the summer of 2029.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50929013",
+      "time": "01-01 00:45",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Kobbie Mainoo 'one of the best midfielders' in the world - Mauricio Pochettino",
+      "summary": "Kobbie Mainoo has been praised as \"one of the best\" midfielders in the world by Manchester United head coach Mauricio Pochettino.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50926349",
+      "time": "01-01 00:45",
+      "sport": "football",
+      "category": "injury",
+      "title": "[云端英超快讯] ESPN's Premier League midseason awards: Best players, worst signings, more",
+      "summary": "With Man United in a relegation scrap, it really has been a Premier League season like no other. So who's thriving, who's flopping and who's rewriting expectations? Bill Connelly hands out ESPN's midseason awards.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50919001",
+      "time": "01-01 00:45",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Innovations that could alter soccer's future: A movement equation, turning stats, set piece focus",
+      "summary": "More set piece goal research? An equation to measure movement? The end of physical data? Here's what the future could hold, according to the latest Hudl conference.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50908728",
+      "time": "01-01 00:45",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端西甲快讯] Lamine Yamal will spend entire career at Barcelona - agent Jorge Mendes",
+      "summary": "Lamine Yamal will spend his whole career at Barcelona because the Spanish champions will never let him leave, the player's agent has said.",
+      "source": "GitHub Cloud · 西甲",
+      "unread": true
+    },
     {
       "id": "cloud_news_50927691",
       "time": "12-31 16:36",
@@ -209,96 +299,6 @@
       "title": "[云端NBA快讯] Fantasy hoops points league rankings: Where Anthony Davis lands after the trade",
       "summary": "Updated fantasy basketball rankings for points leagues following Tuesday's Anthony Davis trade to Golden State.",
       "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50920834",
-      "time": "12-31 04:37",
-      "sport": "basketball",
-      "category": "injury",
-      "title": "[云端NBA快讯] Sacramento Kings offer apology for misspelled 'SpongeBob SquarePants' merch",
-      "summary": "The Kings will issue correctly spelled merch of the giveaway to fans.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50920615",
-      "time": "12-31 04:37",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] Fantasy adds, NBA bets to make for Wednesday: Sarr, Williams set up for success on Wednesday",
-      "summary": "Andre Snellings breaks down Wednesday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50902353",
-      "time": "12-31 04:37",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Premier League live updates: Manchester United, Arsenal both lead",
-      "summary": "Manchester United host Sunderland, Arsenal visit Fulham, and Liverpool travel to Aston Villa on the final day of Premier League action in 2026.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50919710",
-      "time": "12-30 21:55",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] Perk adamant Draymond didn't deserve better from Warriors",
-      "summary": "Perk adamant Draymond didn't deserve better from Warriors",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50913007",
-      "time": "12-30 21:55",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] NBA Power Rankings: Where all 30 teams stand entering 2027, with Spurs at No. 1",
-      "summary": "As the dust settles on the AD-Draymond Green blockbuster trade, here's where all 30 team stack up this week.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50910184",
-      "time": "12-30 21:55",
-      "sport": "basketball",
-      "category": "injury",
-      "title": "[云端NBA快讯] 2026-27 NBA season: Biggest storylines, award predictions, projected standings",
-      "summary": "Our NBA experts catch you up on everything you missed in the first two months of the season, as well as All-Star projections, award races and the final projected standings.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50903752",
-      "time": "12-30 21:55",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] Wildest bets of 2026: Big bets on big games, small bets on long shots made for some big winners (and losers)",
-      "summary": "Let's take a look at some of the wildest bets of 2026, from small bets that paid off big and even a few big bets that went awry.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50919438",
-      "time": "12-30 21:55",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Chelsea ban players and staff from Fantasy Premier League - sources",
-      "summary": "Chelsea have banned players and staff from playing Fantasy Premier League (FPL) amid concerns over team news leaks, sources have told ESPN.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50859056",
-      "time": "12-30 21:55",
-      "sport": "football",
-      "category": "injury",
-      "title": "[云端英超快讯] ESPN ScoutCenter: Chelsea midfield targets for January transfer window",
-      "summary": "After Enzo Fernández's summer departure, Chelsea are looking for a new midfielder in January. What options are available, and who should the club target?",
-      "source": "GitHub Cloud · 英超",
       "unread": true
     }
   ],
