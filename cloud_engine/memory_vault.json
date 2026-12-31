@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-30T20:37:16.200922+00:00",
+  "updated_at": "2026-12-31T01:20:18.563707+00:00",
   "xpCount": 58,
-  "ftbXpCount": 27,
+  "ftbXpCount": 34,
   "learnedIds": {
     "NBA_DEC25_BOS_MIA": true,
     "NBA_DEC25_PHI_LAL": true,
@@ -58,7 +58,14 @@
     "NBA_401910216": true,
     "NBA_401910217": true,
     "NBA_401910218": true,
-    "NBA_401910219": true
+    "NBA_401910219": true,
+    "EPL_401878730": true,
+    "EPL_401879193": true,
+    "EPL_401879191": true,
+    "EPL_401879188": true,
+    "EPL_401879187": true,
+    "EPL_401879194": true,
+    "EPL_401879189": true
   },
   "alertedPicks": {},
   "teamEloOffsets": {
@@ -103,6 +110,86 @@
     "IPS": -6.5
   },
   "latestIntel": [
+    {
+      "id": "cloud_news_50923822",
+      "time": "12-31 09:20",
+      "sport": "basketball",
+      "category": "injury",
+      "title": "[云端NBA快讯] Pistons center Jalen Duren to return Wednesday vs. Pelicans",
+      "summary": "Pistons center Jalen Duren will make his return Wednesday night against the New Orleans Pelicans following six games on the bench with a right hamstring injury.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50923142",
+      "time": "12-31 09:20",
+      "sport": "basketball",
+      "category": "injury",
+      "title": "[云端NBA快讯] Rockets' Kevin Durant, Fred VanVleet to sit out Wednesday against Warriors",
+      "summary": "The Rockets ruled out Kevin Durant (rest) and Fred VanVleet (right knee injury management) from Wednesday's matchup against the Warriors.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_44679680",
+      "time": "12-31 09:20",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Updated NBA championship and MVP odds: Warriors' odds shorten following trade",
+      "summary": "The Warriors' NBA championship odds have shortened following the trade for Anthony Davis.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50922635",
+      "time": "12-31 09:20",
+      "sport": "basketball",
+      "category": "injury",
+      "title": "[云端NBA快讯] 76ers rule out LeBron, Embiid vs. Suns; Brown no longer on injury report",
+      "summary": "The 76ers will rest LeBron James and Joel Embiid on Wednesday night against the Suns, while Jaylen Brown is no longer on the injury report and is likely to play.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50924347",
+      "time": "12-31 09:20",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Liverpool's forgotten man Federico Chiesa delivers when it matters most",
+      "summary": "Federico Chiesa has had precious few opportunities to shine at Liverpool, but he made the most of his chance in a stunning comeback win at Aston Villa.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50924166",
+      "time": "12-31 09:20",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Federico Chiesa provides 'energy' for Liverpool's historic comeback win at Villa",
+      "summary": "Head coach Andoni Iraola has heaped praise on forward Federico Chiesa after his goal helped Liverpool come from 2-0 down at Aston Villa to win 5-2.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50924155",
+      "time": "12-31 09:20",
+      "sport": "football",
+      "category": "injury",
+      "title": "[云端英超快讯] Frank Lampard fumes about 'human side of VAR' after Coventry succumb to Brentford defeat",
+      "summary": "Coventry boss Frank Lampard fumed about the \"human side of VAR\" after a penalty decision went against his side in a 3-1 defeat to Brentford.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50923843",
+      "time": "12-31 09:20",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Xabi Alonso praises 'massive impact' of Morgan Rogers since arrival at Chelsea",
+      "summary": "Xabi Alonso has hailed the \"massive impact\" Morgan Rogers has made since his £117 million summer move from Aston Villa.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
     {
       "id": "cloud_news_49959975",
       "time": "12-31 04:37",
@@ -471,86 +558,6 @@
       "title": "[云端NBA快讯] Utah faces New York on 3-game home slide",
       "summary": "New York Knicks (16-16, seventh in the Eastern Conference) vs. Utah Jazz (9-24, 12th in the Western Conference)",
       "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50907426",
-      "time": "12-29 18:39",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] New Orleans takes on Detroit, seeks to stop 8-game skid",
-      "summary": "New Orleans Pelicans (8-26, 13th in the Western Conference) vs. Detroit Pistons (19-13, fourth in the Eastern Conference)",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50908013",
-      "time": "12-29 18:39",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Transfer rumors, news: Man United unlikely to sign striker Mateta",
-      "summary": "Jean-Philippe Mateta is not expected to be on Manchester United's shortlist of strikers in January. Transfer Talk has the latest.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50899944",
-      "time": "12-29 18:39",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Arsenal's Mikel Arteta: Premier League 'more difficult now for creative players'",
-      "summary": "Arsenal boss Mikel Arteta has said the Premier League is more unforgiving for attacking players than in the past.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50905088",
-      "time": "12-29 10:51",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] Warriors' Stephen Curry day-to-day with right knee bone bruise",
-      "summary": "The Warriors say Stephen Curry will be listed as day-to-day because of a right knee bone bruise after an MRI on Monday revealed no structural damage.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50903491",
-      "time": "12-29 10:51",
-      "sport": "basketball",
-      "category": "injury",
-      "title": "[云端NBA快讯] Sources: Wolves expect Kuminga to miss 3 to 4 weeks with shoulder sprain",
-      "summary": "Minnesota Timberwolves forward Jonathan Kuminga is expected to miss three to four weeks with an AC joint sprain in his right shoulder, league sources told ESPN's Shams Charania.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50904294",
-      "time": "12-29 10:51",
-      "sport": "football",
-      "category": "injury",
-      "title": "[云端英超快讯] Olley: Don't rule out Rashford leaving Man United in January",
-      "summary": "James Olley debates Marcus Rashford's future at Manchester United ahead of the January transfer window.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50904180",
-      "time": "12-29 10:51",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Could Arsenal return to sign Vinícius Júnior in January?",
-      "summary": "James Olley assesses Arsenal's hopes in the January transfer window.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50904134",
-      "time": "12-29 10:51",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Tottenham's Roberto De Zerbi backs former club Brighton as genuine title contenders",
-      "summary": "Tottenham boss and former Brighton manager Roberto De Zerbi believes his old side are genuine title contenders this season.",
-      "source": "GitHub Cloud · 英超",
       "unread": true
     }
   ]

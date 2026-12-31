@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-30T20:37:16.200922+00:00",
+  "updated_at": "2026-12-31T01:20:18.563707+00:00",
   "sources": {
     "news": 3,
     "scoreboards": 6,
     "basketball": "HTTP 567",
     "football": "HTTP 567"
   },
-  "beijing_time": "12-31 04:37",
+  "beijing_time": "12-31 09:20",
   "xpCount": 58,
-  "ftbXpCount": 27,
+  "ftbXpCount": 34,
   "teamEloOffsets": {
     "BOS": 17.17,
     "OKC": 25.7,
@@ -51,6 +51,86 @@
     "IPS": -6.5
   },
   "latestIntel": [
+    {
+      "id": "cloud_news_50923822",
+      "time": "12-31 09:20",
+      "sport": "basketball",
+      "category": "injury",
+      "title": "[云端NBA快讯] Pistons center Jalen Duren to return Wednesday vs. Pelicans",
+      "summary": "Pistons center Jalen Duren will make his return Wednesday night against the New Orleans Pelicans following six games on the bench with a right hamstring injury.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50923142",
+      "time": "12-31 09:20",
+      "sport": "basketball",
+      "category": "injury",
+      "title": "[云端NBA快讯] Rockets' Kevin Durant, Fred VanVleet to sit out Wednesday against Warriors",
+      "summary": "The Rockets ruled out Kevin Durant (rest) and Fred VanVleet (right knee injury management) from Wednesday's matchup against the Warriors.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_44679680",
+      "time": "12-31 09:20",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Updated NBA championship and MVP odds: Warriors' odds shorten following trade",
+      "summary": "The Warriors' NBA championship odds have shortened following the trade for Anthony Davis.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50922635",
+      "time": "12-31 09:20",
+      "sport": "basketball",
+      "category": "injury",
+      "title": "[云端NBA快讯] 76ers rule out LeBron, Embiid vs. Suns; Brown no longer on injury report",
+      "summary": "The 76ers will rest LeBron James and Joel Embiid on Wednesday night against the Suns, while Jaylen Brown is no longer on the injury report and is likely to play.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50924347",
+      "time": "12-31 09:20",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Liverpool's forgotten man Federico Chiesa delivers when it matters most",
+      "summary": "Federico Chiesa has had precious few opportunities to shine at Liverpool, but he made the most of his chance in a stunning comeback win at Aston Villa.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50924166",
+      "time": "12-31 09:20",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Federico Chiesa provides 'energy' for Liverpool's historic comeback win at Villa",
+      "summary": "Head coach Andoni Iraola has heaped praise on forward Federico Chiesa after his goal helped Liverpool come from 2-0 down at Aston Villa to win 5-2.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50924155",
+      "time": "12-31 09:20",
+      "sport": "football",
+      "category": "injury",
+      "title": "[云端英超快讯] Frank Lampard fumes about 'human side of VAR' after Coventry succumb to Brentford defeat",
+      "summary": "Coventry boss Frank Lampard fumed about the \"human side of VAR\" after a penalty decision went against his side in a 3-1 defeat to Brentford.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50923843",
+      "time": "12-31 09:20",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Xabi Alonso praises 'massive impact' of Morgan Rogers since arrival at Chelsea",
+      "summary": "Xabi Alonso has hailed the \"massive impact\" Morgan Rogers has made since his £117 million summer move from Aston Villa.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
     {
       "id": "cloud_news_49959975",
       "time": "12-31 04:37",
@@ -219,86 +299,6 @@
       "title": "[云端NBA快讯] Naz Reid's double-double powers streaking Hornets past Magic 102-79 for 5th straight victory",
       "summary": "— Naz Reid had 20 points and 10 rebounds as the surging Charlotte Hornets beat the Orlando Magic 102-79 on Tuesday night for their fifth straight victory.",
       "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_47987750",
-      "time": "12-30 13:42",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] Which NBA players have the most triple-doubles of all time?",
-      "summary": "Russell Westbrook holds the NBA record for most triple-doubles in a career. See who else joins him on the list.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50916901",
-      "time": "12-30 13:42",
-      "sport": "basketball",
-      "category": "injury",
-      "title": "[云端NBA快讯] Cooper Flagg hurts arm, then caps 39-point triple-double in Mavs' win over Heat",
-      "summary": "Cooper Flagg capped his 39-point triple-double by recording his 10th assist after injuring his right biceps in Dallas' fifth straight win. Coach Dusty May said X-rays were negative.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50913274",
-      "time": "12-30 07:48",
-      "sport": "basketball",
-      "category": "injury",
-      "title": "[云端NBA快讯] Sixers rule out Jaylen Brown (hamstring management) vs. Kings",
-      "summary": "Jaylen Brown is out for the 76ers' Tuesday night game in Sacramento for left hamstring management. Philadelphia plays again Wednesday in Phoenix.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50913113",
-      "time": "12-30 07:48",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] Victor Wembanyama, Giannis Antetokounmpo lead All-Star vote",
-      "summary": "The Spurs' Victor Wembanyama is the early vote leader for the NBA All-Star Game in the Western Conference, while Miami's Giannis Antetokounmpo tops the East.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50912385",
-      "time": "12-30 07:48",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] Fantasy basketball: Who is impacted most by the Anthony Davis trade to Warriors?",
-      "summary": "Andre Snellings breaks down the many ways Anthony Davis' trade to Golden State will impact fantasy hoops.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50913390",
-      "time": "12-30 07:48",
-      "sport": "football",
-      "category": "injury",
-      "title": "[云端英超快讯] Man City's financial uncertainty puts pressure on Enzo Maresca to deliver",
-      "summary": "With Manchester City's future uncertain, Enzo Maresca may have to get more from his squad to sustain a title challenge without January signings.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50914201",
-      "time": "12-30 07:48",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Arteta: Max Dowman has a 'special talent' worth using",
-      "summary": "Mikel Arteta praised Max Dowman ahead of Arsenal's Premier League fixture vs. Fulham, saying the player has a special talent worth using.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50914002",
-      "time": "12-30 07:48",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Hislop: Spurs should have been prepared for quick Brighton free-kick",
-      "summary": "Shaka Hislop believes that Tottenham should have prepared for Brighton's free-kick, arguing that the team should have dealt with the situation better.",
-      "source": "GitHub Cloud · 英超",
       "unread": true
     }
   ],
