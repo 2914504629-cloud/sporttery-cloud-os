@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T01:20:18.563707+00:00",
-  "xpCount": 58,
+  "updated_at": "2026-12-31T08:36:01.777260+00:00",
+  "xpCount": 64,
   "ftbXpCount": 34,
   "learnedIds": {
     "NBA_DEC25_BOS_MIA": true,
@@ -65,39 +65,45 @@
     "EPL_401879188": true,
     "EPL_401879187": true,
     "EPL_401879194": true,
-    "EPL_401879189": true
+    "EPL_401879189": true,
+    "NBA_401910220": true,
+    "NBA_401910221": true,
+    "NBA_401910222": true,
+    "NBA_401910223": true,
+    "NBA_401910224": true,
+    "NBA_401910225": true
   },
   "alertedPicks": {},
   "teamEloOffsets": {
-    "BOS": 17.17,
+    "BOS": 23.67,
     "OKC": 25.7,
     "DEN": 7.07,
-    "PHI": 14.54,
+    "PHI": 8.04,
     "SAS": 4.1,
     "GSW": -3.8,
-    "NY": 0.0,
+    "NY": 6.5,
     "SA": 15.27,
     "MIA": -15.27,
     "LAL": 10.73,
     "MIN": -6.5,
-    "GS": -6.5,
-    "WSH": 0.0,
+    "GS": 0.0,
+    "WSH": -6.5,
     "POR": -6.5,
     "ATL": -2.27,
     "CHA": 15.27,
-    "UTAH": 0.0,
+    "UTAH": -6.5,
     "IND": 10.73,
     "BKN": -6.5,
-    "NO": -13.0,
+    "NO": -19.5,
     "ORL": 10.73,
-    "TOR": 0.0,
-    "CHI": -13.0,
-    "DET": 13.0,
+    "TOR": 6.5,
+    "CHI": -19.5,
+    "DET": 19.5,
     "DAL": 13.0,
-    "PHX": 0.0,
+    "PHX": 6.5,
     "LAC": -15.27,
     "MEM": -10.73,
-    "HOU": -13.0,
+    "HOU": -19.5,
     "CLE": 0.0,
     "MIL": -13.0,
     "SAC": -8.77
@@ -110,6 +116,66 @@
     "IPS": -6.5
   },
   "latestIntel": [
+    {
+      "id": "cloud_news_50927691",
+      "time": "12-31 16:36",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Sixers' Jaylen Brown regrets not backing VJ Edgecombe after Devin Booker's foul",
+      "summary": "Jaylen Brown took issue with Suns guard Devin Booker's hard foul on VJ Edgecombe, saying the Sixers failed to respond more forcefully.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50927670",
+      "time": "12-31 16:36",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Boston plays Utah, seeks 6th straight road win",
+      "summary": "Boston Celtics (25-8, first in the Eastern Conference) vs. Utah Jazz (9-25, 12th in the Western Conference)",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50927669",
+      "time": "12-31 16:36",
+      "sport": "basketball",
+      "category": "injury",
+      "title": "[云端NBA快讯] New Orleans hosts Los Angeles after Doncic's 40-point outing",
+      "summary": "Los Angeles Lakers (25-8, second in the Western Conference) vs. New Orleans Pelicans (8-27, 13th in the Western Conference)",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50927668",
+      "time": "12-31 16:36",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Phoenix plays New York in non-conference play",
+      "summary": "New York Knicks (17-16, seventh in the Eastern Conference) vs. Phoenix Suns (17-16, 10th in the Western Conference)",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50927816",
+      "time": "12-31 16:36",
+      "sport": "football",
+      "category": "injury",
+      "title": "[云端英超快讯] Man United achieve Premier League first with rapid climb out of relegation zone",
+      "summary": "Manchester United's resurgence over the festive period has seen them achieve something no English top-flight team has managed since 1910.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50924034",
+      "time": "12-31 16:36",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Mikel Arteta after Arsenal fan chants: Myles Lewis-Skelly absence related to 'form'",
+      "summary": "Mikel Arteta has said that Myles Lewis-Skelly's continued absence from the Arsenal squad is related to \"form\" after Gunners fans sang the player's name during the 2-1 win at Fulham.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
     {
       "id": "cloud_news_50923822",
       "time": "12-31 09:20",
@@ -498,66 +564,6 @@
       "title": "[云端英超快讯] Andoni Iraola still unsure of availability of key players for Aston Villa clash",
       "summary": "Liverpool boss Andoni Iraola could continue to be without a number of first-team regulars as the busy festive period continues with a tricky trip to Aston Villa on Wednesday.",
       "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50909060",
-      "time": "12-30 02:18",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Mauricio Pochettino vows to be 'demanding' with Man United players amid relegation fight",
-      "summary": "Mauricio Pochettino has said he will continue to be \"tough\" on his players as he looks to move Manchester United away from the relegation zone.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50909494",
-      "time": "12-30 02:18",
-      "sport": "football",
-      "category": "injury",
-      "title": "[云端英超快讯] Wesley Fofana apologies to Chelsea fans: 'I never tried to disrespect the club'",
-      "summary": "Wesley Fofana has apologised to Chelsea supporters after facing an angry backlash to an unauthorised interview in which he appeared to joke about the club's Carabao Cup exit.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50908728",
-      "time": "12-30 02:18",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端西甲快讯] Lamine Yamal will spend entire career at Barcelona - agent Jorge Mendes",
-      "summary": "Lamine Yamal will spend his whole career at Barcelona because the Spanish champions will never let him leave, the player's agent has said.",
-      "source": "GitHub Cloud · 西甲",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50907446",
-      "time": "12-29 18:39",
-      "sport": "basketball",
-      "category": "injury",
-      "title": "[云端NBA快讯] Nigeria's breakout stars of 2026 - Usor, Bassey, Ajayi bright lights in the gloom",
-      "summary": "云端巡航器刚刚捕获的最新官方动态。",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50907430",
-      "time": "12-29 18:39",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] Toronto takes home win streak into matchup with Washington",
-      "summary": "Washington Wizards (12-21, 14th in the Eastern Conference) vs. Toronto Raptors (13-19, 12th in the Eastern Conference)",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50907429",
-      "time": "12-29 18:39",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] Utah faces New York on 3-game home slide",
-      "summary": "New York Knicks (16-16, seventh in the Eastern Conference) vs. Utah Jazz (9-24, 12th in the Western Conference)",
-      "source": "GitHub Cloud · NBA",
       "unread": true
     }
   ]
