@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T11:27:34.693547+00:00",
+  "updated_at": "2027-01-01T19:01:42.390223+00:00",
   "xpCount": 73,
   "ftbXpCount": 34,
   "learnedIds": {
@@ -125,6 +125,56 @@
     "IPS": -6.5
   },
   "latestIntel": [
+    {
+      "id": "cloud_news_50935472",
+      "time": "01-02 03:01",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Fantasy adds, NBA bets to make for Friday: Bet Naji Marshall to score for Mavs",
+      "summary": "Andre Snellings breaks down Friday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50028196",
+      "time": "01-02 03:01",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
+      "summary": "We have the latest NBA trade news, rumblings and analysis from ESPN's insiders, with daily updates until the Feb. 11 deadline.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50920566",
+      "time": "01-02 03:01",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Seven big questions that will shape the NBA season in 2027",
+      "summary": "Wemby's rise to the top of the NBA is nearly complete, but Cooper Flagg is coming up fast. And will the Celtics stand in the way?",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50938330",
+      "time": "01-02 03:01",
+      "sport": "football",
+      "category": "injury",
+      "title": "[云端英超快讯] Iraola rules Van Dijk out of Liverpool's clash with Coventry",
+      "summary": "Liverpool manager Andoni Iraola confirms that club captain Virgil van Dijk will miss their upcoming match against Coventry.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50937581",
+      "time": "01-02 03:01",
+      "sport": "football",
+      "category": "injury",
+      "title": "[云端英超快讯] Wesley Fofana apology 'important,' Chelsea exit ruled out - Xabi Alonso",
+      "summary": "Xabi Alonso has described Wesley Fofana's apology as an \"important step\" in his Chelsea career and ruled out a January departure.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
     {
       "id": "cloud_news_50936036",
       "time": "01-01 19:27",
@@ -523,56 +573,6 @@
       "title": "[云端NBA快讯] Updated NBA championship and MVP odds: Warriors' odds shorten following trade",
       "summary": "The Warriors' NBA championship odds have shortened following the trade for Anthony Davis.",
       "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50922635",
-      "time": "12-31 09:20",
-      "sport": "basketball",
-      "category": "injury",
-      "title": "[云端NBA快讯] 76ers rule out LeBron, Embiid vs. Suns; Brown no longer on injury report",
-      "summary": "The 76ers will rest LeBron James and Joel Embiid on Wednesday night against the Suns, while Jaylen Brown is no longer on the injury report and is likely to play.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50924347",
-      "time": "12-31 09:20",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Liverpool's forgotten man Federico Chiesa delivers when it matters most",
-      "summary": "Federico Chiesa has had precious few opportunities to shine at Liverpool, but he made the most of his chance in a stunning comeback win at Aston Villa.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50924166",
-      "time": "12-31 09:20",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Federico Chiesa provides 'energy' for Liverpool's historic comeback win at Villa",
-      "summary": "Head coach Andoni Iraola has heaped praise on forward Federico Chiesa after his goal helped Liverpool come from 2-0 down at Aston Villa to win 5-2.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50924155",
-      "time": "12-31 09:20",
-      "sport": "football",
-      "category": "injury",
-      "title": "[云端英超快讯] Frank Lampard fumes about 'human side of VAR' after Coventry succumb to Brentford defeat",
-      "summary": "Coventry boss Frank Lampard fumed about the \"human side of VAR\" after a penalty decision went against his side in a 3-1 defeat to Brentford.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50923843",
-      "time": "12-31 09:20",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Xabi Alonso praises 'massive impact' of Morgan Rogers since arrival at Chelsea",
-      "summary": "Xabi Alonso has hailed the \"massive impact\" Morgan Rogers has made since his £117 million summer move from Aston Villa.",
-      "source": "GitHub Cloud · 英超",
       "unread": true
     }
   ]
