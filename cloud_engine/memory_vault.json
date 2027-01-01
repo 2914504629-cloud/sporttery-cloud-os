@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T03:14:51.213855+00:00",
-  "xpCount": 70,
+  "updated_at": "2027-01-01T11:27:34.693547+00:00",
+  "xpCount": 73,
   "ftbXpCount": 34,
   "learnedIds": {
     "NBA_DEC25_BOS_MIA": true,
@@ -77,20 +77,23 @@
     "NBA_401910228": true,
     "NBA_401910229": true,
     "NBA_401910230": true,
-    "NBA_401910231": true
+    "NBA_401910231": true,
+    "NBA_401910232": true,
+    "NBA_401910233": true,
+    "NBA_401910234": true
   },
   "alertedPicks": {},
   "teamEloOffsets": {
     "BOS": 23.67,
-    "OKC": 25.7,
+    "OKC": 32.2,
     "DEN": 13.57,
     "PHI": 8.04,
     "SAS": 4.1,
     "GSW": -3.8,
-    "NY": 6.5,
+    "NY": 0.0,
     "SA": 17.54,
-    "MIA": -15.27,
-    "LAL": 10.73,
+    "MIA": -21.77,
+    "LAL": 17.23,
     "MIN": -13.0,
     "GS": 0.0,
     "WSH": -6.5,
@@ -100,13 +103,13 @@
     "UTAH": -6.5,
     "IND": 8.46,
     "BKN": -4.23,
-    "NO": -19.5,
+    "NO": -26.0,
     "ORL": 13.0,
     "TOR": 6.5,
     "CHI": -19.5,
     "DET": 19.5,
     "DAL": 13.0,
-    "PHX": 6.5,
+    "PHX": 13.0,
     "LAC": -21.77,
     "MEM": -10.73,
     "HOU": -19.5,
@@ -122,6 +125,106 @@
     "IPS": -6.5
   },
   "latestIntel": [
+    {
+      "id": "cloud_news_50936036",
+      "time": "01-01 19:27",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Milwaukee plays Philadelphia on 4-game home skid",
+      "summary": "Philadelphia 76ers (22-12, second in the Eastern Conference) vs. Milwaukee Bucks (5-30, 15th in the Eastern Conference)",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50936035",
+      "time": "01-01 19:27",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Miami takes on New Orleans on 5-game slide",
+      "summary": "Miami Heat (20-14, fifth in the Eastern Conference) vs. New Orleans Pelicans (8-28, 13th in the Western Conference)",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50936034",
+      "time": "01-01 19:27",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Los Angeles takes road win streak into matchup with Chicago",
+      "summary": "Los Angeles Lakers (26-8, second in the Western Conference) vs. Chicago Bulls (13-20, 12th in the Eastern Conference)",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50936033",
+      "time": "01-01 19:27",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Pacers host the Timberwolves for cross-conference matchup",
+      "summary": "Minnesota Timberwolves (22-13, fifth in the Western Conference) vs. Indiana Pacers (15-19, ninth in the Eastern Conference)",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50936486",
+      "time": "01-01 19:27",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Where will Chelsea's Chizaram Ezenwata fall amongst Nigeria's Premier League wonderkids?",
+      "summary": "Ezenwata, November's Premier League 2 Player of the Month, enjoyed a bright debut, but will face plenty of obstacles ahead of him if he is to realise his potential.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50925180",
+      "time": "01-01 19:27",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Transfer needs for the Premier League's Big Six, ranked by urgency",
+      "summary": "Some of the Big Six richest Premier League clubs need to make a January transfer more than the others. We rank who needs a move the most.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50809611",
+      "time": "01-01 19:27",
+      "sport": "football",
+      "category": "injury",
+      "title": "[云端英超快讯] Does Mikel Arteta trust young Arsenal players? Lewis-Skelly case offers clues",
+      "summary": "In seven years as Arsenal manager, Mikel Arteta has handed Premier League debuts to just five players aged 21 or under. Should he have more faith in youth?",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50750936",
+      "time": "01-01 19:27",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Early 2027 FIFA Puskás, Marta award contenders? Jude Bellingham, Kylian Mbappé, Lily Yohannes",
+      "summary": "We're still waiting for last season's FIFA goal of the year nominees. So instead, here are some amazing goals that could be up for the 2027 awards.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50569291",
+      "time": "01-01 19:27",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端西甲快讯] As JJ Gabriel joins Real Madrid, how have other teen stars fared at Bernabéu?",
+      "summary": "Real Madrid's high-profile teen signings have produced stars, flops and everything in between. How will JJ Gabriel cope on his arrival from Man United?",
+      "source": "GitHub Cloud · 西甲",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_49970964",
+      "time": "01-01 19:27",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端西甲快讯] Why Real Madrid wanted Man United's 16-year-old wonderkid JJ Gabriel",
+      "summary": "JJ Gabriel caused a storm earlier this season when he requested to leave Manchester United. Now he is at Real Madrid. What makes him so highly rated?",
+      "source": "GitHub Cloud · 西甲",
+      "unread": true
+    },
     {
       "id": "cloud_news_50934455",
       "time": "01-01 11:14",
@@ -469,106 +572,6 @@
       "category": "line",
       "title": "[云端英超快讯] Xabi Alonso praises 'massive impact' of Morgan Rogers since arrival at Chelsea",
       "summary": "Xabi Alonso has hailed the \"massive impact\" Morgan Rogers has made since his £117 million summer move from Aston Villa.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_49959975",
-      "time": "12-31 04:37",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] Fantasy basketball Category and Roto rankings update: Where Davis, Sarr, Dybantsa land",
-      "summary": "Updated fantasy basketball rankings for H2H category and roto leagues following the latest NBA moves.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_49960162",
-      "time": "12-31 04:37",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] Fantasy hoops points league rankings: Where Anthony Davis lands after the trade",
-      "summary": "Updated fantasy basketball rankings for points leagues following Tuesday's Anthony Davis trade to Golden State.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50920834",
-      "time": "12-31 04:37",
-      "sport": "basketball",
-      "category": "injury",
-      "title": "[云端NBA快讯] Sacramento Kings offer apology for misspelled 'SpongeBob SquarePants' merch",
-      "summary": "The Kings will issue correctly spelled merch of the giveaway to fans.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50920615",
-      "time": "12-31 04:37",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] Fantasy adds, NBA bets to make for Wednesday: Sarr, Williams set up for success on Wednesday",
-      "summary": "Andre Snellings breaks down Wednesday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50902353",
-      "time": "12-31 04:37",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Premier League live updates: Manchester United, Arsenal both lead",
-      "summary": "Manchester United host Sunderland, Arsenal visit Fulham, and Liverpool travel to Aston Villa on the final day of Premier League action in 2026.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50919710",
-      "time": "12-30 21:55",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] Perk adamant Draymond didn't deserve better from Warriors",
-      "summary": "Perk adamant Draymond didn't deserve better from Warriors",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50913007",
-      "time": "12-30 21:55",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] NBA Power Rankings: Where all 30 teams stand entering 2027, with Spurs at No. 1",
-      "summary": "As the dust settles on the AD-Draymond Green blockbuster trade, here's where all 30 team stack up this week.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50910184",
-      "time": "12-30 21:55",
-      "sport": "basketball",
-      "category": "injury",
-      "title": "[云端NBA快讯] 2026-27 NBA season: Biggest storylines, award predictions, projected standings",
-      "summary": "Our NBA experts catch you up on everything you missed in the first two months of the season, as well as All-Star projections, award races and the final projected standings.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50903752",
-      "time": "12-30 21:55",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] Wildest bets of 2026: Big bets on big games, small bets on long shots made for some big winners (and losers)",
-      "summary": "Let's take a look at some of the wildest bets of 2026, from small bets that paid off big and even a few big bets that went awry.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50919438",
-      "time": "12-30 21:55",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Chelsea ban players and staff from Fantasy Premier League - sources",
-      "summary": "Chelsea have banned players and staff from playing Fantasy Premier League (FPL) amid concerns over team news leaks, sources have told ESPN.",
       "source": "GitHub Cloud · 英超",
       "unread": true
     }

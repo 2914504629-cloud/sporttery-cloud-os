@@ -1,25 +1,25 @@
 {
-  "updated_at": "2027-01-01T03:14:51.213855+00:00",
+  "updated_at": "2027-01-01T11:27:34.693547+00:00",
   "sources": {
     "news": 3,
     "scoreboards": 6,
     "basketball": "HTTP 567",
     "football": "HTTP 567"
   },
-  "beijing_time": "01-01 11:14",
-  "xpCount": 70,
+  "beijing_time": "01-01 19:27",
+  "xpCount": 73,
   "ftbXpCount": 34,
   "teamEloOffsets": {
     "BOS": 23.67,
-    "OKC": 25.7,
+    "OKC": 32.2,
     "DEN": 13.57,
     "PHI": 8.04,
     "SAS": 4.1,
     "GSW": -3.8,
-    "NY": 6.5,
+    "NY": 0.0,
     "SA": 17.54,
-    "MIA": -15.27,
-    "LAL": 10.73,
+    "MIA": -21.77,
+    "LAL": 17.23,
     "MIN": -13.0,
     "GS": 0.0,
     "WSH": -6.5,
@@ -29,13 +29,13 @@
     "UTAH": -6.5,
     "IND": 8.46,
     "BKN": -4.23,
-    "NO": -19.5,
+    "NO": -26.0,
     "ORL": 13.0,
     "TOR": 6.5,
     "CHI": -19.5,
     "DET": 19.5,
     "DAL": 13.0,
-    "PHX": 6.5,
+    "PHX": 13.0,
     "LAC": -21.77,
     "MEM": -10.73,
     "HOU": -19.5,
@@ -51,6 +51,106 @@
     "IPS": -6.5
   },
   "latestIntel": [
+    {
+      "id": "cloud_news_50936036",
+      "time": "01-01 19:27",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Milwaukee plays Philadelphia on 4-game home skid",
+      "summary": "Philadelphia 76ers (22-12, second in the Eastern Conference) vs. Milwaukee Bucks (5-30, 15th in the Eastern Conference)",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50936035",
+      "time": "01-01 19:27",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Miami takes on New Orleans on 5-game slide",
+      "summary": "Miami Heat (20-14, fifth in the Eastern Conference) vs. New Orleans Pelicans (8-28, 13th in the Western Conference)",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50936034",
+      "time": "01-01 19:27",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Los Angeles takes road win streak into matchup with Chicago",
+      "summary": "Los Angeles Lakers (26-8, second in the Western Conference) vs. Chicago Bulls (13-20, 12th in the Eastern Conference)",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50936033",
+      "time": "01-01 19:27",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Pacers host the Timberwolves for cross-conference matchup",
+      "summary": "Minnesota Timberwolves (22-13, fifth in the Western Conference) vs. Indiana Pacers (15-19, ninth in the Eastern Conference)",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50936486",
+      "time": "01-01 19:27",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Where will Chelsea's Chizaram Ezenwata fall amongst Nigeria's Premier League wonderkids?",
+      "summary": "Ezenwata, November's Premier League 2 Player of the Month, enjoyed a bright debut, but will face plenty of obstacles ahead of him if he is to realise his potential.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50925180",
+      "time": "01-01 19:27",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Transfer needs for the Premier League's Big Six, ranked by urgency",
+      "summary": "Some of the Big Six richest Premier League clubs need to make a January transfer more than the others. We rank who needs a move the most.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50809611",
+      "time": "01-01 19:27",
+      "sport": "football",
+      "category": "injury",
+      "title": "[云端英超快讯] Does Mikel Arteta trust young Arsenal players? Lewis-Skelly case offers clues",
+      "summary": "In seven years as Arsenal manager, Mikel Arteta has handed Premier League debuts to just five players aged 21 or under. Should he have more faith in youth?",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50750936",
+      "time": "01-01 19:27",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Early 2027 FIFA Puskás, Marta award contenders? Jude Bellingham, Kylian Mbappé, Lily Yohannes",
+      "summary": "We're still waiting for last season's FIFA goal of the year nominees. So instead, here are some amazing goals that could be up for the 2027 awards.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50569291",
+      "time": "01-01 19:27",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端西甲快讯] As JJ Gabriel joins Real Madrid, how have other teen stars fared at Bernabéu?",
+      "summary": "Real Madrid's high-profile teen signings have produced stars, flops and everything in between. How will JJ Gabriel cope on his arrival from Man United?",
+      "source": "GitHub Cloud · 西甲",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_49970964",
+      "time": "01-01 19:27",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端西甲快讯] Why Real Madrid wanted Man United's 16-year-old wonderkid JJ Gabriel",
+      "summary": "JJ Gabriel caused a storm earlier this season when he requested to leave Manchester United. Now he is at Real Madrid. What makes him so highly rated?",
+      "source": "GitHub Cloud · 西甲",
+      "unread": true
+    },
     {
       "id": "cloud_news_50934455",
       "time": "01-01 11:14",
@@ -198,106 +298,6 @@
       "category": "line",
       "title": "[云端NBA快讯] The biggest on-court NBA trends to watch in 2027, including Kevin Durant's usage",
       "summary": "As the calendar turns to 2027, let's examine seven trends that could impact the trade deadline and NBA title race.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50907446",
-      "time": "01-01 00:45",
-      "sport": "basketball",
-      "category": "injury",
-      "title": "[云端NBA快讯] Nigeria's breakout stars of 2026 - Usor, Bassey, Ajayi bright lights in the gloom",
-      "summary": "There have been some bright spots to celebrate over the course of the year, and the most significant would be the breakout year enjoyed by athletes in the outgoing year across multiple sports, including football.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50929049",
-      "time": "01-01 00:45",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Daniel Farke signs new contract at high-flying Leeds United",
-      "summary": "Leeds United manager Daniel Farke has signed a new contract until the summer of 2029.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50929013",
-      "time": "01-01 00:45",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Kobbie Mainoo 'one of the best midfielders' in the world - Mauricio Pochettino",
-      "summary": "Kobbie Mainoo has been praised as \"one of the best\" midfielders in the world by Manchester United head coach Mauricio Pochettino.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50926349",
-      "time": "01-01 00:45",
-      "sport": "football",
-      "category": "injury",
-      "title": "[云端英超快讯] ESPN's Premier League midseason awards: Best players, worst signings, more",
-      "summary": "With Man United in a relegation scrap, it really has been a Premier League season like no other. So who's thriving, who's flopping and who's rewriting expectations? Bill Connelly hands out ESPN's midseason awards.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50919001",
-      "time": "01-01 00:45",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Innovations that could alter soccer's future: A movement equation, turning stats, set piece focus",
-      "summary": "More set piece goal research? An equation to measure movement? The end of physical data? Here's what the future could hold, according to the latest Hudl conference.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50908728",
-      "time": "01-01 00:45",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端西甲快讯] Lamine Yamal will spend entire career at Barcelona - agent Jorge Mendes",
-      "summary": "Lamine Yamal will spend his whole career at Barcelona because the Spanish champions will never let him leave, the player's agent has said.",
-      "source": "GitHub Cloud · 西甲",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50927691",
-      "time": "12-31 16:36",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] Sixers' Jaylen Brown regrets not backing VJ Edgecombe after Devin Booker's foul",
-      "summary": "Jaylen Brown took issue with Suns guard Devin Booker's hard foul on VJ Edgecombe, saying the Sixers failed to respond more forcefully.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50927670",
-      "time": "12-31 16:36",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] Boston plays Utah, seeks 6th straight road win",
-      "summary": "Boston Celtics (25-8, first in the Eastern Conference) vs. Utah Jazz (9-25, 12th in the Western Conference)",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50927669",
-      "time": "12-31 16:36",
-      "sport": "basketball",
-      "category": "injury",
-      "title": "[云端NBA快讯] New Orleans hosts Los Angeles after Doncic's 40-point outing",
-      "summary": "Los Angeles Lakers (25-8, second in the Western Conference) vs. New Orleans Pelicans (8-27, 13th in the Western Conference)",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50927668",
-      "time": "12-31 16:36",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] Phoenix plays New York in non-conference play",
-      "summary": "New York Knicks (17-16, seventh in the Eastern Conference) vs. Phoenix Suns (17-16, 10th in the Western Conference)",
       "source": "GitHub Cloud · NBA",
       "unread": true
     }
