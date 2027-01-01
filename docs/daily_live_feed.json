@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-31T22:32:51.075120+00:00",
+  "updated_at": "2027-01-01T03:14:51.213855+00:00",
   "sources": {
     "news": 3,
     "scoreboards": 6,
     "basketball": "HTTP 567",
     "football": "HTTP 567"
   },
-  "beijing_time": "01-01 06:32",
-  "xpCount": 68,
+  "beijing_time": "01-01 11:14",
+  "xpCount": 70,
   "ftbXpCount": 34,
   "teamEloOffsets": {
     "BOS": 23.67,
     "OKC": 25.7,
-    "DEN": 7.07,
+    "DEN": 13.57,
     "PHI": 8.04,
     "SAS": 4.1,
     "GSW": -3.8,
@@ -20,7 +20,7 @@
     "SA": 17.54,
     "MIA": -15.27,
     "LAL": 10.73,
-    "MIN": -6.5,
+    "MIN": -13.0,
     "GS": 0.0,
     "WSH": -6.5,
     "POR": -6.5,
@@ -28,7 +28,7 @@
     "CHA": 13.0,
     "UTAH": -6.5,
     "IND": 8.46,
-    "BKN": -6.5,
+    "BKN": -4.23,
     "NO": -19.5,
     "ORL": 13.0,
     "TOR": 6.5,
@@ -41,7 +41,7 @@
     "HOU": -19.5,
     "CLE": 6.5,
     "MIL": -19.5,
-    "SAC": -8.77
+    "SAC": -11.04
   },
   "ftbEloOffsets": {
     "LIV": 9.1,
@@ -51,6 +51,66 @@
     "IPS": -6.5
   },
   "latestIntel": [
+    {
+      "id": "cloud_news_50934455",
+      "time": "01-01 11:14",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Trey Murphy III leads the Nets to a 129-105 victory over the skidding Kings",
+      "summary": "— Trey Murphy III scored 23 points and the Brooklyn Nets beat the reeling Sacramento Kings 129-105 on Thursday.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50933999",
+      "time": "01-01 11:14",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Brooklyn Nets vs. Sacramento Kings: Game Highlights",
+      "summary": "Brooklyn Nets vs. Sacramento Kings: Game Highlights",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50933850",
+      "time": "01-01 11:14",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] 'LeBron LeBron LeBron' performed by Otto Tunes",
+      "summary": "'LeBron LeBron LeBron' performed by Otto Tunes",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50933484",
+      "time": "01-01 11:14",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Murray scores 32 points, Nuggets pull away in second half to beat Timberwolves 123-114",
+      "summary": "— Jamal Murray scored 32 points, Cam Johnson added a season-high 27 and the Denver Nuggets pulled away in the second half to beat the Minnesota Timberwolves 123-114 on Thursday.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50927856",
+      "time": "01-01 11:14",
+      "sport": "football",
+      "category": "injury",
+      "title": "[云端英超快讯] Transfer rumors, news: Chelsea eye move for Oxford United's Mo Missanga",
+      "summary": "Could Chelsea end up signing Oxford United winger Mo Missanga? Transfer Talk has the latest.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50930698",
+      "time": "01-01 11:14",
+      "sport": "football",
+      "category": "injury",
+      "title": "[云端西甲快讯] Madrid say Endrick set for surgery after breaking foot in training",
+      "summary": "Real Madrid's Brazilian forward Endrick has sustained a fracture in his left foot -- an injury suffered during Wednesday's training session -- which will require surgery.",
+      "source": "GitHub Cloud · 西甲",
+      "unread": true
+    },
     {
       "id": "cloud_news_50932724",
       "time": "01-01 06:32",
@@ -238,66 +298,6 @@
       "category": "line",
       "title": "[云端NBA快讯] Phoenix plays New York in non-conference play",
       "summary": "New York Knicks (17-16, seventh in the Eastern Conference) vs. Phoenix Suns (17-16, 10th in the Western Conference)",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50927816",
-      "time": "12-31 16:36",
-      "sport": "football",
-      "category": "injury",
-      "title": "[云端英超快讯] Man United achieve Premier League first with rapid climb out of relegation zone",
-      "summary": "Manchester United's resurgence over the festive period has seen them achieve something no English top-flight team has managed since 1910.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50924034",
-      "time": "12-31 16:36",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Mikel Arteta after Arsenal fan chants: Myles Lewis-Skelly absence related to 'form'",
-      "summary": "Mikel Arteta has said that Myles Lewis-Skelly's continued absence from the Arsenal squad is related to \"form\" after Gunners fans sang the player's name during the 2-1 win at Fulham.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50923822",
-      "time": "12-31 09:20",
-      "sport": "basketball",
-      "category": "injury",
-      "title": "[云端NBA快讯] Pistons center Jalen Duren to return Wednesday vs. Pelicans",
-      "summary": "Pistons center Jalen Duren will make his return Wednesday night against the New Orleans Pelicans following six games on the bench with a right hamstring injury.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50923142",
-      "time": "12-31 09:20",
-      "sport": "basketball",
-      "category": "injury",
-      "title": "[云端NBA快讯] Rockets' Kevin Durant, Fred VanVleet to sit out Wednesday against Warriors",
-      "summary": "The Rockets ruled out Kevin Durant (rest) and Fred VanVleet (right knee injury management) from Wednesday's matchup against the Warriors.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_44679680",
-      "time": "12-31 09:20",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] Updated NBA championship and MVP odds: Warriors' odds shorten following trade",
-      "summary": "The Warriors' NBA championship odds have shortened following the trade for Anthony Davis.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50922635",
-      "time": "12-31 09:20",
-      "sport": "basketball",
-      "category": "injury",
-      "title": "[云端NBA快讯] 76ers rule out LeBron, Embiid vs. Suns; Brown no longer on injury report",
-      "summary": "The 76ers will rest LeBron James and Joel Embiid on Wednesday night against the Suns, while Jaylen Brown is no longer on the injury report and is likely to play.",
       "source": "GitHub Cloud · NBA",
       "unread": true
     }

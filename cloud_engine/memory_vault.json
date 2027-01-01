@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T22:32:51.075120+00:00",
-  "xpCount": 68,
+  "updated_at": "2027-01-01T03:14:51.213855+00:00",
+  "xpCount": 70,
   "ftbXpCount": 34,
   "learnedIds": {
     "NBA_DEC25_BOS_MIA": true,
@@ -75,13 +75,15 @@
     "NBA_401910226": true,
     "NBA_401910227": true,
     "NBA_401910228": true,
-    "NBA_401910229": true
+    "NBA_401910229": true,
+    "NBA_401910230": true,
+    "NBA_401910231": true
   },
   "alertedPicks": {},
   "teamEloOffsets": {
     "BOS": 23.67,
     "OKC": 25.7,
-    "DEN": 7.07,
+    "DEN": 13.57,
     "PHI": 8.04,
     "SAS": 4.1,
     "GSW": -3.8,
@@ -89,7 +91,7 @@
     "SA": 17.54,
     "MIA": -15.27,
     "LAL": 10.73,
-    "MIN": -6.5,
+    "MIN": -13.0,
     "GS": 0.0,
     "WSH": -6.5,
     "POR": -6.5,
@@ -97,7 +99,7 @@
     "CHA": 13.0,
     "UTAH": -6.5,
     "IND": 8.46,
-    "BKN": -6.5,
+    "BKN": -4.23,
     "NO": -19.5,
     "ORL": 13.0,
     "TOR": 6.5,
@@ -110,7 +112,7 @@
     "HOU": -19.5,
     "CLE": 6.5,
     "MIL": -19.5,
-    "SAC": -8.77
+    "SAC": -11.04
   },
   "ftbEloOffsets": {
     "LIV": 9.1,
@@ -120,6 +122,66 @@
     "IPS": -6.5
   },
   "latestIntel": [
+    {
+      "id": "cloud_news_50934455",
+      "time": "01-01 11:14",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Trey Murphy III leads the Nets to a 129-105 victory over the skidding Kings",
+      "summary": "— Trey Murphy III scored 23 points and the Brooklyn Nets beat the reeling Sacramento Kings 129-105 on Thursday.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50933999",
+      "time": "01-01 11:14",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Brooklyn Nets vs. Sacramento Kings: Game Highlights",
+      "summary": "Brooklyn Nets vs. Sacramento Kings: Game Highlights",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50933850",
+      "time": "01-01 11:14",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] 'LeBron LeBron LeBron' performed by Otto Tunes",
+      "summary": "'LeBron LeBron LeBron' performed by Otto Tunes",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50933484",
+      "time": "01-01 11:14",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Murray scores 32 points, Nuggets pull away in second half to beat Timberwolves 123-114",
+      "summary": "— Jamal Murray scored 32 points, Cam Johnson added a season-high 27 and the Denver Nuggets pulled away in the second half to beat the Minnesota Timberwolves 123-114 on Thursday.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50927856",
+      "time": "01-01 11:14",
+      "sport": "football",
+      "category": "injury",
+      "title": "[云端英超快讯] Transfer rumors, news: Chelsea eye move for Oxford United's Mo Missanga",
+      "summary": "Could Chelsea end up signing Oxford United winger Mo Missanga? Transfer Talk has the latest.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50930698",
+      "time": "01-01 11:14",
+      "sport": "football",
+      "category": "injury",
+      "title": "[云端西甲快讯] Madrid say Endrick set for surgery after breaking foot in training",
+      "summary": "Real Madrid's Brazilian forward Endrick has sustained a fracture in his left foot -- an injury suffered during Wednesday's training session -- which will require surgery.",
+      "source": "GitHub Cloud · 西甲",
+      "unread": true
+    },
     {
       "id": "cloud_news_50932724",
       "time": "01-01 06:32",
@@ -508,66 +570,6 @@
       "title": "[云端英超快讯] Chelsea ban players and staff from Fantasy Premier League - sources",
       "summary": "Chelsea have banned players and staff from playing Fantasy Premier League (FPL) amid concerns over team news leaks, sources have told ESPN.",
       "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50859056",
-      "time": "12-30 21:55",
-      "sport": "football",
-      "category": "injury",
-      "title": "[云端英超快讯] ESPN ScoutCenter: Chelsea midfield targets for January transfer window",
-      "summary": "After Enzo Fernández's summer departure, Chelsea are looking for a new midfielder in January. What options are available, and who should the club target?",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50918388",
-      "time": "12-30 21:55",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Transfer rumors, news: PSG step up interest in Man United winger Amad Diallo",
-      "summary": "Manchester United winger Amad Diallo will be allowed to leave in January and could move to Paris Saint-Germain. Transfer Talk has the latest.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50919207",
-      "time": "12-30 21:55",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Dougie Freedman leaves role in Saudi Arabia amid links to Man United job",
-      "summary": "Dougie Freedman, who has been linked with taking on the vacant director of football job at Manchester United, has left his role at a club in Saudi Arabia.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50909074",
-      "time": "12-30 21:55",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端西甲快讯] Disney+ to show every LaLiga match in UK and Ireland",
-      "summary": "Disney+ will be the home of every LaLiga match in the UK and Ireland from January, with all games available to watch live on ESPN on Disney+ at no extra cost to subscribers.",
-      "source": "GitHub Cloud · 西甲",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50643074",
-      "time": "12-30 21:55",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端西甲快讯] January transfer window preview: What do Europe's big clubs need?",
-      "summary": "The winter transfer window is set to open across Europe in January, so what are the top clubs planning? Who comes in? Who will go?",
-      "source": "GitHub Cloud · 西甲",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50917434",
-      "time": "12-30 13:42",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] LeBron James' triple-double leads the 76ers past the Kings 128-85",
-      "summary": "— LeBron James had a triple-double in his final game as a 41-year-old and the Philadelphia 76ers rolled to a 128-85 victory over the struggling...",
-      "source": "GitHub Cloud · NBA",
       "unread": true
     }
   ]
