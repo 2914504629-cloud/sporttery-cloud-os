@@ -1,14 +1,14 @@
 {
-  "updated_at": "2027-01-02T07:37:42.071810+00:00",
+  "updated_at": "2027-01-02T14:49:53.396293+00:00",
   "sources": {
     "news": 3,
     "scoreboards": 6,
     "basketball": "HTTP 567",
     "football": "HTTP 567"
   },
-  "beijing_time": "01-02 15:37",
+  "beijing_time": "01-02 22:49",
   "xpCount": 79,
-  "ftbXpCount": 35,
+  "ftbXpCount": 36,
   "teamEloOffsets": {
     "BOS": 30.17,
     "OKC": 32.2,
@@ -51,6 +51,66 @@
     "IPS": -6.5
   },
   "latestIntel": [
+    {
+      "id": "cloud_news_50944636",
+      "time": "01-02 22:49",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] KD sounds off on Rockets after 4-game losing streak",
+      "summary": "KD sounds off on Rockets after 4-game losing streak",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50944972",
+      "time": "01-02 22:49",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Man United's winning run comes to chaotic end as title-chasing Brighton hit 4",
+      "summary": "Manchester United's two-game winning run came to a chaotic end on Saturday as Premier League title-chasing Brighton beat Mauricio Pochettino's side 4-2 at the Amex Stadium.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50914614",
+      "time": "01-02 22:49",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Brighton up to second after hitting four to see off Man United",
+      "summary": "Manchester United's post-Christmas revival suffered a setback as high-flying Brighton climbed to second in the Premier League with a thrilling 4-2 victory at the Amex Stadium.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50931841",
+      "time": "01-02 22:49",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Premier League live updates: Brighton beat Man United, Arsenal, Liverpool up next",
+      "summary": "Manchester United look to make it three consecutive league wins under Mauricio Pochettino as the first Premier League weekend of 2027 continues.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50943979",
+      "time": "01-02 22:49",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Transfer rumors, news: Yildiz ready to snub Arsenal for PSG",
+      "summary": "Arsenal's hunt for a left winger has taken a blow as Juventus' Kenan Yildiz prefers to join PSG. Transfer Talk has the latest.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50909074",
+      "time": "01-02 22:49",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端西甲快讯] Disney+ to show every LaLiga match in UK and Ireland",
+      "summary": "Disney+ will be the home of every LaLiga match in the UK and Ireland from January, with all games available to watch live on ESPN on Disney+ at no extra cost to subscribers.",
+      "source": "GitHub Cloud · 西甲",
+      "unread": true
+    },
     {
       "id": "cloud_news_50943376",
       "time": "01-02 15:37",
@@ -239,66 +299,6 @@
       "title": "[云端NBA快讯] Miami takes on New Orleans on 5-game slide",
       "summary": "Miami Heat (20-14, fifth in the Eastern Conference) vs. New Orleans Pelicans (8-28, 13th in the Western Conference)",
       "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50936034",
-      "time": "01-01 19:27",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] Los Angeles takes road win streak into matchup with Chicago",
-      "summary": "Los Angeles Lakers (26-8, second in the Western Conference) vs. Chicago Bulls (13-20, 12th in the Eastern Conference)",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50936033",
-      "time": "01-01 19:27",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] Pacers host the Timberwolves for cross-conference matchup",
-      "summary": "Minnesota Timberwolves (22-13, fifth in the Western Conference) vs. Indiana Pacers (15-19, ninth in the Eastern Conference)",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50936486",
-      "time": "01-01 19:27",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Where will Chelsea's Chizaram Ezenwata fall amongst Nigeria's Premier League wonderkids?",
-      "summary": "Ezenwata, November's Premier League 2 Player of the Month, enjoyed a bright debut, but will face plenty of obstacles ahead of him if he is to realise his potential.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50925180",
-      "time": "01-01 19:27",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Transfer needs for the Premier League's Big Six, ranked by urgency",
-      "summary": "Some of the Big Six richest Premier League clubs need to make a January transfer more than the others. We rank who needs a move the most.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50809611",
-      "time": "01-01 19:27",
-      "sport": "football",
-      "category": "injury",
-      "title": "[云端英超快讯] Does Mikel Arteta trust young Arsenal players? Lewis-Skelly case offers clues",
-      "summary": "In seven years as Arsenal manager, Mikel Arteta has handed Premier League debuts to just five players aged 21 or under. Should he have more faith in youth?",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50750936",
-      "time": "01-01 19:27",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Early 2027 FIFA Puskás, Marta award contenders? Jude Bellingham, Kylian Mbappé, Lily Yohannes",
-      "summary": "We're still waiting for last season's FIFA goal of the year nominees. So instead, here are some amazing goals that could be up for the 2027 awards.",
-      "source": "GitHub Cloud · 英超",
       "unread": true
     }
   ],

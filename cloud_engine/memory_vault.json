@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-02T07:37:42.071810+00:00",
+  "updated_at": "2027-01-02T14:49:53.396293+00:00",
   "xpCount": 79,
-  "ftbXpCount": 35,
+  "ftbXpCount": 36,
   "learnedIds": {
     "NBA_DEC25_BOS_MIA": true,
     "NBA_DEC25_PHI_LAL": true,
@@ -87,7 +87,8 @@
     "NBA_401910237": true,
     "NBA_401910238": true,
     "NBA_401910239": true,
-    "NBA_401910240": true
+    "NBA_401910240": true,
+    "EPL_401878728": true
   },
   "alertedPicks": {},
   "teamEloOffsets": {
@@ -132,6 +133,66 @@
     "IPS": -6.5
   },
   "latestIntel": [
+    {
+      "id": "cloud_news_50944636",
+      "time": "01-02 22:49",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] KD sounds off on Rockets after 4-game losing streak",
+      "summary": "KD sounds off on Rockets after 4-game losing streak",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50944972",
+      "time": "01-02 22:49",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Man United's winning run comes to chaotic end as title-chasing Brighton hit 4",
+      "summary": "Manchester United's two-game winning run came to a chaotic end on Saturday as Premier League title-chasing Brighton beat Mauricio Pochettino's side 4-2 at the Amex Stadium.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50914614",
+      "time": "01-02 22:49",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Brighton up to second after hitting four to see off Man United",
+      "summary": "Manchester United's post-Christmas revival suffered a setback as high-flying Brighton climbed to second in the Premier League with a thrilling 4-2 victory at the Amex Stadium.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50931841",
+      "time": "01-02 22:49",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Premier League live updates: Brighton beat Man United, Arsenal, Liverpool up next",
+      "summary": "Manchester United look to make it three consecutive league wins under Mauricio Pochettino as the first Premier League weekend of 2027 continues.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50943979",
+      "time": "01-02 22:49",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Transfer rumors, news: Yildiz ready to snub Arsenal for PSG",
+      "summary": "Arsenal's hunt for a left winger has taken a blow as Juventus' Kenan Yildiz prefers to join PSG. Transfer Talk has the latest.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50909074",
+      "time": "01-02 22:49",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端西甲快讯] Disney+ to show every LaLiga match in UK and Ireland",
+      "summary": "Disney+ will be the home of every LaLiga match in the UK and Ireland from January, with all games available to watch live on ESPN on Disney+ at no extra cost to subscribers.",
+      "source": "GitHub Cloud · 西甲",
+      "unread": true
+    },
     {
       "id": "cloud_news_50943376",
       "time": "01-02 15:37",
@@ -519,66 +580,6 @@
       "category": "injury",
       "title": "[云端英超快讯] Why Ogden can't rule out Rashford leaving Man Utd in January",
       "summary": "Mark Ogden explains why Marcus Rashford's return to form doesn't guarantee the forward will stay at Manchester United beyond the January transfer window.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50929463",
-      "time": "01-01 00:45",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] Fantasy adds, NBA bets to make for Thursday: Magic supporting cast steps up",
-      "summary": "Eric Moody breaks down Thursday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50921183",
-      "time": "01-01 00:45",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] Mike Tomlin's Minecraft city, LeBron's hole-in-one and the top moments of 2026",
-      "summary": "We're revisiting the moments, milestones and trends that generated buzz across the sports world in 2026.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50849986",
-      "time": "01-01 00:45",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] The biggest on-court NBA trends to watch in 2027, including Kevin Durant's usage",
-      "summary": "As the calendar turns to 2027, let's examine seven trends that could impact the trade deadline and NBA title race.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50907446",
-      "time": "01-01 00:45",
-      "sport": "basketball",
-      "category": "injury",
-      "title": "[云端NBA快讯] Nigeria's breakout stars of 2026 - Usor, Bassey, Ajayi bright lights in the gloom",
-      "summary": "There have been some bright spots to celebrate over the course of the year, and the most significant would be the breakout year enjoyed by athletes in the outgoing year across multiple sports, including football.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50929049",
-      "time": "01-01 00:45",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Daniel Farke signs new contract at high-flying Leeds United",
-      "summary": "Leeds United manager Daniel Farke has signed a new contract until the summer of 2029.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50929013",
-      "time": "01-01 00:45",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Kobbie Mainoo 'one of the best midfielders' in the world - Mauricio Pochettino",
-      "summary": "Kobbie Mainoo has been praised as \"one of the best\" midfielders in the world by Manchester United head coach Mauricio Pochettino.",
       "source": "GitHub Cloud · 英超",
       "unread": true
     }
