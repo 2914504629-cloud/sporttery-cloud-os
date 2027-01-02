@@ -1,14 +1,14 @@
 {
-  "updated_at": "2027-01-01T19:01:42.390223+00:00",
+  "updated_at": "2027-01-02T00:49:37.849916+00:00",
   "sources": {
     "news": 3,
     "scoreboards": 6,
     "basketball": "HTTP 567",
     "football": "HTTP 567"
   },
-  "beijing_time": "01-02 03:01",
-  "xpCount": 73,
-  "ftbXpCount": 34,
+  "beijing_time": "01-02 08:49",
+  "xpCount": 74,
+  "ftbXpCount": 35,
   "teamEloOffsets": {
     "BOS": 23.67,
     "OKC": 32.2,
@@ -17,12 +17,12 @@
     "SAS": 4.1,
     "GSW": -3.8,
     "NY": 0.0,
-    "SA": 17.54,
+    "SA": 24.04,
     "MIA": -21.77,
     "LAL": 17.23,
     "MIN": -13.0,
     "GS": 0.0,
-    "WSH": -6.5,
+    "WSH": -13.0,
     "POR": -6.5,
     "ATL": 4.23,
     "CHA": 13.0,
@@ -51,6 +51,86 @@
     "IPS": -6.5
   },
   "latestIntel": [
+    {
+      "id": "cloud_news_50941790",
+      "time": "01-02 08:49",
+      "sport": "basketball",
+      "category": "injury",
+      "title": "[云端NBA快讯] Mavericks rule out Cooper Flagg (arm) against Rockets",
+      "summary": "The Mavericks ruled out star forward Cooper Flagg from Friday night's matchup against the Rockets due to a right arm contusion.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50941660",
+      "time": "01-02 08:49",
+      "sport": "basketball",
+      "category": "injury",
+      "title": "[云端NBA快讯] Dylan Harper just misses a triple-double as the Spurs rout the Wizards 120-101",
+      "summary": "— Dylan Harper scored 21 points and tied a career high with 12 assists to help the San Antonio Spurs to their eighth straight victory, 120-101 over the Washington Wizards on Friday.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50940995",
+      "time": "01-02 08:49",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Anthony Davis hoping to pull off \"something special' with the Warriors",
+      "summary": "Anthony Davis says he \"can't wait\" for Saturday's debut with the Warriors and is excited to do \"something special\" with Golden State.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50940715",
+      "time": "01-02 08:49",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Wizards coach hasn't spoken with Draymond Green since trade",
+      "summary": "Wizards interim coach Adam Caporn said he has not spoken with Draymond Green, whose status remains unclear after he was traded to Washington in ",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50941252",
+      "time": "01-02 08:49",
+      "sport": "football",
+      "category": "injury",
+      "title": "[云端英超快讯] Mikel Arteta: Declan Rice is Arsenal's 'thermostat' in title charge",
+      "summary": "Mikel Arteta said Declan Rice is Arsenal's \"thermostat\" as he outlined the England international's \"crucial\" role in his side's bid to land back-to-back Premier League titles.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50941311",
+      "time": "01-02 08:49",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Onuoha: Man City vs. Tottenham is must-win for Maresca's side",
+      "summary": "Nedum Onuoha previews Manchester City clash with Tottenham in the Premier League.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50936180",
+      "time": "01-02 08:49",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Transfer rumors, news: Man United among clubs eyeing Myles Lewis-Skelly",
+      "summary": "Manchester United are reportedly monitoring Myles Lewis-Skelly's situation at Arsenal. Transfer Talk has the latest.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50940766",
+      "time": "01-02 08:49",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Man United recall Chido Obi from Willem II loan after 7 games, boss criticism",
+      "summary": "Manchester United have recalled teenage striker Chido Obi from his loan spell at Willem II.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
     {
       "id": "cloud_news_50935472",
       "time": "01-02 03:01",
@@ -218,86 +298,6 @@
       "category": "line",
       "title": "[云端NBA快讯] Brooklyn Nets vs. Sacramento Kings: Game Highlights",
       "summary": "Brooklyn Nets vs. Sacramento Kings: Game Highlights",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50933850",
-      "time": "01-01 11:14",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] 'LeBron LeBron LeBron' performed by Otto Tunes",
-      "summary": "'LeBron LeBron LeBron' performed by Otto Tunes",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50933484",
-      "time": "01-01 11:14",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] Murray scores 32 points, Nuggets pull away in second half to beat Timberwolves 123-114",
-      "summary": "— Jamal Murray scored 32 points, Cam Johnson added a season-high 27 and the Denver Nuggets pulled away in the second half to beat the Minnesota Timberwolves 123-114 on Thursday.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50927856",
-      "time": "01-01 11:14",
-      "sport": "football",
-      "category": "injury",
-      "title": "[云端英超快讯] Transfer rumors, news: Chelsea eye move for Oxford United's Mo Missanga",
-      "summary": "Could Chelsea end up signing Oxford United winger Mo Missanga? Transfer Talk has the latest.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50930698",
-      "time": "01-01 11:14",
-      "sport": "football",
-      "category": "injury",
-      "title": "[云端西甲快讯] Madrid say Endrick set for surgery after breaking foot in training",
-      "summary": "Real Madrid's Brazilian forward Endrick has sustained a fracture in his left foot -- an injury suffered during Wednesday's training session -- which will require surgery.",
-      "source": "GitHub Cloud · 西甲",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50932724",
-      "time": "01-01 06:32",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] Hawks get double-digit scoring from 8 players, send the Bucks to their 12th straight loss",
-      "summary": "— Nickeil Alexander-Walker shot 6 for 7 from 3-point distance and led eight Hawks in double figures with 32 points as Atlanta beat the Milwaukee Bucks 128-111 on Thursday.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50932637",
-      "time": "01-01 06:32",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] Milwaukee Bucks vs. Atlanta Hawks: Game Highlights",
-      "summary": "Milwaukee Bucks vs. Atlanta Hawks: Game Highlights",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50932377",
-      "time": "01-01 06:32",
-      "sport": "basketball",
-      "category": "injury",
-      "title": "[云端NBA快讯] Sources: Warriors lose Podziemski for at least 2 weeks due to oblique strain",
-      "summary": "The Golden State Warriors will be without starting guard Brandin Podziemski for at least two weeks because of an oblique strain, league sources told ESPN.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50931906",
-      "time": "01-01 06:32",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] Victor Wembanyama scores 31 as Spurs beat Hornets 115-93 for 7th straight win",
-      "summary": "— Victor Wembanyama had 31 points, 13 rebounds and four blocks, Stephon Castle added 28 points and tied a career high with 14 assists, and the San Antonio Spurs beat the Charlotte Hornets 115-93 on Thursday for their seventh straight win.",
       "source": "GitHub Cloud · NBA",
       "unread": true
     }

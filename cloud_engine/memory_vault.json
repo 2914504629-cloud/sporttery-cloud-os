@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-01T19:01:42.390223+00:00",
-  "xpCount": 73,
-  "ftbXpCount": 34,
+  "updated_at": "2027-01-02T00:49:37.849916+00:00",
+  "xpCount": 74,
+  "ftbXpCount": 35,
   "learnedIds": {
     "NBA_DEC25_BOS_MIA": true,
     "NBA_DEC25_PHI_LAL": true,
@@ -80,7 +80,9 @@
     "NBA_401910231": true,
     "NBA_401910232": true,
     "NBA_401910233": true,
-    "NBA_401910234": true
+    "NBA_401910234": true,
+    "NBA_401910235": true,
+    "EPL_401879182": true
   },
   "alertedPicks": {},
   "teamEloOffsets": {
@@ -91,12 +93,12 @@
     "SAS": 4.1,
     "GSW": -3.8,
     "NY": 0.0,
-    "SA": 17.54,
+    "SA": 24.04,
     "MIA": -21.77,
     "LAL": 17.23,
     "MIN": -13.0,
     "GS": 0.0,
-    "WSH": -6.5,
+    "WSH": -13.0,
     "POR": -6.5,
     "ATL": 4.23,
     "CHA": 13.0,
@@ -125,6 +127,86 @@
     "IPS": -6.5
   },
   "latestIntel": [
+    {
+      "id": "cloud_news_50941790",
+      "time": "01-02 08:49",
+      "sport": "basketball",
+      "category": "injury",
+      "title": "[云端NBA快讯] Mavericks rule out Cooper Flagg (arm) against Rockets",
+      "summary": "The Mavericks ruled out star forward Cooper Flagg from Friday night's matchup against the Rockets due to a right arm contusion.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50941660",
+      "time": "01-02 08:49",
+      "sport": "basketball",
+      "category": "injury",
+      "title": "[云端NBA快讯] Dylan Harper just misses a triple-double as the Spurs rout the Wizards 120-101",
+      "summary": "— Dylan Harper scored 21 points and tied a career high with 12 assists to help the San Antonio Spurs to their eighth straight victory, 120-101 over the Washington Wizards on Friday.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50940995",
+      "time": "01-02 08:49",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Anthony Davis hoping to pull off \"something special' with the Warriors",
+      "summary": "Anthony Davis says he \"can't wait\" for Saturday's debut with the Warriors and is excited to do \"something special\" with Golden State.",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50940715",
+      "time": "01-02 08:49",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Wizards coach hasn't spoken with Draymond Green since trade",
+      "summary": "Wizards interim coach Adam Caporn said he has not spoken with Draymond Green, whose status remains unclear after he was traded to Washington in ",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50941252",
+      "time": "01-02 08:49",
+      "sport": "football",
+      "category": "injury",
+      "title": "[云端英超快讯] Mikel Arteta: Declan Rice is Arsenal's 'thermostat' in title charge",
+      "summary": "Mikel Arteta said Declan Rice is Arsenal's \"thermostat\" as he outlined the England international's \"crucial\" role in his side's bid to land back-to-back Premier League titles.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50941311",
+      "time": "01-02 08:49",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Onuoha: Man City vs. Tottenham is must-win for Maresca's side",
+      "summary": "Nedum Onuoha previews Manchester City clash with Tottenham in the Premier League.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50936180",
+      "time": "01-02 08:49",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Transfer rumors, news: Man United among clubs eyeing Myles Lewis-Skelly",
+      "summary": "Manchester United are reportedly monitoring Myles Lewis-Skelly's situation at Arsenal. Transfer Talk has the latest.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50940766",
+      "time": "01-02 08:49",
+      "sport": "football",
+      "category": "line",
+      "title": "[云端英超快讯] Man United recall Chido Obi from Willem II loan after 7 games, boss criticism",
+      "summary": "Manchester United have recalled teenage striker Chido Obi from his loan spell at Willem II.",
+      "source": "GitHub Cloud · 英超",
+      "unread": true
+    },
     {
       "id": "cloud_news_50935472",
       "time": "01-02 03:01",
@@ -492,86 +574,6 @@
       "category": "line",
       "title": "[云端NBA快讯] Sixers' Jaylen Brown regrets not backing VJ Edgecombe after Devin Booker's foul",
       "summary": "Jaylen Brown took issue with Suns guard Devin Booker's hard foul on VJ Edgecombe, saying the Sixers failed to respond more forcefully.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50927670",
-      "time": "12-31 16:36",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] Boston plays Utah, seeks 6th straight road win",
-      "summary": "Boston Celtics (25-8, first in the Eastern Conference) vs. Utah Jazz (9-25, 12th in the Western Conference)",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50927669",
-      "time": "12-31 16:36",
-      "sport": "basketball",
-      "category": "injury",
-      "title": "[云端NBA快讯] New Orleans hosts Los Angeles after Doncic's 40-point outing",
-      "summary": "Los Angeles Lakers (25-8, second in the Western Conference) vs. New Orleans Pelicans (8-27, 13th in the Western Conference)",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50927668",
-      "time": "12-31 16:36",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] Phoenix plays New York in non-conference play",
-      "summary": "New York Knicks (17-16, seventh in the Eastern Conference) vs. Phoenix Suns (17-16, 10th in the Western Conference)",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50927816",
-      "time": "12-31 16:36",
-      "sport": "football",
-      "category": "injury",
-      "title": "[云端英超快讯] Man United achieve Premier League first with rapid climb out of relegation zone",
-      "summary": "Manchester United's resurgence over the festive period has seen them achieve something no English top-flight team has managed since 1910.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50924034",
-      "time": "12-31 16:36",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端英超快讯] Mikel Arteta after Arsenal fan chants: Myles Lewis-Skelly absence related to 'form'",
-      "summary": "Mikel Arteta has said that Myles Lewis-Skelly's continued absence from the Arsenal squad is related to \"form\" after Gunners fans sang the player's name during the 2-1 win at Fulham.",
-      "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50923822",
-      "time": "12-31 09:20",
-      "sport": "basketball",
-      "category": "injury",
-      "title": "[云端NBA快讯] Pistons center Jalen Duren to return Wednesday vs. Pelicans",
-      "summary": "Pistons center Jalen Duren will make his return Wednesday night against the New Orleans Pelicans following six games on the bench with a right hamstring injury.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50923142",
-      "time": "12-31 09:20",
-      "sport": "basketball",
-      "category": "injury",
-      "title": "[云端NBA快讯] Rockets' Kevin Durant, Fred VanVleet to sit out Wednesday against Warriors",
-      "summary": "The Rockets ruled out Kevin Durant (rest) and Fred VanVleet (right knee injury management) from Wednesday's matchup against the Warriors.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_44679680",
-      "time": "12-31 09:20",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] Updated NBA championship and MVP odds: Warriors' odds shorten following trade",
-      "summary": "The Warriors' NBA championship odds have shortened following the trade for Anthony Davis.",
       "source": "GitHub Cloud · NBA",
       "unread": true
     }
