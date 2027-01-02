@@ -1,19 +1,19 @@
 {
-  "updated_at": "2027-01-02T00:49:37.849916+00:00",
+  "updated_at": "2027-01-02T07:37:42.071810+00:00",
   "sources": {
     "news": 3,
     "scoreboards": 6,
     "basketball": "HTTP 567",
     "football": "HTTP 567"
   },
-  "beijing_time": "01-02 08:49",
-  "xpCount": 74,
+  "beijing_time": "01-02 15:37",
+  "xpCount": 79,
   "ftbXpCount": 35,
   "teamEloOffsets": {
-    "BOS": 23.67,
+    "BOS": 30.17,
     "OKC": 32.2,
     "DEN": 13.57,
-    "PHI": 8.04,
+    "PHI": 14.54,
     "SAS": 4.1,
     "GSW": -3.8,
     "NY": 0.0,
@@ -26,21 +26,21 @@
     "POR": -6.5,
     "ATL": 4.23,
     "CHA": 13.0,
-    "UTAH": -6.5,
+    "UTAH": -13.0,
     "IND": 8.46,
     "BKN": -4.23,
     "NO": -26.0,
-    "ORL": 13.0,
-    "TOR": 6.5,
+    "ORL": 6.5,
+    "TOR": 8.77,
     "CHI": -19.5,
-    "DET": 19.5,
-    "DAL": 13.0,
+    "DET": 26.0,
+    "DAL": 19.5,
     "PHX": 13.0,
-    "LAC": -21.77,
+    "LAC": -24.04,
     "MEM": -10.73,
-    "HOU": -19.5,
+    "HOU": -26.0,
     "CLE": 6.5,
-    "MIL": -19.5,
+    "MIL": -26.0,
     "SAC": -11.04
   },
   "ftbEloOffsets": {
@@ -51,6 +51,46 @@
     "IPS": -6.5
   },
   "latestIntel": [
+    {
+      "id": "cloud_news_50943376",
+      "time": "01-02 15:37",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Orlando faces Memphis in non-conference matchup",
+      "summary": "Memphis Grizzlies (22-13, sixth in the Western Conference) vs. Orlando Magic (18-16, sixth in the Eastern Conference)",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50943356",
+      "time": "01-02 15:37",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Gilgeous-Alexander leads Oklahoma City against Utah after 40-point game",
+      "summary": "Utah Jazz (9-26, 12th in the Western Conference) vs. Oklahoma City Thunder (20-14, eighth in the Western Conference)",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50943355",
+      "time": "01-02 15:37",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Boston puts road win streak on the line against Portland",
+      "summary": "Boston Celtics (26-8, first in the Eastern Conference) vs. Portland Trail Blazers (18-15, ninth in the Western Conference)",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
+    {
+      "id": "cloud_news_50943354",
+      "time": "01-02 15:37",
+      "sport": "basketball",
+      "category": "line",
+      "title": "[云端NBA快讯] Los Angeles faces Washington, looks to stop 5-game skid",
+      "summary": "Los Angeles Clippers (6-28, 14th in the Western Conference) vs. Washington Wizards (12-23, 14th in the Eastern Conference)",
+      "source": "GitHub Cloud · NBA",
+      "unread": true
+    },
     {
       "id": "cloud_news_50941790",
       "time": "01-02 08:49",
@@ -259,46 +299,6 @@
       "title": "[云端英超快讯] Early 2027 FIFA Puskás, Marta award contenders? Jude Bellingham, Kylian Mbappé, Lily Yohannes",
       "summary": "We're still waiting for last season's FIFA goal of the year nominees. So instead, here are some amazing goals that could be up for the 2027 awards.",
       "source": "GitHub Cloud · 英超",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50569291",
-      "time": "01-01 19:27",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端西甲快讯] As JJ Gabriel joins Real Madrid, how have other teen stars fared at Bernabéu?",
-      "summary": "Real Madrid's high-profile teen signings have produced stars, flops and everything in between. How will JJ Gabriel cope on his arrival from Man United?",
-      "source": "GitHub Cloud · 西甲",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_49970964",
-      "time": "01-01 19:27",
-      "sport": "football",
-      "category": "line",
-      "title": "[云端西甲快讯] Why Real Madrid wanted Man United's 16-year-old wonderkid JJ Gabriel",
-      "summary": "JJ Gabriel caused a storm earlier this season when he requested to leave Manchester United. Now he is at Real Madrid. What makes him so highly rated?",
-      "source": "GitHub Cloud · 西甲",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50934455",
-      "time": "01-01 11:14",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] Trey Murphy III leads the Nets to a 129-105 victory over the skidding Kings",
-      "summary": "— Trey Murphy III scored 23 points and the Brooklyn Nets beat the reeling Sacramento Kings 129-105 on Thursday.",
-      "source": "GitHub Cloud · NBA",
-      "unread": true
-    },
-    {
-      "id": "cloud_news_50933999",
-      "time": "01-01 11:14",
-      "sport": "basketball",
-      "category": "line",
-      "title": "[云端NBA快讯] Brooklyn Nets vs. Sacramento Kings: Game Highlights",
-      "summary": "Brooklyn Nets vs. Sacramento Kings: Game Highlights",
-      "source": "GitHub Cloud · NBA",
       "unread": true
     }
   ],
